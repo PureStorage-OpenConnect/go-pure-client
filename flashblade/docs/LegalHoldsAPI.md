@@ -4,13 +4,13 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**LegalHoldsDelete**](LegalHoldsAPI.md#LegalHoldsDelete) | **Delete** /api/2.30/legal-holds | Delete a legal hold
-[**LegalHoldsGet**](LegalHoldsAPI.md#LegalHoldsGet) | **Get** /api/2.30/legal-holds | List legal holds
-[**LegalHoldsHeldEntitiesGet**](LegalHoldsAPI.md#LegalHoldsHeldEntitiesGet) | **Get** /api/2.30/legal-holds/held-entities | List held entities
-[**LegalHoldsHeldEntitiesPatch**](LegalHoldsAPI.md#LegalHoldsHeldEntitiesPatch) | **Patch** /api/2.30/legal-holds/held-entities | Release this legal hold from the given entity
-[**LegalHoldsHeldEntitiesPost**](LegalHoldsAPI.md#LegalHoldsHeldEntitiesPost) | **Post** /api/2.30/legal-holds/held-entities | Apply this legal hold to a new entity
-[**LegalHoldsPatch**](LegalHoldsAPI.md#LegalHoldsPatch) | **Patch** /api/2.30/legal-holds | Update a legal hold
-[**LegalHoldsPost**](LegalHoldsAPI.md#LegalHoldsPost) | **Post** /api/2.30/legal-holds | Create a legal hold
+[**LegalHoldsDelete**](LegalHoldsAPI.md#LegalHoldsDelete) | **Delete** /api/2.31/legal-holds | Delete a legal hold
+[**LegalHoldsGet**](LegalHoldsAPI.md#LegalHoldsGet) | **Get** /api/2.31/legal-holds | List legal holds
+[**LegalHoldsHeldEntitiesGet**](LegalHoldsAPI.md#LegalHoldsHeldEntitiesGet) | **Get** /api/2.31/legal-holds/held-entities | List held entities
+[**LegalHoldsHeldEntitiesPatch**](LegalHoldsAPI.md#LegalHoldsHeldEntitiesPatch) | **Patch** /api/2.31/legal-holds/held-entities | Release this legal hold from the given entity
+[**LegalHoldsHeldEntitiesPost**](LegalHoldsAPI.md#LegalHoldsHeldEntitiesPost) | **Post** /api/2.31/legal-holds/held-entities | Apply this legal hold to a new entity
+[**LegalHoldsPatch**](LegalHoldsAPI.md#LegalHoldsPatch) | **Patch** /api/2.31/legal-holds | Update a legal hold
+[**LegalHoldsPost**](LegalHoldsAPI.md#LegalHoldsPost) | **Post** /api/2.31/legal-holds | Create a legal hold
 
 
 
@@ -31,7 +31,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -106,7 +106,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -188,7 +188,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -270,7 +270,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -352,7 +352,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -433,7 +433,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -511,7 +511,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

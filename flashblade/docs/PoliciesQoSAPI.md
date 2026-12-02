@@ -4,15 +4,15 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**QosPoliciesBucketsGet**](PoliciesQoSAPI.md#QosPoliciesBucketsGet) | **Get** /api/2.30/qos-policies/buckets | GET qos-policies/buckets
-[**QosPoliciesDelete**](PoliciesQoSAPI.md#QosPoliciesDelete) | **Delete** /api/2.30/qos-policies | DELETE qos-policies
-[**QosPoliciesFileSystemsGet**](PoliciesQoSAPI.md#QosPoliciesFileSystemsGet) | **Get** /api/2.30/qos-policies/file-systems | GET qos-policies/file-systems
-[**QosPoliciesGet**](PoliciesQoSAPI.md#QosPoliciesGet) | **Get** /api/2.30/qos-policies | GET qos-policies
-[**QosPoliciesMembersDelete**](PoliciesQoSAPI.md#QosPoliciesMembersDelete) | **Delete** /api/2.30/qos-policies/members | DELETE qos-policies/members
-[**QosPoliciesMembersGet**](PoliciesQoSAPI.md#QosPoliciesMembersGet) | **Get** /api/2.30/qos-policies/members | GET qos-policies/members
-[**QosPoliciesMembersPost**](PoliciesQoSAPI.md#QosPoliciesMembersPost) | **Post** /api/2.30/qos-policies/members | POST qos-policies/members
-[**QosPoliciesPatch**](PoliciesQoSAPI.md#QosPoliciesPatch) | **Patch** /api/2.30/qos-policies | PATCH qos-policies
-[**QosPoliciesPost**](PoliciesQoSAPI.md#QosPoliciesPost) | **Post** /api/2.30/qos-policies | POST qos-policies
+[**QosPoliciesBucketsGet**](PoliciesQoSAPI.md#QosPoliciesBucketsGet) | **Get** /api/2.31/qos-policies/buckets | GET qos-policies/buckets
+[**QosPoliciesDelete**](PoliciesQoSAPI.md#QosPoliciesDelete) | **Delete** /api/2.31/qos-policies | DELETE qos-policies
+[**QosPoliciesFileSystemsGet**](PoliciesQoSAPI.md#QosPoliciesFileSystemsGet) | **Get** /api/2.31/qos-policies/file-systems | GET qos-policies/file-systems
+[**QosPoliciesGet**](PoliciesQoSAPI.md#QosPoliciesGet) | **Get** /api/2.31/qos-policies | GET qos-policies
+[**QosPoliciesMembersDelete**](PoliciesQoSAPI.md#QosPoliciesMembersDelete) | **Delete** /api/2.31/qos-policies/members | DELETE qos-policies/members
+[**QosPoliciesMembersGet**](PoliciesQoSAPI.md#QosPoliciesMembersGet) | **Get** /api/2.31/qos-policies/members | GET qos-policies/members
+[**QosPoliciesMembersPost**](PoliciesQoSAPI.md#QosPoliciesMembersPost) | **Post** /api/2.31/qos-policies/members | POST qos-policies/members
+[**QosPoliciesPatch**](PoliciesQoSAPI.md#QosPoliciesPatch) | **Patch** /api/2.31/qos-policies | PATCH qos-policies
+[**QosPoliciesPost**](PoliciesQoSAPI.md#QosPoliciesPost) | **Post** /api/2.31/qos-policies | POST qos-policies
 
 
 
@@ -33,7 +33,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -119,7 +119,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -195,7 +195,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -281,7 +281,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -365,7 +365,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -444,7 +444,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -531,7 +531,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -612,7 +612,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -691,7 +691,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

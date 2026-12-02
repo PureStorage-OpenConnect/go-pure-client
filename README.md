@@ -55,6 +55,15 @@ API token can be retrieved via running the following command on the target array
 username  local  123e4567-e89b-12d3-a456-426614174000  2099-12-12 00:00:01 PST  -
 ```
 
+### Username and password
+Available in FlashArray REST API 2.47+ and FlashBlade REST API 2.26+ clients. Storing passwords client-side is not recommended: use it only to retrieve an API token, and use the API token for all subsequent logins.
+```golang
+configuration, err := openapiclient.NewConfigurationBuilder("[ARRAY_URL]").
+	UsernamePassword(username, password).
+	DisableSSLVerification().
+	Build()
+```
+
 ### Anonymous
 An example for anonymous authentication:
 ```golang
@@ -75,6 +84,7 @@ Timeout | Sets request timeout of the default HTTP client
 OAuthWithRawTokenID | Sets OAuth authentication with raw ID token
 OAuth | Sets OAuth authentication with private key
 APIToken | Sets API token authentication
+UsernamePassword | Sets username and password authentication (FA 2.47+, FB 2.26+ clients)
 RateLimitRetries | Sets maximum number of retries while the server is overloaded (429, 503, or 500 "Server is busy")
 
 By default requests time out after 90 seconds, including reading the response
@@ -248,3 +258,4 @@ func main() {
 * [FB2.28](flashblade/FB_2_28/README.md)
 * [FB2.29](flashblade/FB_2_29/README.md)
 * [FB2.30](flashblade/FB_2_30/README.md)
+* [FB2.31](flashblade/FB_2_31/README.md)

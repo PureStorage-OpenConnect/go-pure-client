@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**ObjectStoreVirtualHostsDelete**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsDelete) | **Delete** /api/2.30/object-store-virtual-hosts | DELETE object-store-virtual-hosts
-[**ObjectStoreVirtualHostsGet**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsGet) | **Get** /api/2.30/object-store-virtual-hosts | GET object-store-virtual-hosts
-[**ObjectStoreVirtualHostsPatch**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsPatch) | **Patch** /api/2.30/object-store-virtual-hosts | PATCH object-store-virtual-hosts
-[**ObjectStoreVirtualHostsPost**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsPost) | **Post** /api/2.30/object-store-virtual-hosts | POST object-store-virtual-hosts
+[**ObjectStoreVirtualHostsDelete**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsDelete) | **Delete** /api/2.31/object-store-virtual-hosts | DELETE object-store-virtual-hosts
+[**ObjectStoreVirtualHostsGet**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsGet) | **Get** /api/2.31/object-store-virtual-hosts | GET object-store-virtual-hosts
+[**ObjectStoreVirtualHostsPatch**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsPatch) | **Patch** /api/2.31/object-store-virtual-hosts | PATCH object-store-virtual-hosts
+[**ObjectStoreVirtualHostsPost**](ObjectStoreVirtualHostsAPI.md#ObjectStoreVirtualHostsPost) | **Post** /api/2.31/object-store-virtual-hosts | POST object-store-virtual-hosts
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -104,7 +104,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -188,7 +188,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -267,7 +267,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

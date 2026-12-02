@@ -4,6 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**ExclusiveMember** | Pointer to [**Reference**](Reference.md) | Reference to the resource the exclusive policy is created for. For reusable policies this field will be null. | [optional] 
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified and cannot refer to another resource.  | [optional] [readonly] 
 **Name** | Pointer to **string** | A user-specified name. The name must be locally unique and can be changed.  | [optional] 
 **Realms** | Pointer to [**[]FixedReference**](FixedReference.md) | Reference to the realms this resource belongs to. The value is set to empty array when the resource lives outside of a realm.  | [optional] [readonly] 
@@ -31,6 +32,31 @@ will change when the set of required properties is changed
 NewSmbSharePolicyPostWithDefaults instantiates a new SmbSharePolicyPost object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetExclusiveMember
+
+`func (o *SmbSharePolicyPost) GetExclusiveMember() Reference`
+
+GetExclusiveMember returns the ExclusiveMember field if non-nil, zero value otherwise.
+
+### GetExclusiveMemberOk
+
+`func (o *SmbSharePolicyPost) GetExclusiveMemberOk() (*Reference, bool)`
+
+GetExclusiveMemberOk returns a tuple with the ExclusiveMember field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExclusiveMember
+
+`func (o *SmbSharePolicyPost) SetExclusiveMember(v Reference)`
+
+SetExclusiveMember sets ExclusiveMember field to given value.
+
+### HasExclusiveMember
+
+`func (o *SmbSharePolicyPost) HasExclusiveMember() bool`
+
+HasExclusiveMember returns a boolean if a field has been set.
 
 ### GetId
 

@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**DataEvictionPoliciesDelete**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesDelete) | **Delete** /api/2.30/data-eviction-policies | DELETE data-eviction-policies
-[**DataEvictionPoliciesFileSystemsDelete**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesFileSystemsDelete) | **Delete** /api/2.30/data-eviction-policies/file-systems | DELETE data-eviction-policies/file-systems
-[**DataEvictionPoliciesFileSystemsGet**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesFileSystemsGet) | **Get** /api/2.30/data-eviction-policies/file-systems | GET data-eviction-policies/file-systems
-[**DataEvictionPoliciesFileSystemsPost**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesFileSystemsPost) | **Post** /api/2.30/data-eviction-policies/file-systems | POST data-eviction-policies/file-systems
-[**DataEvictionPoliciesGet**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesGet) | **Get** /api/2.30/data-eviction-policies | GET data-eviction-policies
-[**DataEvictionPoliciesMembersGet**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesMembersGet) | **Get** /api/2.30/data-eviction-policies/members | GET data-eviction-policies/members
-[**DataEvictionPoliciesPatch**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesPatch) | **Patch** /api/2.30/data-eviction-policies | PATCH data-eviction-policies
-[**DataEvictionPoliciesPost**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesPost) | **Post** /api/2.30/data-eviction-policies | POST data-eviction-policies
+[**DataEvictionPoliciesDelete**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesDelete) | **Delete** /api/2.31/data-eviction-policies | DELETE data-eviction-policies
+[**DataEvictionPoliciesFileSystemsDelete**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesFileSystemsDelete) | **Delete** /api/2.31/data-eviction-policies/file-systems | DELETE data-eviction-policies/file-systems
+[**DataEvictionPoliciesFileSystemsGet**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesFileSystemsGet) | **Get** /api/2.31/data-eviction-policies/file-systems | GET data-eviction-policies/file-systems
+[**DataEvictionPoliciesFileSystemsPost**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesFileSystemsPost) | **Post** /api/2.31/data-eviction-policies/file-systems | POST data-eviction-policies/file-systems
+[**DataEvictionPoliciesGet**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesGet) | **Get** /api/2.31/data-eviction-policies | GET data-eviction-policies
+[**DataEvictionPoliciesMembersGet**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesMembersGet) | **Get** /api/2.31/data-eviction-policies/members | GET data-eviction-policies/members
+[**DataEvictionPoliciesPatch**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesPatch) | **Patch** /api/2.31/data-eviction-policies | PATCH data-eviction-policies
+[**DataEvictionPoliciesPost**](PoliciesDataEvictionAPI.md#DataEvictionPoliciesPost) | **Post** /api/2.31/data-eviction-policies | POST data-eviction-policies
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -108,7 +108,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -186,7 +186,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -272,7 +272,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -352,7 +352,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -436,7 +436,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -522,7 +522,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -601,7 +601,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

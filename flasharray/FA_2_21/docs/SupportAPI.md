@@ -4,8 +4,8 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**SupportGet**](SupportAPI.md#SupportGet) | **Get** /api/2.21/support | List connection paths
-[**SupportPatch**](SupportAPI.md#SupportPatch) | **Patch** /api/2.21/support | Create connection path
+[**SupportGet**](SupportAPI.md#SupportGet) | **Get** /api/2.21/support | List support settings
+[**SupportPatch**](SupportAPI.md#SupportPatch) | **Patch** /api/2.21/support | Update support settings
 [**SupportTestGet**](SupportAPI.md#SupportTestGet) | **Get** /api/2.21/support/test | List Everpure Support connection data
 
 
@@ -14,7 +14,7 @@ Method | HTTP request | Description
 
 > SupportGetResponse SupportGet(ctx).Authorization(authorization).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
-List connection paths
+List support settings
 
 
 
@@ -96,7 +96,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 > SupportResponse SupportPatch(ctx).Support(support).Authorization(authorization).XRequestID(xRequestID).Execute()
 
-Create connection path
+Update support settings
 
 
 

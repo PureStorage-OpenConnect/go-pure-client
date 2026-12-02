@@ -566,8 +566,8 @@ Class | Method | HTTP request | Description
 *SupportAPI* | [**SupportDiagnosticsDetailsGet**](docs/SupportAPI.md#api245supportdiagnosticsdetailsget) | **Get** /api/2.45/support-diagnostics/details | List diagnostics details
 *SupportAPI* | [**SupportDiagnosticsSettingsGet**](docs/SupportAPI.md#api245supportdiagnosticssettingsget) | **Get** /api/2.45/support-diagnostics/settings | List diagnostics tools version and last updated date
 *SupportAPI* | [**SupportDiagnosticsSettingsPatch**](docs/SupportAPI.md#api245supportdiagnosticssettingspatch) | **Patch** /api/2.45/support-diagnostics/settings | Update diagnostics tools
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api245supportget) | **Get** /api/2.45/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api245supportpatch) | **Patch** /api/2.45/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api245supportget) | **Get** /api/2.45/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api245supportpatch) | **Patch** /api/2.45/support | Update support settings
 *SupportAPI* | [**SupportRemoteAssistSessionsGet**](docs/SupportAPI.md#api245supportremoteassistsessionsget) | **Get** /api/2.45/support/remote-assist-sessions | List remote assist session
 *SupportAPI* | [**SupportRemoteAssistSessionsPatch**](docs/SupportAPI.md#api245supportremoteassistsessionspatch) | **Patch** /api/2.45/support/remote-assist-sessions | Modify remote assist session
 *SupportAPI* | [**SupportRemoteAssistSessionsSettingsGet**](docs/SupportAPI.md#api245supportremoteassistsessionssettingsget) | **Get** /api/2.45/support/remote-assist-sessions/settings | List remote assist session global settings

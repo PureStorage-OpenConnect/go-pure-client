@@ -4,38 +4,38 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**FileSystemsAuditPoliciesDelete**](FileSystemsAPI.md#FileSystemsAuditPoliciesDelete) | **Delete** /api/2.30/file-systems/audit-policies | DELETE file-systems/audit-policies
-[**FileSystemsAuditPoliciesGet**](FileSystemsAPI.md#FileSystemsAuditPoliciesGet) | **Get** /api/2.30/file-systems/audit-policies | GET file-systems/audit-policies
-[**FileSystemsAuditPoliciesPost**](FileSystemsAPI.md#FileSystemsAuditPoliciesPost) | **Post** /api/2.30/file-systems/audit-policies | POST file-systems/audit-policies
-[**FileSystemsDataEvictionPoliciesDelete**](FileSystemsAPI.md#FileSystemsDataEvictionPoliciesDelete) | **Delete** /api/2.30/file-systems/data-eviction-policies | DELETE file-systems/data-eviction-policies
-[**FileSystemsDataEvictionPoliciesGet**](FileSystemsAPI.md#FileSystemsDataEvictionPoliciesGet) | **Get** /api/2.30/file-systems/data-eviction-policies | GET file-systems/data-eviction-policies
-[**FileSystemsDataEvictionPoliciesPost**](FileSystemsAPI.md#FileSystemsDataEvictionPoliciesPost) | **Post** /api/2.30/file-systems/data-eviction-policies | POST file-systems/data-eviction-policies
-[**FileSystemsDelete**](FileSystemsAPI.md#FileSystemsDelete) | **Delete** /api/2.30/file-systems | DELETE file-systems
-[**FileSystemsGet**](FileSystemsAPI.md#FileSystemsGet) | **Get** /api/2.30/file-systems | GET file-systems
-[**FileSystemsGroupsGet**](FileSystemsAPI.md#FileSystemsGroupsGet) | **Get** /api/2.30/file-systems/groups | GET file-systems/groups
-[**FileSystemsGroupsPerformanceGet**](FileSystemsAPI.md#FileSystemsGroupsPerformanceGet) | **Get** /api/2.30/file-systems/groups/performance | GET file-systems/groups/performance
-[**FileSystemsLocksClientsGet**](FileSystemsAPI.md#FileSystemsLocksClientsGet) | **Get** /api/2.30/file-systems/locks/clients | Get a list of clients that hold active file locks
-[**FileSystemsLocksDelete**](FileSystemsAPI.md#FileSystemsLocksDelete) | **Delete** /api/2.30/file-systems/locks | Invalidate file locks
-[**FileSystemsLocksGet**](FileSystemsAPI.md#FileSystemsLocksGet) | **Get** /api/2.30/file-systems/locks | Get a list of active file locks
-[**FileSystemsLocksNlmReclamationsPost**](FileSystemsAPI.md#FileSystemsLocksNlmReclamationsPost) | **Post** /api/2.30/file-systems/locks/nlm-reclamations | Initiate NLM reclamation.
-[**FileSystemsOpenFilesDelete**](FileSystemsAPI.md#FileSystemsOpenFilesDelete) | **Delete** /api/2.30/file-systems/open-files | DELETE file-systems/open-files
-[**FileSystemsOpenFilesGet**](FileSystemsAPI.md#FileSystemsOpenFilesGet) | **Get** /api/2.30/file-systems/open-files | GET file-systems/open-files
-[**FileSystemsPatch**](FileSystemsAPI.md#FileSystemsPatch) | **Patch** /api/2.30/file-systems | PATCH file-systems
-[**FileSystemsPerformanceGet**](FileSystemsAPI.md#FileSystemsPerformanceGet) | **Get** /api/2.30/file-systems/performance | GET file-systems/performance
-[**FileSystemsPoliciesAllGet**](FileSystemsAPI.md#FileSystemsPoliciesAllGet) | **Get** /api/2.30/file-systems/policies-all | GET file-systems/policies-all
-[**FileSystemsPoliciesDelete**](FileSystemsAPI.md#FileSystemsPoliciesDelete) | **Delete** /api/2.30/file-systems/policies | DELETE file-systems/policies
-[**FileSystemsPoliciesGet**](FileSystemsAPI.md#FileSystemsPoliciesGet) | **Get** /api/2.30/file-systems/policies | GET file-systems/policies
-[**FileSystemsPoliciesPost**](FileSystemsAPI.md#FileSystemsPoliciesPost) | **Post** /api/2.30/file-systems/policies | POST file-systems/policies
-[**FileSystemsPost**](FileSystemsAPI.md#FileSystemsPost) | **Post** /api/2.30/file-systems | POST file-systems
-[**FileSystemsSessionsDelete**](FileSystemsAPI.md#FileSystemsSessionsDelete) | **Delete** /api/2.30/file-systems/sessions | Delete sessions
-[**FileSystemsSessionsGet**](FileSystemsAPI.md#FileSystemsSessionsGet) | **Get** /api/2.30/file-systems/sessions | Get a list of active sessions
-[**FileSystemsSpaceStorageClassesGet**](FileSystemsAPI.md#FileSystemsSpaceStorageClassesGet) | **Get** /api/2.30/file-systems/space/storage-classes | GET file-systems/space/storage-classes
-[**FileSystemsUserGroupQuotaPoliciesDelete**](FileSystemsAPI.md#FileSystemsUserGroupQuotaPoliciesDelete) | **Delete** /api/2.30/file-systems/user-group-quota-policies | DELETE file-systems/user-group-quota-policies
-[**FileSystemsUserGroupQuotaPoliciesGet**](FileSystemsAPI.md#FileSystemsUserGroupQuotaPoliciesGet) | **Get** /api/2.30/file-systems/user-group-quota-policies | GET file-systems/user-group-quota-policies
-[**FileSystemsUserGroupQuotaPoliciesPost**](FileSystemsAPI.md#FileSystemsUserGroupQuotaPoliciesPost) | **Post** /api/2.30/file-systems/user-group-quota-policies | POST file-systems/user-group-quota-policies
-[**FileSystemsUsersGet**](FileSystemsAPI.md#FileSystemsUsersGet) | **Get** /api/2.30/file-systems/users | GET file-systems/users
-[**FileSystemsUsersPerformanceGet**](FileSystemsAPI.md#FileSystemsUsersPerformanceGet) | **Get** /api/2.30/file-systems/users/performance | GET file-systems/users/performance
-[**FileSystemsWormDataPoliciesGet**](FileSystemsAPI.md#FileSystemsWormDataPoliciesGet) | **Get** /api/2.30/file-systems/worm-data-policies | GET file-systems/worm-data-policies
+[**FileSystemsAuditPoliciesDelete**](FileSystemsAPI.md#FileSystemsAuditPoliciesDelete) | **Delete** /api/2.31/file-systems/audit-policies | DELETE file-systems/audit-policies
+[**FileSystemsAuditPoliciesGet**](FileSystemsAPI.md#FileSystemsAuditPoliciesGet) | **Get** /api/2.31/file-systems/audit-policies | GET file-systems/audit-policies
+[**FileSystemsAuditPoliciesPost**](FileSystemsAPI.md#FileSystemsAuditPoliciesPost) | **Post** /api/2.31/file-systems/audit-policies | POST file-systems/audit-policies
+[**FileSystemsDataEvictionPoliciesDelete**](FileSystemsAPI.md#FileSystemsDataEvictionPoliciesDelete) | **Delete** /api/2.31/file-systems/data-eviction-policies | DELETE file-systems/data-eviction-policies
+[**FileSystemsDataEvictionPoliciesGet**](FileSystemsAPI.md#FileSystemsDataEvictionPoliciesGet) | **Get** /api/2.31/file-systems/data-eviction-policies | GET file-systems/data-eviction-policies
+[**FileSystemsDataEvictionPoliciesPost**](FileSystemsAPI.md#FileSystemsDataEvictionPoliciesPost) | **Post** /api/2.31/file-systems/data-eviction-policies | POST file-systems/data-eviction-policies
+[**FileSystemsDelete**](FileSystemsAPI.md#FileSystemsDelete) | **Delete** /api/2.31/file-systems | DELETE file-systems
+[**FileSystemsGet**](FileSystemsAPI.md#FileSystemsGet) | **Get** /api/2.31/file-systems | GET file-systems
+[**FileSystemsGroupsGet**](FileSystemsAPI.md#FileSystemsGroupsGet) | **Get** /api/2.31/file-systems/groups | GET file-systems/groups
+[**FileSystemsGroupsPerformanceGet**](FileSystemsAPI.md#FileSystemsGroupsPerformanceGet) | **Get** /api/2.31/file-systems/groups/performance | GET file-systems/groups/performance
+[**FileSystemsLocksClientsGet**](FileSystemsAPI.md#FileSystemsLocksClientsGet) | **Get** /api/2.31/file-systems/locks/clients | Get a list of clients that hold active file locks
+[**FileSystemsLocksDelete**](FileSystemsAPI.md#FileSystemsLocksDelete) | **Delete** /api/2.31/file-systems/locks | Invalidate file locks
+[**FileSystemsLocksGet**](FileSystemsAPI.md#FileSystemsLocksGet) | **Get** /api/2.31/file-systems/locks | Get a list of active file locks
+[**FileSystemsLocksNlmReclamationsPost**](FileSystemsAPI.md#FileSystemsLocksNlmReclamationsPost) | **Post** /api/2.31/file-systems/locks/nlm-reclamations | Initiate NLM reclamation.
+[**FileSystemsOpenFilesDelete**](FileSystemsAPI.md#FileSystemsOpenFilesDelete) | **Delete** /api/2.31/file-systems/open-files | DELETE file-systems/open-files
+[**FileSystemsOpenFilesGet**](FileSystemsAPI.md#FileSystemsOpenFilesGet) | **Get** /api/2.31/file-systems/open-files | GET file-systems/open-files
+[**FileSystemsPatch**](FileSystemsAPI.md#FileSystemsPatch) | **Patch** /api/2.31/file-systems | PATCH file-systems
+[**FileSystemsPerformanceGet**](FileSystemsAPI.md#FileSystemsPerformanceGet) | **Get** /api/2.31/file-systems/performance | GET file-systems/performance
+[**FileSystemsPoliciesAllGet**](FileSystemsAPI.md#FileSystemsPoliciesAllGet) | **Get** /api/2.31/file-systems/policies-all | GET file-systems/policies-all
+[**FileSystemsPoliciesDelete**](FileSystemsAPI.md#FileSystemsPoliciesDelete) | **Delete** /api/2.31/file-systems/policies | DELETE file-systems/policies
+[**FileSystemsPoliciesGet**](FileSystemsAPI.md#FileSystemsPoliciesGet) | **Get** /api/2.31/file-systems/policies | GET file-systems/policies
+[**FileSystemsPoliciesPost**](FileSystemsAPI.md#FileSystemsPoliciesPost) | **Post** /api/2.31/file-systems/policies | POST file-systems/policies
+[**FileSystemsPost**](FileSystemsAPI.md#FileSystemsPost) | **Post** /api/2.31/file-systems | POST file-systems
+[**FileSystemsSessionsDelete**](FileSystemsAPI.md#FileSystemsSessionsDelete) | **Delete** /api/2.31/file-systems/sessions | Delete sessions
+[**FileSystemsSessionsGet**](FileSystemsAPI.md#FileSystemsSessionsGet) | **Get** /api/2.31/file-systems/sessions | Get a list of active sessions
+[**FileSystemsSpaceStorageClassesGet**](FileSystemsAPI.md#FileSystemsSpaceStorageClassesGet) | **Get** /api/2.31/file-systems/space/storage-classes | GET file-systems/space/storage-classes
+[**FileSystemsUserGroupQuotaPoliciesDelete**](FileSystemsAPI.md#FileSystemsUserGroupQuotaPoliciesDelete) | **Delete** /api/2.31/file-systems/user-group-quota-policies | DELETE file-systems/user-group-quota-policies
+[**FileSystemsUserGroupQuotaPoliciesGet**](FileSystemsAPI.md#FileSystemsUserGroupQuotaPoliciesGet) | **Get** /api/2.31/file-systems/user-group-quota-policies | GET file-systems/user-group-quota-policies
+[**FileSystemsUserGroupQuotaPoliciesPost**](FileSystemsAPI.md#FileSystemsUserGroupQuotaPoliciesPost) | **Post** /api/2.31/file-systems/user-group-quota-policies | POST file-systems/user-group-quota-policies
+[**FileSystemsUsersGet**](FileSystemsAPI.md#FileSystemsUsersGet) | **Get** /api/2.31/file-systems/users | GET file-systems/users
+[**FileSystemsUsersPerformanceGet**](FileSystemsAPI.md#FileSystemsUsersPerformanceGet) | **Get** /api/2.31/file-systems/users/performance | GET file-systems/users/performance
+[**FileSystemsWormDataPoliciesGet**](FileSystemsAPI.md#FileSystemsWormDataPoliciesGet) | **Get** /api/2.31/file-systems/worm-data-policies | GET file-systems/worm-data-policies
 
 
 
@@ -56,7 +56,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -134,7 +134,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -220,7 +220,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -300,7 +300,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -378,7 +378,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -464,7 +464,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -544,7 +544,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -620,7 +620,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -708,7 +708,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -794,7 +794,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -878,7 +878,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -958,7 +958,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1039,7 +1039,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1125,7 +1125,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1201,7 +1201,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1275,7 +1275,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1360,7 +1360,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1444,7 +1444,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1531,7 +1531,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1617,7 +1617,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1695,7 +1695,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1781,7 +1781,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1861,7 +1861,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1945,7 +1945,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2024,7 +2024,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2107,7 +2107,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2191,7 +2191,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2269,7 +2269,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2355,7 +2355,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2437,7 +2437,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2524,7 +2524,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2608,7 +2608,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

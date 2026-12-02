@@ -7,8 +7,8 @@ Method | HTTP request | Description
 [**SupportDiagnosticsDetailsGet**](SupportAPI.md#SupportDiagnosticsDetailsGet) | **Get** /api/2.58/support-diagnostics/details | List diagnostics details
 [**SupportDiagnosticsSettingsGet**](SupportAPI.md#SupportDiagnosticsSettingsGet) | **Get** /api/2.58/support-diagnostics/settings | List diagnostics tools version and last updated date
 [**SupportDiagnosticsSettingsPatch**](SupportAPI.md#SupportDiagnosticsSettingsPatch) | **Patch** /api/2.58/support-diagnostics/settings | Update diagnostics tools
-[**SupportGet**](SupportAPI.md#SupportGet) | **Get** /api/2.58/support | List connection paths
-[**SupportPatch**](SupportAPI.md#SupportPatch) | **Patch** /api/2.58/support | Create connection path
+[**SupportGet**](SupportAPI.md#SupportGet) | **Get** /api/2.58/support | List support settings
+[**SupportPatch**](SupportAPI.md#SupportPatch) | **Patch** /api/2.58/support | Update support settings
 [**SupportRemoteAssistSessionsGet**](SupportAPI.md#SupportRemoteAssistSessionsGet) | **Get** /api/2.58/support/remote-assist-sessions | List remote assist session
 [**SupportRemoteAssistSessionsPatch**](SupportAPI.md#SupportRemoteAssistSessionsPatch) | **Patch** /api/2.58/support/remote-assist-sessions | Modify remote assist session
 [**SupportRemoteAssistSessionsSettingsGet**](SupportAPI.md#SupportRemoteAssistSessionsSettingsGet) | **Get** /api/2.58/support/remote-assist-sessions/settings | List remote assist session global settings
@@ -263,7 +263,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 > SupportGetResponse SupportGet(ctx).Authorization(authorization).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
-List connection paths
+List support settings
 
 
 
@@ -345,7 +345,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 > SupportResponse SupportPatch(ctx).Support(support).Authorization(authorization).XRequestID(xRequestID).Execute()
 
-Create connection path
+Update support settings
 
 
 

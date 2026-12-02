@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Password** | Pointer to **string** | Password used to authenticate to the array. | [optional] 
-**Username** | Pointer to **string** | Username used to authenticate to the array. | [optional] 
+**Password** | Pointer to **string** | The password used to authenticate to the array. | [optional] 
+**Username** | Pointer to **string** | The username used to authenticate to the array. | [optional] 
 
 ## Methods
 

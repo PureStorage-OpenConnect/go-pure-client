@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **DirectoryConfiguration** | Pointer to [**PresetWorkloadDirectoryConfigurationName**](PresetWorkloadDirectoryConfigurationName.md) |  | [optional] 
-**FileSystem** | Pointer to [**ReferenceWithoutType**](ReferenceWithoutType.md) | A reference to an existing file system. Supports parameterization.  | [optional] 
+**FileSystem** | Pointer to [**ReferenceWithoutType**](ReferenceWithoutType.md) | The reference to an existing file system. It supports parameterization.  | [optional] 
 
 ## Methods
 

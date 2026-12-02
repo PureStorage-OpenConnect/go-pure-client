@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 **HardLimitEnabled** | Pointer to **bool** | If set to &#x60;true&#x60;, the account&#39;s size, as defined by &#x60;quota_limit&#x60;, is used as a hard limit quota. If set to &#x60;false&#x60;, a hard limit quota will not be applied to the account, but soft quota alerts will still be sent if the account has a value set for &#x60;quota_limit&#x60;.  | [optional] 
 **ObjectCount** | Pointer to **int64** | The count of objects within the account. | [optional] [readonly] 
 **PublicAccessConfig** | Pointer to [**PublicAccessConfig**](PublicAccessConfig.md) |  | [optional] 
-**QuotaLimit** | Pointer to **int32** | The effective quota limit applied against the size of the account, displayed in bytes. If unset, the account is unlimited in size.  | [optional] 
+**QuotaLimit** | Pointer to **int64** | The effective quota limit applied against the size of the account, displayed in bytes. If unset, the account is unlimited in size.  | [optional] 
 **Realms** | Pointer to [**[]FixedReference**](FixedReference.md) | The realms containing this account.  | [optional] [readonly] 
 **Space** | Pointer to [**Space**](Space.md) | The space specification of the object store account. | [optional] 
 
@@ -237,20 +237,20 @@ HasPublicAccessConfig returns a boolean if a field has been set.
 
 ### GetQuotaLimit
 
-`func (o *ObjectStoreAccount) GetQuotaLimit() int32`
+`func (o *ObjectStoreAccount) GetQuotaLimit() int64`
 
 GetQuotaLimit returns the QuotaLimit field if non-nil, zero value otherwise.
 
 ### GetQuotaLimitOk
 
-`func (o *ObjectStoreAccount) GetQuotaLimitOk() (*int32, bool)`
+`func (o *ObjectStoreAccount) GetQuotaLimitOk() (*int64, bool)`
 
 GetQuotaLimitOk returns a tuple with the QuotaLimit field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetQuotaLimit
 
-`func (o *ObjectStoreAccount) SetQuotaLimit(v int32)`
+`func (o *ObjectStoreAccount) SetQuotaLimit(v int64)`
 
 SetQuotaLimit sets QuotaLimit field to given value.
 

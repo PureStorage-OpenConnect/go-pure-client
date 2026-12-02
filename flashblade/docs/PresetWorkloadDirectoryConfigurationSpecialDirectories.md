@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**FastRemove** | Pointer to **string** | If set to \&quot;true\&quot;, the file system or directory, when mounted, will contain a directory that can be used for fast removal of other directories. Directories can be moved into the fast remove directory in order to have them deleted, and their space freed, more quickly than a normal removal operation. Defaults to \&quot;false\&quot;. Supports parameterization.  | [optional] 
-**Snapshot** | Pointer to **string** | If set to \&quot;true\&quot;, a hidden .snapshot directory will be present in each directory of the file system when it is mounted. The .snapshot directory allows clients read access to the contents of the snapshots that have been taken of a directory. If set to \&quot;false\&quot;, the .snapshot directory will not be present in any directories within a mounted file system. Defaults to \&quot;true\&quot;. Supports parameterization.  | [optional] 
+**FastRemove** | Pointer to **string** | The flag determining if a fast removal directory is available within the mounted file system or directory. Moving directories into this location deletes them and frees space more quickly than standard removal operations. The default is &#x60;false&#x60;. It supports parameterization.  | [optional] 
+**Snapshot** | Pointer to **string** | The flag controlling the presence of a hidden &#x60;.snapshot&#x60; directory in each directory of the mounted file system. The &#x60;.snapshot&#x60; directory provides read access to directory snapshots. The default is &#x60;true&#x60;. It supports parameterization.  | [optional] 
 
 ## Methods
 

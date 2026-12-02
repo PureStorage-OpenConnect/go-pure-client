@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | The name of the configuration object, by which other configuration objects in the preset can reference it. Name must be unique across all configuration objects in the preset.  | 
+**Name** | **string** | The name of the configuration object, used by other configuration objects in the preset to reference it. The name must be unique across all configuration objects in the preset.  | 
 **Rules** | [**[]PresetWorkloadLifecycleConfigurationRule**](PresetWorkloadLifecycleConfigurationRule.md) | The lifecycle rules applied to the buckets that reference this lifecycle configuration.  | 
 
 ## Methods

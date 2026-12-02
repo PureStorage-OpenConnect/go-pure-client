@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**FileSystemReplicaLinksDelete**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksDelete) | **Delete** /api/2.30/file-system-replica-links | DELETE file-system-replica-links
-[**FileSystemReplicaLinksGet**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksGet) | **Get** /api/2.30/file-system-replica-links | GET file-system-replica-links
-[**FileSystemReplicaLinksPatch**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPatch) | **Patch** /api/2.30/file-system-replica-links | PATCH file-system-replica-links
-[**FileSystemReplicaLinksPoliciesDelete**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPoliciesDelete) | **Delete** /api/2.30/file-system-replica-links/policies | DELETE file-system-replica-links/policies
-[**FileSystemReplicaLinksPoliciesGet**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPoliciesGet) | **Get** /api/2.30/file-system-replica-links/policies | GET file-system-replica-links/policies
-[**FileSystemReplicaLinksPoliciesPost**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPoliciesPost) | **Post** /api/2.30/file-system-replica-links/policies | POST file-system-replica-links/policies
-[**FileSystemReplicaLinksPost**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPost) | **Post** /api/2.30/file-system-replica-links | POST file-system-replica-links
-[**FileSystemReplicaLinksTransferGet**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksTransferGet) | **Get** /api/2.30/file-system-replica-links/transfer | GET file-system-replica-links/transfer
+[**FileSystemReplicaLinksDelete**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksDelete) | **Delete** /api/2.31/file-system-replica-links | DELETE file-system-replica-links
+[**FileSystemReplicaLinksGet**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksGet) | **Get** /api/2.31/file-system-replica-links | GET file-system-replica-links
+[**FileSystemReplicaLinksPatch**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPatch) | **Patch** /api/2.31/file-system-replica-links | PATCH file-system-replica-links
+[**FileSystemReplicaLinksPoliciesDelete**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPoliciesDelete) | **Delete** /api/2.31/file-system-replica-links/policies | DELETE file-system-replica-links/policies
+[**FileSystemReplicaLinksPoliciesGet**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPoliciesGet) | **Get** /api/2.31/file-system-replica-links/policies | GET file-system-replica-links/policies
+[**FileSystemReplicaLinksPoliciesPost**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPoliciesPost) | **Post** /api/2.31/file-system-replica-links/policies | POST file-system-replica-links/policies
+[**FileSystemReplicaLinksPost**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksPost) | **Post** /api/2.31/file-system-replica-links | POST file-system-replica-links
+[**FileSystemReplicaLinksTransferGet**](FileSystemReplicaLinksAPI.md#FileSystemReplicaLinksTransferGet) | **Get** /api/2.31/file-system-replica-links/transfer | GET file-system-replica-links/transfer
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -114,7 +114,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -203,7 +203,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -285,7 +285,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -366,7 +366,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -457,7 +457,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -540,7 +540,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -624,7 +624,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

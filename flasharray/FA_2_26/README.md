@@ -412,8 +412,8 @@ Class | Method | HTTP request | Description
 *SubnetsAPI* | [**SubnetsPost**](docs/SubnetsAPI.md#api226subnetspost) | **Post** /api/2.26/subnets | Create subnet
 *SubscriptionAssetsAPI* | [**SubscriptionAssetsGet**](docs/SubscriptionAssetsAPI.md#api226subscriptionassetsget) | **Get** /api/2.26/subscription-assets | List subscription assets
 *SubscriptionsAPI* | [**SubscriptionsGet**](docs/SubscriptionsAPI.md#api226subscriptionsget) | **Get** /api/2.26/subscriptions | List subscriptions
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api226supportget) | **Get** /api/2.26/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api226supportpatch) | **Patch** /api/2.26/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api226supportget) | **Get** /api/2.26/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api226supportpatch) | **Patch** /api/2.26/support | Update support settings
 *SupportAPI* | [**SupportTestGet**](docs/SupportAPI.md#api226supporttestget) | **Get** /api/2.26/support/test | List Everpure Support connection data
 *SyslogAPI* | [**SyslogServersDelete**](docs/SyslogAPI.md#api226syslogserversdelete) | **Delete** /api/2.26/syslog-servers | Delete syslog server
 *SyslogAPI* | [**SyslogServersGet**](docs/SyslogAPI.md#api226syslogserversget) | **Get** /api/2.26/syslog-servers | List syslog servers

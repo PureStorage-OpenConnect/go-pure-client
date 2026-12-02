@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AllowedValues** | Pointer to [**[]ReferenceWithoutType**](ReferenceWithoutType.md) | The valid values that can be supplied to the parameter to create a workload.  | [optional] 
+**AllowedValues** | Pointer to [**[]ReferenceWithoutType**](ReferenceWithoutType.md) | The valid values accepted by the parameter to create a workload.  | [optional] 
 
 ## Methods
 

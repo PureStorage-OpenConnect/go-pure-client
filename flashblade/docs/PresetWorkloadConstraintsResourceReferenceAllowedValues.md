@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified.  | [optional] 
-**Name** | Pointer to **string** | The resource name, such as volume name, pod name, snapshot name, and so on.  | [optional] 
+**Id** | Pointer to **string** | The globally unique, system-generated ID. It cannot be modified.  | [optional] 
+**Name** | Pointer to **string** | The name of the resource, such as a volume, pod, or snapshot.  | [optional] 
 **ResourceType** | **string** | The type of resource the parameter references. Valid values include &#x60;servers&#x60;, &#x60;storage-classes&#x60;, and &#x60;remote-arrays&#x60;.  | 
 
 ## Methods

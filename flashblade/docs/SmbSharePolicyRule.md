@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 **Id** | Pointer to **string** | A non-modifiable, globally unique ID chosen by the system.  | [optional] [readonly] 
 **Name** | Pointer to **string** | Name of the object (e.g., a file system or snapshot). | [optional] [readonly] 
 **Change** | Pointer to **string** | The state of the principal&#39;s Change access permission. Valid values are &#x60;allow&#x60; and &#x60;deny&#x60;. When not set, value is &#x60;null&#x60;. When allowed, includes all access granted by the Read permission. Users can also change data within files and add or delete files and folders. When denied, these operations are explicitly blocked. If not set for any applicable rule on any applicable policy, acts as an implicit deny. If set to &#x60;allow&#x60;, implicitly sets the Read permission to &#x60;allow&#x60;. This is incompatible with explicitly setting any permission to &#x60;deny&#x60;. If set to &#x60;deny&#x60;, implicitly sets the Read permission to &#x60;deny&#x60;, and clears the Full Control permission if it is currently &#x60;allow&#x60;. This is incompatible with explicitly setting any permission to &#x60;allow&#x60;. If set to an empty string (&#x60;\&quot;\&quot;&#x60;), the value (and implicitly the Full Control permission) will be cleared. This is incompatible with explicitly setting the Full Control permission to &#x60;allow&#x60; or &#x60;deny&#x60;.  | [optional] 
+**ExclusiveMember** | Pointer to [**FixedReference**](FixedReference.md) | The reference to the exclusive member of this policy. | [optional] 
 **FullControl** | Pointer to **string** | The state of the principal&#39;s Full Control access permission. Valid values are &#x60;allow&#x60; and &#x60;deny&#x60;. When not set, value is &#x60;null&#x60;. When allowed, includes all access granted by the Change permission. Users can also change the permissions for files and folders. When denied, these operations are explicitly blocked. If not set for any applicable rule on any applicable policy, acts as an implicit deny. If set to &#x60;allow&#x60;, implicitly sets the Change and Read permissions to &#x60;allow&#x60;. This is incompatible with explicitly setting any permission to &#x60;deny&#x60;. If set to &#x60;deny&#x60;, implicitly sets the Change and Read permissions to &#x60;deny&#x60;. This is incompatible with explicitly setting any permission to &#x60;allow&#x60;. If set to an empty string (&#x60;\&quot;\&quot;&#x60;), the value will be cleared.  | [optional] 
 **Policy** | Pointer to [**FixedReference**](FixedReference.md) | The policy to which this rule belongs. | [optional] 
 **Principal** | Pointer to **string** | The user or group who is the subject of this rule, and their domain. If modifying this value, providing the domain is optional. If no domain is provided, it will be derived if possible. For example, &#x60;PURESTORAGE\\Administrator&#x60;, &#x60;samplegroup@PureStorage&#x60;, or &#x60;sampleuser&#x60;.  | [optional] 
@@ -105,6 +106,31 @@ SetChange sets Change field to given value.
 `func (o *SmbSharePolicyRule) HasChange() bool`
 
 HasChange returns a boolean if a field has been set.
+
+### GetExclusiveMember
+
+`func (o *SmbSharePolicyRule) GetExclusiveMember() FixedReference`
+
+GetExclusiveMember returns the ExclusiveMember field if non-nil, zero value otherwise.
+
+### GetExclusiveMemberOk
+
+`func (o *SmbSharePolicyRule) GetExclusiveMemberOk() (*FixedReference, bool)`
+
+GetExclusiveMemberOk returns a tuple with the ExclusiveMember field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExclusiveMember
+
+`func (o *SmbSharePolicyRule) SetExclusiveMember(v FixedReference)`
+
+SetExclusiveMember sets ExclusiveMember field to given value.
+
+### HasExclusiveMember
+
+`func (o *SmbSharePolicyRule) HasExclusiveMember() bool`
+
+HasExclusiveMember returns a boolean if a field has been set.
 
 ### GetFullControl
 

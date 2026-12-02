@@ -46,6 +46,14 @@ configuration, err := openapiclient.NewConfigurationBuilder("[ARRAY_URL]").
 	Build()
 ```
 
+An example for username and password authentication. Storing passwords client-side is not recommended: use it only to retrieve an API token, and use the API token for all subsequent logins:
+```golang
+configuration, err := openapiclient.NewConfigurationBuilder("[ARRAY_URL]").
+	UsernamePassword(username, password).
+	DisableSSLVerification().
+	Build()
+```
+
 An example for anonymous authentication:
 ```golang
 configuration, err := openapiclient.NewConfigurationBuilder("[ARRAY_URL]").
@@ -65,6 +73,7 @@ Timeout | Sets request timeout of the default HTTP client
 OAuthWithRawTokenID | Sets OAuth authentication with raw ID token
 OAuth | Sets OAuth authentication with private key
 APIToken | Sets API token authentication
+UsernamePassword | Sets username and password authentication
 
 By default requests time out after 90 seconds, including reading the response
 body. Use `Timeout` to change this, or `Timeout(0)` to disable it. When you

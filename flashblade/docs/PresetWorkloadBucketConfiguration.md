@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 **Account** | [**PresetWorkloadBucketConfigurationAccount**](PresetWorkloadBucketConfigurationAccount.md) | A reference to an existing object store account under which the buckets are created. The account is referenced, not created, by the workload and must already exist on the target array. All bucket configurations in the preset must reference the same account.  | 
 **Count** | Pointer to **string** | The number of buckets to provision. If greater than one, the naming pattern must be unique within the workload (for example, by including a &#x60;workload.configuration.index&#x60;). This value supports parameterization.  | [optional] 
 **LifecycleConfigurations** | Pointer to **[]string** | The names of the lifecycle configurations to apply to the buckets.  | [optional] 
-**Name** | **string** | The name of the configuration object, by which other configuration objects in the preset can reference it. Name must be unique across all configuration objects in the preset.  | 
+**Name** | **string** | The name of the configuration object, used by other configuration objects in the preset to reference it. The name must be unique across all configuration objects in the preset.  | 
 **NamingPatterns** | [**[]NamingPattern**](NamingPattern.md) | The naming patterns that are applied to the storage resources that are provisioned by the workload for this configuration.  | 
 **PlacementConfigurations** | **[]string** | The names of the placement configurations with which to associate the buckets.  | 
 **Versioning** | Pointer to **string** | Determines whether object versioning is enabled on the buckets. Values include &#x60;enabled&#x60; and &#x60;disabled&#x60;. If not specified, defaults to &#x60;disabled&#x60;.  | [optional] 

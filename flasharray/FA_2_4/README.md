@@ -333,8 +333,8 @@ Class | Method | HTTP request | Description
 *SubnetsAPI* | [**SubnetsGet**](docs/SubnetsAPI.md#api24subnetsget) | **Get** /api/2.4/subnets | List subnets
 *SubnetsAPI* | [**SubnetsPatch**](docs/SubnetsAPI.md#api24subnetspatch) | **Patch** /api/2.4/subnets | Modify subnet
 *SubnetsAPI* | [**SubnetsPost**](docs/SubnetsAPI.md#api24subnetspost) | **Post** /api/2.4/subnets | Create subnet
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api24supportget) | **Get** /api/2.4/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api24supportpatch) | **Patch** /api/2.4/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api24supportget) | **Get** /api/2.4/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api24supportpatch) | **Patch** /api/2.4/support | Update support settings
 *SupportAPI* | [**SupportTestGet**](docs/SupportAPI.md#api24supporttestget) | **Get** /api/2.4/support/test | List Everpure Support connection data
 *SyslogAPI* | [**SyslogServersDelete**](docs/SyslogAPI.md#api24syslogserversdelete) | **Delete** /api/2.4/syslog-servers | Delete syslog server
 *SyslogAPI* | [**SyslogServersGet**](docs/SyslogAPI.md#api24syslogserversget) | **Get** /api/2.4/syslog-servers | List syslog servers

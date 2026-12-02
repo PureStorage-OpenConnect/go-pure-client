@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **Index** | Pointer to **int32** | Index of the object in the containing array. | [optional] [readonly] 
 **Actions** | Pointer to **[]string** | The list of role-assumption actions granted by this rule to the respective role. Currently we support &#x60;sts:AssumeRoleWithSAML&#x60;, &#x60;sts:AssumeRoleWithWebIdentity&#x60; and &#x60;sts:TagSession&#x60; actions.  | [optional] 
 **Conditions** | Pointer to [**[]TrustPolicyRuleCondition**](TrustPolicyRuleCondition.md) | Conditions used to limit the scope which this rule applies to.  | [optional] 
-**Effect** | Pointer to **string** | Effect of this rule. When &#x60;allow&#x60;, the rule allows the given actions to be performed on the given resources, subject to the given conditions. Valid values include &#x60;allow&#x60;.  | [optional] [readonly] 
+**Effect** | Pointer to **string** | Effect of this rule. When &#x60;allow&#x60;, the rule allows the given actions to be performed on the given resources, subject to the given conditions. Valid values include &#x60;allow&#x60;.  | [optional] 
 **Policy** | Pointer to [**FixedReference**](FixedReference.md) | The policy to which this rule belongs. | [optional] 
 **Principals** | Pointer to [**[]ReferenceWritable**](ReferenceWritable.md) | List of Identity Providers | [optional] 
 

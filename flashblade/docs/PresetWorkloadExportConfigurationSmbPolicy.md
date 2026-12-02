@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AccessBasedEnumerationEnabled** | Pointer to **string** | If set to \&quot;true\&quot;, enables access based enumeration on the policy. When access based enumeration is enabled on a policy, files and folders within exports that are attached to the policy will be hidden from users who do not have permission to view them. If not specified, defaults to \&quot;false\&quot;. Supports parameterization.  | [optional] 
-**ContinuousAvailabilityEnabled** | Pointer to **string** | Returns a value of \&quot;true\&quot; if continuous availability is enabled on the policy. When continuous availability is enabled on a policy, file shares are accessible during otherwise disruptive scenarios such as temporary network outages, controller upgrades or failovers. If not specified, defaults to \&quot;true\&quot;. Supports parameterization.  | [optional] 
+**AccessBasedEnumerationEnabled** | Pointer to **string** | The flag enabling access-based enumeration on the policy. When enabled, files and folders within attached exports are hidden from users without view permissions. The default is &#x60;false&#x60;. It supports parameterization.  | [optional] 
+**ContinuousAvailabilityEnabled** | Pointer to **string** | The flag indicating if continuous availability is enabled on the policy. When enabled, file shares remain accessible during disruptive events, such as temporary network outages, controller upgrades, or failovers. The default is &#x60;true&#x60;. It supports parameterization.  | [optional] 
 **Rules** | Pointer to [**[]PresetWorkloadExportConfigurationSmbRule**](PresetWorkloadExportConfigurationSmbRule.md) |  | [optional] 
 
 ## Methods

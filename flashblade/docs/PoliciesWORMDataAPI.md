@@ -4,11 +4,11 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**WormDataPoliciesDelete**](PoliciesWORMDataAPI.md#WormDataPoliciesDelete) | **Delete** /api/2.30/worm-data-policies | DELETE worm-data-policies
-[**WormDataPoliciesGet**](PoliciesWORMDataAPI.md#WormDataPoliciesGet) | **Get** /api/2.30/worm-data-policies | GET worm-data-policies
-[**WormDataPoliciesMembersGet**](PoliciesWORMDataAPI.md#WormDataPoliciesMembersGet) | **Get** /api/2.30/worm-data-policies/members | GET worm-data-policies/members
-[**WormDataPoliciesPatch**](PoliciesWORMDataAPI.md#WormDataPoliciesPatch) | **Patch** /api/2.30/worm-data-policies | PATCH worm-data-policies
-[**WormDataPoliciesPost**](PoliciesWORMDataAPI.md#WormDataPoliciesPost) | **Post** /api/2.30/worm-data-policies | POST worm-data-policies
+[**WormDataPoliciesDelete**](PoliciesWORMDataAPI.md#WormDataPoliciesDelete) | **Delete** /api/2.31/worm-data-policies | DELETE worm-data-policies
+[**WormDataPoliciesGet**](PoliciesWORMDataAPI.md#WormDataPoliciesGet) | **Get** /api/2.31/worm-data-policies | GET worm-data-policies
+[**WormDataPoliciesMembersGet**](PoliciesWORMDataAPI.md#WormDataPoliciesMembersGet) | **Get** /api/2.31/worm-data-policies/members | GET worm-data-policies/members
+[**WormDataPoliciesPatch**](PoliciesWORMDataAPI.md#WormDataPoliciesPatch) | **Patch** /api/2.31/worm-data-policies | PATCH worm-data-policies
+[**WormDataPoliciesPost**](PoliciesWORMDataAPI.md#WormDataPoliciesPost) | **Post** /api/2.31/worm-data-policies | POST worm-data-policies
 
 
 
@@ -29,7 +29,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -105,7 +105,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -189,7 +189,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -275,7 +275,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -354,7 +354,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

@@ -4,19 +4,19 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**PoliciesDelete**](PoliciesSnapshotAPI.md#PoliciesDelete) | **Delete** /api/2.30/policies | DELETE policies
-[**PoliciesFileSystemReplicaLinksDelete**](PoliciesSnapshotAPI.md#PoliciesFileSystemReplicaLinksDelete) | **Delete** /api/2.30/policies/file-system-replica-links | DELETE policies/file-system-replica-links
-[**PoliciesFileSystemReplicaLinksGet**](PoliciesSnapshotAPI.md#PoliciesFileSystemReplicaLinksGet) | **Get** /api/2.30/policies/file-system-replica-links | GET policies/file-system-replica-links
-[**PoliciesFileSystemReplicaLinksPost**](PoliciesSnapshotAPI.md#PoliciesFileSystemReplicaLinksPost) | **Post** /api/2.30/policies/file-system-replica-links | POST policies/file-system-replica-links
-[**PoliciesFileSystemSnapshotsDelete**](PoliciesSnapshotAPI.md#PoliciesFileSystemSnapshotsDelete) | **Delete** /api/2.30/policies/file-system-snapshots | DELETE policies/file-system-snapshots
-[**PoliciesFileSystemSnapshotsGet**](PoliciesSnapshotAPI.md#PoliciesFileSystemSnapshotsGet) | **Get** /api/2.30/policies/file-system-snapshots | GET policies/file-system-snapshots
-[**PoliciesFileSystemsDelete**](PoliciesSnapshotAPI.md#PoliciesFileSystemsDelete) | **Delete** /api/2.30/policies/file-systems | DELETE policies/file-systems
-[**PoliciesFileSystemsGet**](PoliciesSnapshotAPI.md#PoliciesFileSystemsGet) | **Get** /api/2.30/policies/file-systems | GET policies/file-systems
-[**PoliciesFileSystemsPost**](PoliciesSnapshotAPI.md#PoliciesFileSystemsPost) | **Post** /api/2.30/policies/file-systems | POST policies/file-systems
-[**PoliciesGet**](PoliciesSnapshotAPI.md#PoliciesGet) | **Get** /api/2.30/policies | GET policies
-[**PoliciesMembersGet**](PoliciesSnapshotAPI.md#PoliciesMembersGet) | **Get** /api/2.30/policies/members | GET policies/members
-[**PoliciesPatch**](PoliciesSnapshotAPI.md#PoliciesPatch) | **Patch** /api/2.30/policies | PATCH policies
-[**PoliciesPost**](PoliciesSnapshotAPI.md#PoliciesPost) | **Post** /api/2.30/policies | POST policies
+[**PoliciesDelete**](PoliciesSnapshotAPI.md#PoliciesDelete) | **Delete** /api/2.31/policies | DELETE policies
+[**PoliciesFileSystemReplicaLinksDelete**](PoliciesSnapshotAPI.md#PoliciesFileSystemReplicaLinksDelete) | **Delete** /api/2.31/policies/file-system-replica-links | DELETE policies/file-system-replica-links
+[**PoliciesFileSystemReplicaLinksGet**](PoliciesSnapshotAPI.md#PoliciesFileSystemReplicaLinksGet) | **Get** /api/2.31/policies/file-system-replica-links | GET policies/file-system-replica-links
+[**PoliciesFileSystemReplicaLinksPost**](PoliciesSnapshotAPI.md#PoliciesFileSystemReplicaLinksPost) | **Post** /api/2.31/policies/file-system-replica-links | POST policies/file-system-replica-links
+[**PoliciesFileSystemSnapshotsDelete**](PoliciesSnapshotAPI.md#PoliciesFileSystemSnapshotsDelete) | **Delete** /api/2.31/policies/file-system-snapshots | DELETE policies/file-system-snapshots
+[**PoliciesFileSystemSnapshotsGet**](PoliciesSnapshotAPI.md#PoliciesFileSystemSnapshotsGet) | **Get** /api/2.31/policies/file-system-snapshots | GET policies/file-system-snapshots
+[**PoliciesFileSystemsDelete**](PoliciesSnapshotAPI.md#PoliciesFileSystemsDelete) | **Delete** /api/2.31/policies/file-systems | DELETE policies/file-systems
+[**PoliciesFileSystemsGet**](PoliciesSnapshotAPI.md#PoliciesFileSystemsGet) | **Get** /api/2.31/policies/file-systems | GET policies/file-systems
+[**PoliciesFileSystemsPost**](PoliciesSnapshotAPI.md#PoliciesFileSystemsPost) | **Post** /api/2.31/policies/file-systems | POST policies/file-systems
+[**PoliciesGet**](PoliciesSnapshotAPI.md#PoliciesGet) | **Get** /api/2.31/policies | GET policies
+[**PoliciesMembersGet**](PoliciesSnapshotAPI.md#PoliciesMembersGet) | **Get** /api/2.31/policies/members | GET policies/members
+[**PoliciesPatch**](PoliciesSnapshotAPI.md#PoliciesPatch) | **Patch** /api/2.31/policies | PATCH policies
+[**PoliciesPost**](PoliciesSnapshotAPI.md#PoliciesPost) | **Post** /api/2.31/policies | POST policies
 
 
 
@@ -37,7 +37,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -113,7 +113,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -194,7 +194,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -285,7 +285,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -368,7 +368,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -446,7 +446,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -532,7 +532,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -610,7 +610,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -696,7 +696,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -776,7 +776,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -862,7 +862,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -955,7 +955,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1035,7 +1035,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

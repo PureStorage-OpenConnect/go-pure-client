@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A non-modifiable, globally unique ID chosen by the system.  | [optional] [readonly] 
 **Name** | Pointer to **string** | Name of the object (e.g., a file system or snapshot). | [optional] [readonly] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **Created** | Pointer to **int64** | The maintenance window start time, measured in milliseconds since the UNIX epoch.  | [optional] [readonly] 
 **Expires** | Pointer to **int64** | The maintenance window end time, measured in milliseconds since the UNIX epoch.  | [optional] [readonly] 
 
@@ -77,6 +78,31 @@ SetName sets Name field to given value.
 `func (o *MaintenanceWindow) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *MaintenanceWindow) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *MaintenanceWindow) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *MaintenanceWindow) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *MaintenanceWindow) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetCreated
 

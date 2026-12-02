@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A non-modifiable, globally unique ID chosen by the system.  | [optional] [readonly] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **LocalRealm** | Pointer to [**FixedReference**](FixedReference.md) | Realm on the local cluster connected to the remote realm. | [optional] [readonly] 
 **RemoteRealm** | Pointer to [**FixedReference**](FixedReference.md) | Realm on the remote cluster connected to the local realm. | [optional] [readonly] 
 **Status** | Pointer to **string** | Status of the realm connection. Values include &#x60;CONNECTING&#x60;, &#x60;CONNECTED&#x60;, &#x60;DISCONNECTED&#x60; and &#x60;UNREACHABLE&#x60;.  | [optional] [readonly] 
@@ -53,6 +54,31 @@ SetId sets Id field to given value.
 `func (o *RealmConnectionPost) HasId() bool`
 
 HasId returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *RealmConnectionPost) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *RealmConnectionPost) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *RealmConnectionPost) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *RealmConnectionPost) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetLocalRealm
 

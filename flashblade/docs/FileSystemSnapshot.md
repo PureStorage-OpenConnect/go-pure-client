@@ -8,14 +8,14 @@ Name | Type | Description | Notes
 **Name** | Pointer to **string** | A user-specified name. The name must be locally unique and can be changed.  | [optional] 
 **Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **Created** | Pointer to **int64** | Creation timestamp of the object. | [optional] [readonly] 
-**Destroyed** | Pointer to **bool** | Is the file system snapshot destroyed? If not specified, defaults to &#x60;false&#x60;.  | [optional] 
+**Destroyed** | Pointer to **bool** | Is the file system snapshot destroyed? Set to &#x60;true&#x60; to destroy the snapshot, or &#x60;false&#x60; to recover a destroyed snapshot.  | [optional] 
 **Owner** | Pointer to [**FixedReference**](FixedReference.md) | A reference to the file system that owns this snapshot. If the owner is destroyed, this will be destroyed.  | [optional] 
 **OwnerDestroyed** | Pointer to **bool** | Is the owning file system destroyed? | [optional] [readonly] 
 **Policies** | Pointer to [**[]FixedLocationReference**](FixedLocationReference.md) | An array of references to the associated policies. | [optional] [readonly] 
 **Policy** | Pointer to [**FixedLocationReference**](FixedLocationReference.md) | A reference to the associated policy that drives the behavior of the snapshot.  | [optional] 
 **Source** | Pointer to [**FixedLocationReference**](FixedLocationReference.md) | A reference to the file system that was the source of the data in this snapshot. Normally this is the same as the owner, but if the snapshot is replicated, the source is the original file system.  | [optional] 
 **Suffix** | Pointer to **string** | The suffix of the snapshot, e.g., &#x60;snap1&#x60;. | [optional] [readonly] 
-**TimeRemaining** | Pointer to **int64** | Time in milliseconds before the file system snapshot is eradicated. &#x60;null&#x60; if not destroyed.  | [optional] [readonly] 
+**TimeRemaining** | Pointer to **int64** | Time in milliseconds before the file system snapshot is eradicated. &#x60;null&#x60; for policy-based snapshots and manual snapshots without keep_for.  | [optional] [readonly] 
 
 ## Methods
 

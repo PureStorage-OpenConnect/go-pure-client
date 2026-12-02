@@ -4,18 +4,18 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**NetworkInterfacesConnectorsGet**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsGet) | **Get** /api/2.30/network-interfaces/connectors | GET network-interfaces/connectors
-[**NetworkInterfacesConnectorsPatch**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsPatch) | **Patch** /api/2.30/network-interfaces/connectors | PATCH network-interfaces/connectors
-[**NetworkInterfacesConnectorsPerformanceGet**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsPerformanceGet) | **Get** /api/2.30/network-interfaces/connectors/performance | GET network connectors performance statistics
-[**NetworkInterfacesConnectorsSettingsGet**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsSettingsGet) | **Get** /api/2.30/network-interfaces/connectors/settings | GET global network settings for network connectors
-[**NetworkInterfacesDelete**](NetworkInterfacesAPI.md#NetworkInterfacesDelete) | **Delete** /api/2.30/network-interfaces | DELETE network-interfaces
-[**NetworkInterfacesGet**](NetworkInterfacesAPI.md#NetworkInterfacesGet) | **Get** /api/2.30/network-interfaces | GET network-interfaces
-[**NetworkInterfacesNeighborsGet**](NetworkInterfacesAPI.md#NetworkInterfacesNeighborsGet) | **Get** /api/2.30/network-interfaces/neighbors | List network interface neighbors
-[**NetworkInterfacesNetworkConnectionStatisticsGet**](NetworkInterfacesAPI.md#NetworkInterfacesNetworkConnectionStatisticsGet) | **Get** /api/2.30/network-interfaces/network-connection-statistics | GET network-interfaces/network-connection-statistics
-[**NetworkInterfacesPatch**](NetworkInterfacesAPI.md#NetworkInterfacesPatch) | **Patch** /api/2.30/network-interfaces | PATCH network-interfaces
-[**NetworkInterfacesPingGet**](NetworkInterfacesAPI.md#NetworkInterfacesPingGet) | **Get** /api/2.30/network-interfaces/ping | GET network-interfaces/ping
-[**NetworkInterfacesPost**](NetworkInterfacesAPI.md#NetworkInterfacesPost) | **Post** /api/2.30/network-interfaces | POST network-interfaces
-[**NetworkInterfacesTraceGet**](NetworkInterfacesAPI.md#NetworkInterfacesTraceGet) | **Get** /api/2.30/network-interfaces/trace | GET network-interfaces/trace
+[**NetworkInterfacesConnectorsGet**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsGet) | **Get** /api/2.31/network-interfaces/connectors | GET network-interfaces/connectors
+[**NetworkInterfacesConnectorsPatch**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsPatch) | **Patch** /api/2.31/network-interfaces/connectors | PATCH network-interfaces/connectors
+[**NetworkInterfacesConnectorsPerformanceGet**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsPerformanceGet) | **Get** /api/2.31/network-interfaces/connectors/performance | GET network connectors performance statistics
+[**NetworkInterfacesConnectorsSettingsGet**](NetworkInterfacesAPI.md#NetworkInterfacesConnectorsSettingsGet) | **Get** /api/2.31/network-interfaces/connectors/settings | GET global network settings for network connectors
+[**NetworkInterfacesDelete**](NetworkInterfacesAPI.md#NetworkInterfacesDelete) | **Delete** /api/2.31/network-interfaces | DELETE network-interfaces
+[**NetworkInterfacesGet**](NetworkInterfacesAPI.md#NetworkInterfacesGet) | **Get** /api/2.31/network-interfaces | GET network-interfaces
+[**NetworkInterfacesNeighborsGet**](NetworkInterfacesAPI.md#NetworkInterfacesNeighborsGet) | **Get** /api/2.31/network-interfaces/neighbors | List network interface neighbors
+[**NetworkInterfacesNetworkConnectionStatisticsGet**](NetworkInterfacesAPI.md#NetworkInterfacesNetworkConnectionStatisticsGet) | **Get** /api/2.31/network-interfaces/network-connection-statistics | GET network-interfaces/network-connection-statistics
+[**NetworkInterfacesPatch**](NetworkInterfacesAPI.md#NetworkInterfacesPatch) | **Patch** /api/2.31/network-interfaces | PATCH network-interfaces
+[**NetworkInterfacesPingGet**](NetworkInterfacesAPI.md#NetworkInterfacesPingGet) | **Get** /api/2.31/network-interfaces/ping | GET network-interfaces/ping
+[**NetworkInterfacesPost**](NetworkInterfacesAPI.md#NetworkInterfacesPost) | **Post** /api/2.31/network-interfaces | POST network-interfaces
+[**NetworkInterfacesTraceGet**](NetworkInterfacesAPI.md#NetworkInterfacesTraceGet) | **Get** /api/2.31/network-interfaces/trace | GET network-interfaces/trace
 
 
 
@@ -36,7 +36,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -118,7 +118,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -196,7 +196,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -281,7 +281,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -348,7 +348,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## NetworkInterfacesDelete
 
-> NetworkInterfacesDelete(ctx).XRequestID(xRequestID).Ids(ids).Names(names).Execute()
+> NetworkInterfacesDelete(ctx).XRequestID(xRequestID).ContextNames(contextNames).Ids(ids).Names(names).Execute()
 
 DELETE network-interfaces
 
@@ -363,7 +363,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -400,6 +400,7 @@ Other parameters are passed through a pointer to a apiNetworkInterfacesDeleteReq
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **ids** | **[]string** | Performs the operation on the single resource specified by ID. Only one value is supported; specifying multiple IDs in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
  **names** | **[]string** | Performs the operation on the single resource specified. Only one value is supported; specifying multiple values in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
 
@@ -423,7 +424,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## NetworkInterfacesGet
 
-> NetworkInterfaceGetResponse NetworkInterfacesGet(ctx).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).Execute()
+> NetworkInterfaceGetResponse NetworkInterfacesGet(ctx).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).Execute()
 
 GET network-interfaces
 
@@ -438,7 +439,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -477,6 +478,8 @@ Other parameters are passed through a pointer to a apiNetworkInterfacesGetReques
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of resource IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;name&#x60; or &#x60;names&#x60; query parameters.  | 
@@ -505,7 +508,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## NetworkInterfacesNeighborsGet
 
-> NetworkInterfaceNeighborGetResponse NetworkInterfacesNeighborsGet(ctx).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Limit(limit).LocalPortNames(localPortNames).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> NetworkInterfaceNeighborGetResponse NetworkInterfacesNeighborsGet(ctx).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Limit(limit).LocalPortNames(localPortNames).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List network interface neighbors
 
@@ -520,7 +523,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -559,6 +562,8 @@ Other parameters are passed through a pointer to a apiNetworkInterfacesNeighbors
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
@@ -602,7 +607,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -673,7 +678,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## NetworkInterfacesPatch
 
-> NetworkInterfaceResponse NetworkInterfacesPatch(ctx).NetworkInterface(networkInterface).XRequestID(xRequestID).Ids(ids).Names(names).Execute()
+> NetworkInterfaceResponse NetworkInterfacesPatch(ctx).NetworkInterface(networkInterface).XRequestID(xRequestID).ContextNames(contextNames).Ids(ids).Names(names).Execute()
 
 PATCH network-interfaces
 
@@ -688,7 +693,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -728,6 +733,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **networkInterface** | [**NetworkInterfacePatch**](NetworkInterfacePatch.md) |  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **ids** | **[]string** | Performs the operation on the single resource specified by ID. Only one value is supported; specifying multiple IDs in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
  **names** | **[]string** | Performs the operation on the single resource specified. Only one value is supported; specifying multiple values in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
 
@@ -751,7 +757,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## NetworkInterfacesPingGet
 
-> NetworkInterfacePingGetResponse NetworkInterfacesPingGet(ctx).Destination(destination).XRequestID(xRequestID).ComponentName(componentName).Count(count).PacketSize(packetSize).PrintLatency(printLatency).ResolveHostname(resolveHostname).Source(source).Execute()
+> NetworkInterfacePingGetResponse NetworkInterfacesPingGet(ctx).Destination(destination).XRequestID(xRequestID).AllowErrors(allowErrors).ComponentName(componentName).ContextNames(contextNames).ContinuationToken(continuationToken).Count(count).Limit(limit).Offset(offset).PacketSize(packetSize).PrintLatency(printLatency).ResolveHostname(resolveHostname).Source(source).Execute()
 
 GET network-interfaces/ping
 
@@ -766,7 +772,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -806,8 +812,13 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **destination** | **string** | A destination specified by user to run the network diagnosis against. Can be a hostname or an IP.  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
  **componentName** | **string** | Used by ping and trace to specify where to run the operation. Valid values are controllers and blades from hardware list. If not specified, defaults to all available controllers and selected blades.  | 
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **count** | **int32** | Used by ping to specify the number of packets to send. If not specified, defaults to 1.  | 
+ **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
+ **offset** | **int32** | The offset of the first resource to return from a collection.  | 
  **packetSize** | **int32** | Used by ping to specify the number of data bytes to be sent per packet. If not specified, defaults to 56.  | 
  **printLatency** | **bool** | Used by ping to specify whether or not to print the full user-to-user latency. If not specified, defaults to false.  | 
  **resolveHostname** | **bool** | Used by ping and trace to specify whether or not to map IP addresses to host names. If not specified, defaults to true.  | 
@@ -833,7 +844,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## NetworkInterfacesPost
 
-> NetworkInterfaceResponse NetworkInterfacesPost(ctx).Names(names).NetworkInterface(networkInterface).XRequestID(xRequestID).Execute()
+> NetworkInterfaceResponse NetworkInterfacesPost(ctx).Names(names).NetworkInterface(networkInterface).XRequestID(xRequestID).ContextNames(contextNames).Execute()
 
 POST network-interfaces
 
@@ -848,7 +859,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -889,6 +900,7 @@ Name | Type | Description  | Notes
  **names** | **[]string** | Performs the operation on the unique name specified. Only a single name is supported; specifying multiple names in comma-separated format is not allowed.  If there is not a resource that matches the specified name, then an error is returned, except when creating a new resource.  | 
  **networkInterface** | [**NetworkInterfacePost**](NetworkInterfacePost.md) |  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -910,7 +922,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## NetworkInterfacesTraceGet
 
-> NetworkInterfaceTraceGetResponse NetworkInterfacesTraceGet(ctx).Destination(destination).XRequestID(xRequestID).ComponentName(componentName).DiscoverMtu(discoverMtu).FragmentPacket(fragmentPacket).Method(method).Port(port).ResolveHostname(resolveHostname).Source(source).Execute()
+> NetworkInterfaceTraceGetResponse NetworkInterfacesTraceGet(ctx).Destination(destination).XRequestID(xRequestID).AllowErrors(allowErrors).ComponentName(componentName).ContextNames(contextNames).ContinuationToken(continuationToken).DiscoverMtu(discoverMtu).FragmentPacket(fragmentPacket).Limit(limit).Method(method).Offset(offset).Port(port).ResolveHostname(resolveHostname).Source(source).Execute()
 
 GET network-interfaces/trace
 
@@ -925,7 +937,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -965,10 +977,15 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **destination** | **string** | A destination specified by user to run the network diagnosis against. Can be a hostname or an IP.  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
  **componentName** | **string** | Used by ping and trace to specify where to run the operation. Valid values are controllers and blades from hardware list. If not specified, defaults to all available controllers and selected blades.  | 
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **discoverMtu** | **bool** | Used by trace to specify whether or not to discover the MTU along the path being traced. If not specified, defaults to false.  | 
  **fragmentPacket** | **bool** | Used by trace to specify whether or not to fragment packets. If not specified, defaults to true.  | 
+ **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
  **method** | **string** | Used by trace to specify which method to use for trace operations. Valid values are &#x60;icmp&#x60;, &#x60;tcp&#x60;, and &#x60;udp&#x60;. If not specified, defaults to &#39;udp&#39;.  | 
+ **offset** | **int32** | The offset of the first resource to return from a collection.  | 
  **port** | **string** | Used by trace to specify a destination port.  | 
  **resolveHostname** | **bool** | Used by ping and trace to specify whether or not to map IP addresses to host names. If not specified, defaults to true.  | 
  **source** | **string** | Used by ping and trace to specify the property where to start to run the specified operation. The property can be subnet or IP.  | 

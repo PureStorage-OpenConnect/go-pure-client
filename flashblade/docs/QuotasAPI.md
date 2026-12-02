@@ -4,16 +4,16 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**QuotasGroupsDelete**](QuotasAPI.md#QuotasGroupsDelete) | **Delete** /api/2.30/quotas/groups | DELETE quotas/groups
-[**QuotasGroupsGet**](QuotasAPI.md#QuotasGroupsGet) | **Get** /api/2.30/quotas/groups | GET quotas/groups
-[**QuotasGroupsPatch**](QuotasAPI.md#QuotasGroupsPatch) | **Patch** /api/2.30/quotas/groups | PATCH quotas/groups
-[**QuotasGroupsPost**](QuotasAPI.md#QuotasGroupsPost) | **Post** /api/2.30/quotas/groups | POST quotas/groups
-[**QuotasSettingsGet**](QuotasAPI.md#QuotasSettingsGet) | **Get** /api/2.30/quotas/settings | GET quotas-settings
-[**QuotasSettingsPatch**](QuotasAPI.md#QuotasSettingsPatch) | **Patch** /api/2.30/quotas/settings | PATCH quotas-settings
-[**QuotasUsersDelete**](QuotasAPI.md#QuotasUsersDelete) | **Delete** /api/2.30/quotas/users | DELETE quotas/users
-[**QuotasUsersGet**](QuotasAPI.md#QuotasUsersGet) | **Get** /api/2.30/quotas/users | GET quotas/users
-[**QuotasUsersPatch**](QuotasAPI.md#QuotasUsersPatch) | **Patch** /api/2.30/quotas/users | PATCH quotas/users
-[**QuotasUsersPost**](QuotasAPI.md#QuotasUsersPost) | **Post** /api/2.30/quotas/users | POST quotas/users
+[**QuotasGroupsDelete**](QuotasAPI.md#QuotasGroupsDelete) | **Delete** /api/2.31/quotas/groups | DELETE quotas/groups
+[**QuotasGroupsGet**](QuotasAPI.md#QuotasGroupsGet) | **Get** /api/2.31/quotas/groups | GET quotas/groups
+[**QuotasGroupsPatch**](QuotasAPI.md#QuotasGroupsPatch) | **Patch** /api/2.31/quotas/groups | PATCH quotas/groups
+[**QuotasGroupsPost**](QuotasAPI.md#QuotasGroupsPost) | **Post** /api/2.31/quotas/groups | POST quotas/groups
+[**QuotasSettingsGet**](QuotasAPI.md#QuotasSettingsGet) | **Get** /api/2.31/quotas/settings | GET quotas-settings
+[**QuotasSettingsPatch**](QuotasAPI.md#QuotasSettingsPatch) | **Patch** /api/2.31/quotas/settings | PATCH quotas-settings
+[**QuotasUsersDelete**](QuotasAPI.md#QuotasUsersDelete) | **Delete** /api/2.31/quotas/users | DELETE quotas/users
+[**QuotasUsersGet**](QuotasAPI.md#QuotasUsersGet) | **Get** /api/2.31/quotas/users | GET quotas/users
+[**QuotasUsersPatch**](QuotasAPI.md#QuotasUsersPatch) | **Patch** /api/2.31/quotas/users | PATCH quotas/users
+[**QuotasUsersPost**](QuotasAPI.md#QuotasUsersPost) | **Post** /api/2.31/quotas/users | POST quotas/users
 
 
 
@@ -34,7 +34,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -113,7 +113,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -200,7 +200,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -282,7 +282,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -363,7 +363,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -440,7 +440,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -516,7 +516,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -595,7 +595,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -682,7 +682,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -764,7 +764,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

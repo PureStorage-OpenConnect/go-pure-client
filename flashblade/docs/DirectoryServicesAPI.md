@@ -4,32 +4,32 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**DirectoryServicesGet**](DirectoryServicesAPI.md#DirectoryServicesGet) | **Get** /api/2.30/directory-services | GET directory-services
-[**DirectoryServicesLocalDirectoryServicesDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesDelete) | **Delete** /api/2.30/directory-services/local/directory-services | Delete local directory services
-[**DirectoryServicesLocalDirectoryServicesGet**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesGet) | **Get** /api/2.30/directory-services/local/directory-services | List local directory services
-[**DirectoryServicesLocalDirectoryServicesPatch**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesPatch) | **Patch** /api/2.30/directory-services/local/directory-services | Modify local directory service
-[**DirectoryServicesLocalDirectoryServicesPost**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesPost) | **Post** /api/2.30/directory-services/local/directory-services | Create local directory service
-[**DirectoryServicesLocalGroupsDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsDelete) | **Delete** /api/2.30/directory-services/local/groups | Delete local groups
-[**DirectoryServicesLocalGroupsGet**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsGet) | **Get** /api/2.30/directory-services/local/groups | List local groups
-[**DirectoryServicesLocalGroupsMembersDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsMembersDelete) | **Delete** /api/2.30/directory-services/local/groups/members | Delete local group membership
-[**DirectoryServicesLocalGroupsMembersGet**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsMembersGet) | **Get** /api/2.30/directory-services/local/groups/members | List local group memberships
-[**DirectoryServicesLocalGroupsMembersPost**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsMembersPost) | **Post** /api/2.30/directory-services/local/groups/members | Create local group membership
-[**DirectoryServicesLocalGroupsPatch**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsPatch) | **Patch** /api/2.30/directory-services/local/groups | Modify local groups
-[**DirectoryServicesLocalGroupsPost**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsPost) | **Post** /api/2.30/directory-services/local/groups | Create local group
-[**DirectoryServicesLocalUsersDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersDelete) | **Delete** /api/2.30/directory-services/local/users | Delete local users
-[**DirectoryServicesLocalUsersGet**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersGet) | **Get** /api/2.30/directory-services/local/users | List local users
-[**DirectoryServicesLocalUsersMembersDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersMembersDelete) | **Delete** /api/2.30/directory-services/local/users/members | Delete local user membership
-[**DirectoryServicesLocalUsersMembersGet**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersMembersGet) | **Get** /api/2.30/directory-services/local/users/members | List local user memberships
-[**DirectoryServicesLocalUsersMembersPost**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersMembersPost) | **Post** /api/2.30/directory-services/local/users/members | Create local user membership
-[**DirectoryServicesLocalUsersPatch**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersPatch) | **Patch** /api/2.30/directory-services/local/users | Modify local users
-[**DirectoryServicesLocalUsersPost**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersPost) | **Post** /api/2.30/directory-services/local/users | Create local user
-[**DirectoryServicesPatch**](DirectoryServicesAPI.md#DirectoryServicesPatch) | **Patch** /api/2.30/directory-services | PATCH directory-services
-[**DirectoryServicesRolesDelete**](DirectoryServicesAPI.md#DirectoryServicesRolesDelete) | **Delete** /api/2.30/directory-services/roles | DELETE directory-service/roles
-[**DirectoryServicesRolesGet**](DirectoryServicesAPI.md#DirectoryServicesRolesGet) | **Get** /api/2.30/directory-services/roles | GET directory-service/roles
-[**DirectoryServicesRolesPatch**](DirectoryServicesAPI.md#DirectoryServicesRolesPatch) | **Patch** /api/2.30/directory-services/roles | PATCH directory-service/roles
-[**DirectoryServicesRolesPost**](DirectoryServicesAPI.md#DirectoryServicesRolesPost) | **Post** /api/2.30/directory-services/roles | POST directory-service/roles
-[**DirectoryServicesTestGet**](DirectoryServicesAPI.md#DirectoryServicesTestGet) | **Get** /api/2.30/directory-services/test | GET directory-services/test
-[**DirectoryServicesTestPatch**](DirectoryServicesAPI.md#DirectoryServicesTestPatch) | **Patch** /api/2.30/directory-services/test | PATCH directory-service/test
+[**DirectoryServicesGet**](DirectoryServicesAPI.md#DirectoryServicesGet) | **Get** /api/2.31/directory-services | GET directory-services
+[**DirectoryServicesLocalDirectoryServicesDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesDelete) | **Delete** /api/2.31/directory-services/local/directory-services | Delete local directory services
+[**DirectoryServicesLocalDirectoryServicesGet**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesGet) | **Get** /api/2.31/directory-services/local/directory-services | List local directory services
+[**DirectoryServicesLocalDirectoryServicesPatch**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesPatch) | **Patch** /api/2.31/directory-services/local/directory-services | Modify local directory service
+[**DirectoryServicesLocalDirectoryServicesPost**](DirectoryServicesAPI.md#DirectoryServicesLocalDirectoryServicesPost) | **Post** /api/2.31/directory-services/local/directory-services | Create local directory service
+[**DirectoryServicesLocalGroupsDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsDelete) | **Delete** /api/2.31/directory-services/local/groups | Delete local groups
+[**DirectoryServicesLocalGroupsGet**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsGet) | **Get** /api/2.31/directory-services/local/groups | List local groups
+[**DirectoryServicesLocalGroupsMembersDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsMembersDelete) | **Delete** /api/2.31/directory-services/local/groups/members | Delete local group membership
+[**DirectoryServicesLocalGroupsMembersGet**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsMembersGet) | **Get** /api/2.31/directory-services/local/groups/members | List local group memberships
+[**DirectoryServicesLocalGroupsMembersPost**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsMembersPost) | **Post** /api/2.31/directory-services/local/groups/members | Create local group membership
+[**DirectoryServicesLocalGroupsPatch**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsPatch) | **Patch** /api/2.31/directory-services/local/groups | Modify local groups
+[**DirectoryServicesLocalGroupsPost**](DirectoryServicesAPI.md#DirectoryServicesLocalGroupsPost) | **Post** /api/2.31/directory-services/local/groups | Create local group
+[**DirectoryServicesLocalUsersDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersDelete) | **Delete** /api/2.31/directory-services/local/users | Delete local users
+[**DirectoryServicesLocalUsersGet**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersGet) | **Get** /api/2.31/directory-services/local/users | List local users
+[**DirectoryServicesLocalUsersMembersDelete**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersMembersDelete) | **Delete** /api/2.31/directory-services/local/users/members | Delete local user membership
+[**DirectoryServicesLocalUsersMembersGet**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersMembersGet) | **Get** /api/2.31/directory-services/local/users/members | List local user memberships
+[**DirectoryServicesLocalUsersMembersPost**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersMembersPost) | **Post** /api/2.31/directory-services/local/users/members | Create local user membership
+[**DirectoryServicesLocalUsersPatch**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersPatch) | **Patch** /api/2.31/directory-services/local/users | Modify local users
+[**DirectoryServicesLocalUsersPost**](DirectoryServicesAPI.md#DirectoryServicesLocalUsersPost) | **Post** /api/2.31/directory-services/local/users | Create local user
+[**DirectoryServicesPatch**](DirectoryServicesAPI.md#DirectoryServicesPatch) | **Patch** /api/2.31/directory-services | PATCH directory-services
+[**DirectoryServicesRolesDelete**](DirectoryServicesAPI.md#DirectoryServicesRolesDelete) | **Delete** /api/2.31/directory-services/roles | DELETE directory-service/roles
+[**DirectoryServicesRolesGet**](DirectoryServicesAPI.md#DirectoryServicesRolesGet) | **Get** /api/2.31/directory-services/roles | GET directory-service/roles
+[**DirectoryServicesRolesPatch**](DirectoryServicesAPI.md#DirectoryServicesRolesPatch) | **Patch** /api/2.31/directory-services/roles | PATCH directory-service/roles
+[**DirectoryServicesRolesPost**](DirectoryServicesAPI.md#DirectoryServicesRolesPost) | **Post** /api/2.31/directory-services/roles | POST directory-service/roles
+[**DirectoryServicesTestGet**](DirectoryServicesAPI.md#DirectoryServicesTestGet) | **Get** /api/2.31/directory-services/test | GET directory-services/test
+[**DirectoryServicesTestPatch**](DirectoryServicesAPI.md#DirectoryServicesTestPatch) | **Patch** /api/2.31/directory-services/test | PATCH directory-service/test
 
 
 
@@ -50,7 +50,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -132,7 +132,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -208,7 +208,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -294,7 +294,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -373,7 +373,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -451,7 +451,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -530,7 +530,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -617,7 +617,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -700,7 +700,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -790,7 +790,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -872,7 +872,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -954,7 +954,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1034,7 +1034,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1113,7 +1113,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1200,7 +1200,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1283,7 +1283,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1372,7 +1372,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1454,7 +1454,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1536,7 +1536,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1616,7 +1616,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1694,7 +1694,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1769,7 +1769,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1853,7 +1853,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1933,7 +1933,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2010,7 +2010,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2093,7 +2093,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

@@ -290,8 +290,8 @@ Class | Method | HTTP request | Description
 *SubnetsAPI* | [**SubnetsGet**](docs/SubnetsAPI.md#api23subnetsget) | **Get** /api/2.3/subnets | List subnets
 *SubnetsAPI* | [**SubnetsPatch**](docs/SubnetsAPI.md#api23subnetspatch) | **Patch** /api/2.3/subnets | Modify subnet
 *SubnetsAPI* | [**SubnetsPost**](docs/SubnetsAPI.md#api23subnetspost) | **Post** /api/2.3/subnets | Create subnet
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api23supportget) | **Get** /api/2.3/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api23supportpatch) | **Patch** /api/2.3/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api23supportget) | **Get** /api/2.3/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api23supportpatch) | **Patch** /api/2.3/support | Update support settings
 *SupportAPI* | [**SupportTestGet**](docs/SupportAPI.md#api23supporttestget) | **Get** /api/2.3/support/test | List Everpure Support connection data
 *VolumeGroupsAPI* | [**VolumeGroupsDelete**](docs/VolumeGroupsAPI.md#api23volumegroupsdelete) | **Delete** /api/2.3/volume-groups | Delete a volume group
 *VolumeGroupsAPI* | [**VolumeGroupsGet**](docs/VolumeGroupsAPI.md#api23volumegroupsget) | **Get** /api/2.3/volume-groups | List volume groups

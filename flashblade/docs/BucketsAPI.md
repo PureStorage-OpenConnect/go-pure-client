@@ -4,35 +4,35 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**BucketAuditFilterActionsGet**](BucketsAPI.md#BucketAuditFilterActionsGet) | **Get** /api/2.30/bucket-audit-filter-actions | GET bucket-audit-filter-actions
-[**BucketsAuditFiltersDelete**](BucketsAPI.md#BucketsAuditFiltersDelete) | **Delete** /api/2.30/buckets/audit-filters | DELETE buckets/audit-filters
-[**BucketsAuditFiltersGet**](BucketsAPI.md#BucketsAuditFiltersGet) | **Get** /api/2.30/buckets/audit-filters | GET buckets/audit-filters
-[**BucketsAuditFiltersPatch**](BucketsAPI.md#BucketsAuditFiltersPatch) | **Patch** /api/2.30/buckets/audit-filters | PATCH buckets/audit-filters
-[**BucketsAuditFiltersPost**](BucketsAPI.md#BucketsAuditFiltersPost) | **Post** /api/2.30/buckets/audit-filters | POST buckets/audit-filters
-[**BucketsBucketAccessPoliciesDelete**](BucketsAPI.md#BucketsBucketAccessPoliciesDelete) | **Delete** /api/2.30/buckets/bucket-access-policies | DELETE buckets/bucket-access-policies
-[**BucketsBucketAccessPoliciesGet**](BucketsAPI.md#BucketsBucketAccessPoliciesGet) | **Get** /api/2.30/buckets/bucket-access-policies | GET buckets/bucket-access-policies
-[**BucketsBucketAccessPoliciesPost**](BucketsAPI.md#BucketsBucketAccessPoliciesPost) | **Post** /api/2.30/buckets/bucket-access-policies | POST buckets/bucket-access-policies
-[**BucketsBucketAccessPoliciesRulesDelete**](BucketsAPI.md#BucketsBucketAccessPoliciesRulesDelete) | **Delete** /api/2.30/buckets/bucket-access-policies/rules | DELETE buckets/bucket-access-policies/rules
-[**BucketsBucketAccessPoliciesRulesGet**](BucketsAPI.md#BucketsBucketAccessPoliciesRulesGet) | **Get** /api/2.30/buckets/bucket-access-policies/rules | GET buckets/bucket-access-policies/rules
-[**BucketsBucketAccessPoliciesRulesPost**](BucketsAPI.md#BucketsBucketAccessPoliciesRulesPost) | **Post** /api/2.30/buckets/bucket-access-policies/rules | POST buckets/bucket-access-policies/rules
-[**BucketsCrossOriginResourceSharingPoliciesDelete**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesDelete) | **Delete** /api/2.30/buckets/cross-origin-resource-sharing-policies | DELETE buckets/cross-origin-resource-sharing-policies
-[**BucketsCrossOriginResourceSharingPoliciesGet**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesGet) | **Get** /api/2.30/buckets/cross-origin-resource-sharing-policies | GET buckets/cross-origin-resource-sharing-policies
-[**BucketsCrossOriginResourceSharingPoliciesPost**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesPost) | **Post** /api/2.30/buckets/cross-origin-resource-sharing-policies | POST buckets/cross-origin-resource-sharing-policies
-[**BucketsCrossOriginResourceSharingPoliciesRulesDelete**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesRulesDelete) | **Delete** /api/2.30/buckets/cross-origin-resource-sharing-policies/rules | DELETE buckets/cross-origin-resource-sharing-policies/rules
-[**BucketsCrossOriginResourceSharingPoliciesRulesGet**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesRulesGet) | **Get** /api/2.30/buckets/cross-origin-resource-sharing-policies/rules | GET buckets/cross-origin-resource-sharing-policies/rules
-[**BucketsCrossOriginResourceSharingPoliciesRulesPost**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesRulesPost) | **Post** /api/2.30/buckets/cross-origin-resource-sharing-policies/rules | POST buckets/cross-origin-resource-sharing-policies/rules
-[**BucketsDelete**](BucketsAPI.md#BucketsDelete) | **Delete** /api/2.30/buckets | DELETE buckets
-[**BucketsGet**](BucketsAPI.md#BucketsGet) | **Get** /api/2.30/buckets | GET buckets
-[**BucketsLifecyclePoliciesGet**](BucketsAPI.md#BucketsLifecyclePoliciesGet) | **Get** /api/2.30/buckets/lifecycle-policies | GET buckets/lifecycle-policies
-[**BucketsLifecyclePoliciesPatch**](BucketsAPI.md#BucketsLifecyclePoliciesPatch) | **Patch** /api/2.30/buckets/lifecycle-policies | PATCH buckets/lifecycle-policies
-[**BucketsLifecyclePoliciesRulesDelete**](BucketsAPI.md#BucketsLifecyclePoliciesRulesDelete) | **Delete** /api/2.30/buckets/lifecycle-policies/rules | DELETE buckets/lifecycle-policies/rules
-[**BucketsLifecyclePoliciesRulesGet**](BucketsAPI.md#BucketsLifecyclePoliciesRulesGet) | **Get** /api/2.30/buckets/lifecycle-policies/rules | GET buckets/lifecycle-policies/rules
-[**BucketsLifecyclePoliciesRulesPatch**](BucketsAPI.md#BucketsLifecyclePoliciesRulesPatch) | **Patch** /api/2.30/buckets/lifecycle-policies/rules | PATCH buckets/lifecycle-policies/rules
-[**BucketsLifecyclePoliciesRulesPost**](BucketsAPI.md#BucketsLifecyclePoliciesRulesPost) | **Post** /api/2.30/buckets/lifecycle-policies/rules | POST buckets/lifecycle-policies/rules
-[**BucketsPatch**](BucketsAPI.md#BucketsPatch) | **Patch** /api/2.30/buckets | PATCH buckets
-[**BucketsPerformanceGet**](BucketsAPI.md#BucketsPerformanceGet) | **Get** /api/2.30/buckets/performance | GET buckets/performance
-[**BucketsPost**](BucketsAPI.md#BucketsPost) | **Post** /api/2.30/buckets | POST buckets
-[**BucketsS3SpecificPerformanceGet**](BucketsAPI.md#BucketsS3SpecificPerformanceGet) | **Get** /api/2.30/buckets/s3-specific-performance | GET buckets/s3-specific-performance
+[**BucketAuditFilterActionsGet**](BucketsAPI.md#BucketAuditFilterActionsGet) | **Get** /api/2.31/bucket-audit-filter-actions | GET bucket-audit-filter-actions
+[**BucketsAuditFiltersDelete**](BucketsAPI.md#BucketsAuditFiltersDelete) | **Delete** /api/2.31/buckets/audit-filters | DELETE buckets/audit-filters
+[**BucketsAuditFiltersGet**](BucketsAPI.md#BucketsAuditFiltersGet) | **Get** /api/2.31/buckets/audit-filters | GET buckets/audit-filters
+[**BucketsAuditFiltersPatch**](BucketsAPI.md#BucketsAuditFiltersPatch) | **Patch** /api/2.31/buckets/audit-filters | PATCH buckets/audit-filters
+[**BucketsAuditFiltersPost**](BucketsAPI.md#BucketsAuditFiltersPost) | **Post** /api/2.31/buckets/audit-filters | POST buckets/audit-filters
+[**BucketsBucketAccessPoliciesDelete**](BucketsAPI.md#BucketsBucketAccessPoliciesDelete) | **Delete** /api/2.31/buckets/bucket-access-policies | DELETE buckets/bucket-access-policies
+[**BucketsBucketAccessPoliciesGet**](BucketsAPI.md#BucketsBucketAccessPoliciesGet) | **Get** /api/2.31/buckets/bucket-access-policies | GET buckets/bucket-access-policies
+[**BucketsBucketAccessPoliciesPost**](BucketsAPI.md#BucketsBucketAccessPoliciesPost) | **Post** /api/2.31/buckets/bucket-access-policies | POST buckets/bucket-access-policies
+[**BucketsBucketAccessPoliciesRulesDelete**](BucketsAPI.md#BucketsBucketAccessPoliciesRulesDelete) | **Delete** /api/2.31/buckets/bucket-access-policies/rules | DELETE buckets/bucket-access-policies/rules
+[**BucketsBucketAccessPoliciesRulesGet**](BucketsAPI.md#BucketsBucketAccessPoliciesRulesGet) | **Get** /api/2.31/buckets/bucket-access-policies/rules | GET buckets/bucket-access-policies/rules
+[**BucketsBucketAccessPoliciesRulesPost**](BucketsAPI.md#BucketsBucketAccessPoliciesRulesPost) | **Post** /api/2.31/buckets/bucket-access-policies/rules | POST buckets/bucket-access-policies/rules
+[**BucketsCrossOriginResourceSharingPoliciesDelete**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesDelete) | **Delete** /api/2.31/buckets/cross-origin-resource-sharing-policies | DELETE buckets/cross-origin-resource-sharing-policies
+[**BucketsCrossOriginResourceSharingPoliciesGet**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesGet) | **Get** /api/2.31/buckets/cross-origin-resource-sharing-policies | GET buckets/cross-origin-resource-sharing-policies
+[**BucketsCrossOriginResourceSharingPoliciesPost**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesPost) | **Post** /api/2.31/buckets/cross-origin-resource-sharing-policies | POST buckets/cross-origin-resource-sharing-policies
+[**BucketsCrossOriginResourceSharingPoliciesRulesDelete**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesRulesDelete) | **Delete** /api/2.31/buckets/cross-origin-resource-sharing-policies/rules | DELETE buckets/cross-origin-resource-sharing-policies/rules
+[**BucketsCrossOriginResourceSharingPoliciesRulesGet**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesRulesGet) | **Get** /api/2.31/buckets/cross-origin-resource-sharing-policies/rules | GET buckets/cross-origin-resource-sharing-policies/rules
+[**BucketsCrossOriginResourceSharingPoliciesRulesPost**](BucketsAPI.md#BucketsCrossOriginResourceSharingPoliciesRulesPost) | **Post** /api/2.31/buckets/cross-origin-resource-sharing-policies/rules | POST buckets/cross-origin-resource-sharing-policies/rules
+[**BucketsDelete**](BucketsAPI.md#BucketsDelete) | **Delete** /api/2.31/buckets | DELETE buckets
+[**BucketsGet**](BucketsAPI.md#BucketsGet) | **Get** /api/2.31/buckets | GET buckets
+[**BucketsLifecyclePoliciesGet**](BucketsAPI.md#BucketsLifecyclePoliciesGet) | **Get** /api/2.31/buckets/lifecycle-policies | GET buckets/lifecycle-policies
+[**BucketsLifecyclePoliciesPatch**](BucketsAPI.md#BucketsLifecyclePoliciesPatch) | **Patch** /api/2.31/buckets/lifecycle-policies | PATCH buckets/lifecycle-policies
+[**BucketsLifecyclePoliciesRulesDelete**](BucketsAPI.md#BucketsLifecyclePoliciesRulesDelete) | **Delete** /api/2.31/buckets/lifecycle-policies/rules | DELETE buckets/lifecycle-policies/rules
+[**BucketsLifecyclePoliciesRulesGet**](BucketsAPI.md#BucketsLifecyclePoliciesRulesGet) | **Get** /api/2.31/buckets/lifecycle-policies/rules | GET buckets/lifecycle-policies/rules
+[**BucketsLifecyclePoliciesRulesPatch**](BucketsAPI.md#BucketsLifecyclePoliciesRulesPatch) | **Patch** /api/2.31/buckets/lifecycle-policies/rules | PATCH buckets/lifecycle-policies/rules
+[**BucketsLifecyclePoliciesRulesPost**](BucketsAPI.md#BucketsLifecyclePoliciesRulesPost) | **Post** /api/2.31/buckets/lifecycle-policies/rules | POST buckets/lifecycle-policies/rules
+[**BucketsPatch**](BucketsAPI.md#BucketsPatch) | **Patch** /api/2.31/buckets | PATCH buckets
+[**BucketsPerformanceGet**](BucketsAPI.md#BucketsPerformanceGet) | **Get** /api/2.31/buckets/performance | GET buckets/performance
+[**BucketsPost**](BucketsAPI.md#BucketsPost) | **Post** /api/2.31/buckets | POST buckets
+[**BucketsS3SpecificPerformanceGet**](BucketsAPI.md#BucketsS3SpecificPerformanceGet) | **Get** /api/2.31/buckets/s3-specific-performance | GET buckets/s3-specific-performance
 
 
 
@@ -53,7 +53,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -136,7 +136,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -213,7 +213,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -253,8 +253,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
- **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
- **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
+ **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter.  | 
+ **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter.  | 
  **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
@@ -298,7 +298,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -378,7 +378,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -458,7 +458,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -535,7 +535,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -575,8 +575,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
- **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
- **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
+ **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter.  | 
+ **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter.  | 
  **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
@@ -620,7 +620,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -699,7 +699,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -777,7 +777,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -817,8 +817,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
- **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
- **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
+ **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter.  | 
+ **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter.  | 
  **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
@@ -863,7 +863,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -944,7 +944,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1021,7 +1021,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1061,8 +1061,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
- **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
- **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
+ **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter.  | 
+ **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter.  | 
  **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
@@ -1106,7 +1106,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1185,7 +1185,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1263,7 +1263,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1303,8 +1303,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
- **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
- **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
+ **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter.  | 
+ **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter.  | 
  **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
@@ -1349,7 +1349,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1430,7 +1430,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1506,7 +1506,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1594,7 +1594,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1634,8 +1634,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
- **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
- **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
+ **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter.  | 
+ **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter.  | 
  **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
@@ -1679,7 +1679,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1760,7 +1760,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1838,7 +1838,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1878,8 +1878,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
- **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
- **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter. This can be provided with the &#x60;ids&#x60; query parameter but not with &#x60;names&#x60;.  | 
+ **bucketIds** | **[]string** | A comma-separated list of bucket IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;bucket_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_names&#x60; query parameter.  | 
+ **bucketNames** | **[]string** | A comma-separated list of bucket names. If there is not at least one resource that matches each of the elements of &#x60;bucket_names&#x60;, then an error is returned. This cannot be provided together with the &#x60;bucket_ids&#x60; query parameter.  | 
  **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
@@ -1924,7 +1924,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2006,7 +2006,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2088,7 +2088,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2169,7 +2169,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2255,7 +2255,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2333,7 +2333,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

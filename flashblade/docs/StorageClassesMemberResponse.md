@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]StorageClassMember**](StorageClassMember.md) | Displays a list of storage class membership results.  | [optional] 
+**Items** | Pointer to [**[]StorageClassMember**](StorageClassMember.md) | The list of &#x60;storage class membership&#x60; results.  | [optional] 
 
 ## Methods
 

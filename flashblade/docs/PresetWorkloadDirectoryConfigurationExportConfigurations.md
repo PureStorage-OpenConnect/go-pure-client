@@ -4,9 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Nfs** | Pointer to **string** | The name of an NFS export configuration defined in this preset.  | [optional] 
-**Smb** | Pointer to **string** | The name of an SMB export configuration defined in this preset.  | [optional] 
-**SmbShare** | Pointer to **string** | The name of an SMB share export configuration defined in this preset.  | [optional] 
+**Nfs** | Pointer to **string** | The name of the NFS export configuration defined in the preset.  | [optional] 
+**Smb** | Pointer to **string** | The name of the SMB export configuration defined in the preset.  | [optional] 
+**SmbShare** | Pointer to **string** | The name of the SMB share export configuration defined in the preset.  | [optional] 
 
 ## Methods
 

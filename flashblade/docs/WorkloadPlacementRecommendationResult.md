@@ -4,10 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Parameters** | Pointer to [**[]WorkloadParameter**](WorkloadParameter.md) | The parameter values to pass to the preset when creating the workload based on this recommendation result.  | [optional] 
+**Parameters** | Pointer to [**[]WorkloadParameter**](WorkloadParameter.md) | The parameter values passed to the preset when creating a workload based on the recommendation result.  | [optional] 
 **Placements** | Pointer to [**[]WorkloadPlacementRecommendationPlacement**](WorkloadPlacementRecommendationPlacement.md) | The placements of the preset. (Deprecated) Use &#39;targets&#39; instead.  | [optional] [readonly] 
 **Score** | Pointer to **string** | The score of the recommendation from Pure1. Possible values include &#x60;optimal&#x60;, &#x60;optimal-with-warnings&#x60;, and &#x60;acceptable&#x60;.  | [optional] [readonly] 
-**Targets** | Pointer to [**[]WorkloadPlacementRecommendationGenericTarget**](WorkloadPlacementRecommendationGenericTarget.md) | List of all recommended arrays.  | [optional] [readonly] 
+**Targets** | Pointer to [**[]WorkloadPlacementRecommendationGenericTarget**](WorkloadPlacementRecommendationGenericTarget.md) | The list of recommended arrays.  | [optional] [readonly] 
 
 ## Methods
 

@@ -7,8 +7,8 @@ Method | HTTP request | Description
 [**SupportDiagnosticsDetailsGet**](SupportAPI.md#SupportDiagnosticsDetailsGet) | **Get** /api/2.36/support-diagnostics/details | List diagnostics details
 [**SupportDiagnosticsSettingsGet**](SupportAPI.md#SupportDiagnosticsSettingsGet) | **Get** /api/2.36/support-diagnostics/settings | List diagnostics tools version and last updated date
 [**SupportDiagnosticsSettingsPatch**](SupportAPI.md#SupportDiagnosticsSettingsPatch) | **Patch** /api/2.36/support-diagnostics/settings | Update diagnostics tools
-[**SupportGet**](SupportAPI.md#SupportGet) | **Get** /api/2.36/support | List connection paths
-[**SupportPatch**](SupportAPI.md#SupportPatch) | **Patch** /api/2.36/support | Create connection path
+[**SupportGet**](SupportAPI.md#SupportGet) | **Get** /api/2.36/support | List support settings
+[**SupportPatch**](SupportAPI.md#SupportPatch) | **Patch** /api/2.36/support | Update support settings
 [**SupportTestGet**](SupportAPI.md#SupportTestGet) | **Get** /api/2.36/support/test | List Everpure Support connection data
 
 
@@ -258,7 +258,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 > SupportGetResponse SupportGet(ctx).Authorization(authorization).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
-List connection paths
+List support settings
 
 
 
@@ -340,7 +340,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 > SupportResponse SupportPatch(ctx).Support(support).Authorization(authorization).XRequestID(xRequestID).Execute()
 
-Create connection path
+Update support settings
 
 
 

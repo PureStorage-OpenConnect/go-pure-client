@@ -4,9 +4,9 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**NodesBatchPost**](NodesAPI.md#NodesBatchPost) | **Post** /api/2.30/nodes/batch | POST nodes/batch
-[**NodesGet**](NodesAPI.md#NodesGet) | **Get** /api/2.30/nodes | GET nodes
-[**NodesPatch**](NodesAPI.md#NodesPatch) | **Patch** /api/2.30/nodes | PATCH nodes
+[**NodesBatchPost**](NodesAPI.md#NodesBatchPost) | **Post** /api/2.31/nodes/batch | POST nodes/batch
+[**NodesGet**](NodesAPI.md#NodesGet) | **Get** /api/2.31/nodes | GET nodes
+[**NodesPatch**](NodesAPI.md#NodesPatch) | **Patch** /api/2.31/nodes | PATCH nodes
 
 
 
@@ -27,7 +27,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -104,7 +104,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -187,7 +187,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

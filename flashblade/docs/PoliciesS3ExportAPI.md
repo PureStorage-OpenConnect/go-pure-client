@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**S3ExportPoliciesDelete**](PoliciesS3ExportAPI.md#S3ExportPoliciesDelete) | **Delete** /api/2.30/s3-export-policies | DELETE s3-export-policies
-[**S3ExportPoliciesGet**](PoliciesS3ExportAPI.md#S3ExportPoliciesGet) | **Get** /api/2.30/s3-export-policies | GET s3-export-policies
-[**S3ExportPoliciesPatch**](PoliciesS3ExportAPI.md#S3ExportPoliciesPatch) | **Patch** /api/2.30/s3-export-policies | PATCH s3-export-policies
-[**S3ExportPoliciesPost**](PoliciesS3ExportAPI.md#S3ExportPoliciesPost) | **Post** /api/2.30/s3-export-policies | POST s3-export-policies
-[**S3ExportPoliciesRulesDelete**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesDelete) | **Delete** /api/2.30/s3-export-policies/rules | DELETE s3-export-policies/rules
-[**S3ExportPoliciesRulesGet**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesGet) | **Get** /api/2.30/s3-export-policies/rules | GET s3-export-policies/rules
-[**S3ExportPoliciesRulesPatch**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesPatch) | **Patch** /api/2.30/s3-export-policies/rules | PATCH s3-export-policies/rules
-[**S3ExportPoliciesRulesPost**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesPost) | **Post** /api/2.30/s3-export-policies/rules | POST s3-export-policies/rules
+[**S3ExportPoliciesDelete**](PoliciesS3ExportAPI.md#S3ExportPoliciesDelete) | **Delete** /api/2.31/s3-export-policies | DELETE s3-export-policies
+[**S3ExportPoliciesGet**](PoliciesS3ExportAPI.md#S3ExportPoliciesGet) | **Get** /api/2.31/s3-export-policies | GET s3-export-policies
+[**S3ExportPoliciesPatch**](PoliciesS3ExportAPI.md#S3ExportPoliciesPatch) | **Patch** /api/2.31/s3-export-policies | PATCH s3-export-policies
+[**S3ExportPoliciesPost**](PoliciesS3ExportAPI.md#S3ExportPoliciesPost) | **Post** /api/2.31/s3-export-policies | POST s3-export-policies
+[**S3ExportPoliciesRulesDelete**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesDelete) | **Delete** /api/2.31/s3-export-policies/rules | DELETE s3-export-policies/rules
+[**S3ExportPoliciesRulesGet**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesGet) | **Get** /api/2.31/s3-export-policies/rules | GET s3-export-policies/rules
+[**S3ExportPoliciesRulesPatch**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesPatch) | **Patch** /api/2.31/s3-export-policies/rules | PATCH s3-export-policies/rules
+[**S3ExportPoliciesRulesPost**](PoliciesS3ExportAPI.md#S3ExportPoliciesRulesPost) | **Post** /api/2.31/s3-export-policies/rules | POST s3-export-policies/rules
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -108,7 +108,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -192,7 +192,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -271,7 +271,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -349,7 +349,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -426,7 +426,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -511,7 +511,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -591,7 +591,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

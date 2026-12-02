@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**ArrayConnectionsConnectionKeyGet**](ArrayConnectionsAPI.md#ArrayConnectionsConnectionKeyGet) | **Get** /api/2.30/array-connections/connection-key | GET array-connections/connection-key
-[**ArrayConnectionsConnectionKeyPost**](ArrayConnectionsAPI.md#ArrayConnectionsConnectionKeyPost) | **Post** /api/2.30/array-connections/connection-key | POST array-connections/connection-key
-[**ArrayConnectionsDelete**](ArrayConnectionsAPI.md#ArrayConnectionsDelete) | **Delete** /api/2.30/array-connections | DELETE array-connections
-[**ArrayConnectionsGet**](ArrayConnectionsAPI.md#ArrayConnectionsGet) | **Get** /api/2.30/array-connections | GET array-connections
-[**ArrayConnectionsPatch**](ArrayConnectionsAPI.md#ArrayConnectionsPatch) | **Patch** /api/2.30/array-connections | PATCH array-connections
-[**ArrayConnectionsPathGet**](ArrayConnectionsAPI.md#ArrayConnectionsPathGet) | **Get** /api/2.30/array-connections/path | GET array-connections/path
-[**ArrayConnectionsPerformanceReplicationGet**](ArrayConnectionsAPI.md#ArrayConnectionsPerformanceReplicationGet) | **Get** /api/2.30/array-connections/performance/replication | GET array-connections/performance/replication
-[**ArrayConnectionsPost**](ArrayConnectionsAPI.md#ArrayConnectionsPost) | **Post** /api/2.30/array-connections | POST array-connections
+[**ArrayConnectionsConnectionKeyGet**](ArrayConnectionsAPI.md#ArrayConnectionsConnectionKeyGet) | **Get** /api/2.31/array-connections/connection-key | GET array-connections/connection-key
+[**ArrayConnectionsConnectionKeyPost**](ArrayConnectionsAPI.md#ArrayConnectionsConnectionKeyPost) | **Post** /api/2.31/array-connections/connection-key | POST array-connections/connection-key
+[**ArrayConnectionsDelete**](ArrayConnectionsAPI.md#ArrayConnectionsDelete) | **Delete** /api/2.31/array-connections | DELETE array-connections
+[**ArrayConnectionsGet**](ArrayConnectionsAPI.md#ArrayConnectionsGet) | **Get** /api/2.31/array-connections | GET array-connections
+[**ArrayConnectionsPatch**](ArrayConnectionsAPI.md#ArrayConnectionsPatch) | **Patch** /api/2.31/array-connections | PATCH array-connections
+[**ArrayConnectionsPathGet**](ArrayConnectionsAPI.md#ArrayConnectionsPathGet) | **Get** /api/2.31/array-connections/path | GET array-connections/path
+[**ArrayConnectionsPerformanceReplicationGet**](ArrayConnectionsAPI.md#ArrayConnectionsPerformanceReplicationGet) | **Get** /api/2.31/array-connections/performance/replication | GET array-connections/performance/replication
+[**ArrayConnectionsPost**](ArrayConnectionsAPI.md#ArrayConnectionsPost) | **Post** /api/2.31/array-connections | POST array-connections
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -116,7 +116,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -192,7 +192,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -269,7 +269,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -354,7 +354,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -434,7 +434,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -519,7 +519,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -609,7 +609,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

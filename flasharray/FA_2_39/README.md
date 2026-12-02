@@ -520,8 +520,8 @@ Class | Method | HTTP request | Description
 *SupportAPI* | [**SupportDiagnosticsDetailsGet**](docs/SupportAPI.md#api239supportdiagnosticsdetailsget) | **Get** /api/2.39/support-diagnostics/details | List diagnostics details
 *SupportAPI* | [**SupportDiagnosticsSettingsGet**](docs/SupportAPI.md#api239supportdiagnosticssettingsget) | **Get** /api/2.39/support-diagnostics/settings | List diagnostics tools version and last updated date
 *SupportAPI* | [**SupportDiagnosticsSettingsPatch**](docs/SupportAPI.md#api239supportdiagnosticssettingspatch) | **Patch** /api/2.39/support-diagnostics/settings | Update diagnostics tools
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api239supportget) | **Get** /api/2.39/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api239supportpatch) | **Patch** /api/2.39/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api239supportget) | **Get** /api/2.39/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api239supportpatch) | **Patch** /api/2.39/support | Update support settings
 *SupportAPI* | [**SupportTestGet**](docs/SupportAPI.md#api239supporttestget) | **Get** /api/2.39/support/test | List Everpure Support connection data
 *SyslogAPI* | [**SyslogServersDelete**](docs/SyslogAPI.md#api239syslogserversdelete) | **Delete** /api/2.39/syslog-servers | Delete syslog server
 *SyslogAPI* | [**SyslogServersGet**](docs/SyslogAPI.md#api239syslogserversget) | **Get** /api/2.39/syslog-servers | List syslog servers

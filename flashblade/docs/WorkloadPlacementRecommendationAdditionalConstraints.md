@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**RequiredResourceReferences** | Pointer to [**[]WorkloadPlacementRecommendationResourceReference**](WorkloadPlacementRecommendationResourceReference.md) | Defines a group of resources. At least one resource from each item should be present on this target for the target to be considered an acceptable candidate for workload placement  | [optional] 
-**Targets** | Pointer to [**[]ReferenceWritable**](ReferenceWritable.md) | If specified, only consider these targets when computing placement recommendations. If not specified, the whole fleet is used to compute the recommendation. Specify targets as individual arrays or as topology groups (by setting &#x60;name&#x60; to &#x60;[group].arrays&#x60;). Responses will have targets that are individual arrays.  | [optional] 
+**RequiredResourceReferences** | Pointer to [**[]WorkloadPlacementRecommendationResourceReference**](WorkloadPlacementRecommendationResourceReference.md) | The property that defines a group of resources. At least one resource from each item must be present on the &#x60;target&#x60; for it to be considered an acceptable candidate for workload placement.  | [optional] 
+**Targets** | Pointer to [**[]ReferenceWritable**](ReferenceWritable.md) | The list of &#x60;targets&#x60; to consider when computing placement recommendations. If not specified, the entire fleet is used to compute the recommendation. Specify &#x60;targets&#x60; as individual arrays or as topology groups by setting &#x60;name&#x60; to &#x60;[group].arrays&#x60;. The resulting response contains &#x60;targets&#x60; represented as individual arrays.  | [optional] 
 
 ## Methods
 

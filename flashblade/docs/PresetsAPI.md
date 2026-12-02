@@ -4,11 +4,11 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**PresetsWorkloadDelete**](PresetsAPI.md#PresetsWorkloadDelete) | **Delete** /api/2.30/presets/workload | Delete a workload preset
-[**PresetsWorkloadGet**](PresetsAPI.md#PresetsWorkloadGet) | **Get** /api/2.30/presets/workload | List workload presets
-[**PresetsWorkloadPatch**](PresetsAPI.md#PresetsWorkloadPatch) | **Patch** /api/2.30/presets/workload | Modify a workload preset
-[**PresetsWorkloadPost**](PresetsAPI.md#PresetsWorkloadPost) | **Post** /api/2.30/presets/workload | Create a workload preset
-[**PresetsWorkloadPut**](PresetsAPI.md#PresetsWorkloadPut) | **Put** /api/2.30/presets/workload | Update a workload preset
+[**PresetsWorkloadDelete**](PresetsAPI.md#PresetsWorkloadDelete) | **Delete** /api/2.31/presets/workload | Delete a workload preset
+[**PresetsWorkloadGet**](PresetsAPI.md#PresetsWorkloadGet) | **Get** /api/2.31/presets/workload | List workload presets
+[**PresetsWorkloadPatch**](PresetsAPI.md#PresetsWorkloadPatch) | **Patch** /api/2.31/presets/workload | Modify a workload preset
+[**PresetsWorkloadPost**](PresetsAPI.md#PresetsWorkloadPost) | **Post** /api/2.31/presets/workload | Create a workload preset
+[**PresetsWorkloadPut**](PresetsAPI.md#PresetsWorkloadPut) | **Put** /api/2.31/presets/workload | Update a workload preset
 
 
 
@@ -29,7 +29,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -105,7 +105,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -183,7 +183,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -262,7 +262,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -341,7 +341,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

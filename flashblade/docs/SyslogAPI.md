@@ -4,13 +4,13 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**SyslogServersDelete**](SyslogAPI.md#SyslogServersDelete) | **Delete** /api/2.30/syslog-servers | DELETE syslog-servers
-[**SyslogServersGet**](SyslogAPI.md#SyslogServersGet) | **Get** /api/2.30/syslog-servers | GET syslog-servers
-[**SyslogServersPatch**](SyslogAPI.md#SyslogServersPatch) | **Patch** /api/2.30/syslog-servers | PATCH syslog-servers
-[**SyslogServersPost**](SyslogAPI.md#SyslogServersPost) | **Post** /api/2.30/syslog-servers | POST syslog-servers
-[**SyslogServersSettingsGet**](SyslogAPI.md#SyslogServersSettingsGet) | **Get** /api/2.30/syslog-servers/settings | GET syslog-servers/settings
-[**SyslogServersSettingsPatch**](SyslogAPI.md#SyslogServersSettingsPatch) | **Patch** /api/2.30/syslog-servers/settings | PATCH syslog-servers/settings
-[**SyslogServersTestGet**](SyslogAPI.md#SyslogServersTestGet) | **Get** /api/2.30/syslog-servers/test | GET syslog-servers/test
+[**SyslogServersDelete**](SyslogAPI.md#SyslogServersDelete) | **Delete** /api/2.31/syslog-servers | DELETE syslog-servers
+[**SyslogServersGet**](SyslogAPI.md#SyslogServersGet) | **Get** /api/2.31/syslog-servers | GET syslog-servers
+[**SyslogServersPatch**](SyslogAPI.md#SyslogServersPatch) | **Patch** /api/2.31/syslog-servers | PATCH syslog-servers
+[**SyslogServersPost**](SyslogAPI.md#SyslogServersPost) | **Post** /api/2.31/syslog-servers | POST syslog-servers
+[**SyslogServersSettingsGet**](SyslogAPI.md#SyslogServersSettingsGet) | **Get** /api/2.31/syslog-servers/settings | GET syslog-servers/settings
+[**SyslogServersSettingsPatch**](SyslogAPI.md#SyslogServersSettingsPatch) | **Patch** /api/2.31/syslog-servers/settings | PATCH syslog-servers/settings
+[**SyslogServersTestGet**](SyslogAPI.md#SyslogServersTestGet) | **Get** /api/2.31/syslog-servers/test | GET syslog-servers/test
 
 
 
@@ -31,7 +31,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -106,7 +106,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -190,7 +190,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -268,7 +268,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -345,7 +345,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -427,7 +427,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -505,7 +505,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

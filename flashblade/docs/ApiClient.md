@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A non-modifiable, globally unique ID chosen by the system.  | [optional] [readonly] 
 **Name** | Pointer to **string** | Name of the object (e.g., a file system or snapshot). | [optional] [readonly] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **AccessPolicies** | Pointer to [**[]FixedReference**](FixedReference.md) | The access policies allowed for ID Tokens issued by this API client. The bearer of an access token will be authorized to perform actions within the intersection of these policies and those of the array user specified as the JWT &#x60;sub&#x60; (subject) claim.  | [optional] [readonly] 
 **AccessTokenTtlInMs** | Pointer to **int64** | The TTL (Time To Live) duration for which the exchanged access token is valid. Measured in milliseconds.  | [optional] [readonly] 
 **Enabled** | Pointer to **bool** | If &#x60;true&#x60;, the API client is permitted to exchange ID Tokens for access tokens. API clients are disabled by default.  | [optional] 
@@ -82,6 +83,31 @@ SetName sets Name field to given value.
 `func (o *ApiClient) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *ApiClient) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *ApiClient) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *ApiClient) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *ApiClient) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetAccessPolicies
 

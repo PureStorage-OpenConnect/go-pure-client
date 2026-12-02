@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A non-modifiable, globally unique ID chosen by the system.  | [optional] [readonly] 
 **Name** | Pointer to **string** | Name of the object (e.g., a file system or snapshot). | [optional] [readonly] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **EngineId** | Pointer to **string** | An SNMP agent&#39;s adminstration domain unique name.  | [optional] [readonly] 
 **V2c** | Pointer to [**SnmpV2c**](SnmpV2c.md) |  | [optional] 
 **V3** | Pointer to [**SnmpV3**](SnmpV3.md) |  | [optional] 
@@ -79,6 +80,31 @@ SetName sets Name field to given value.
 `func (o *SnmpAgent) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *SnmpAgent) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *SnmpAgent) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *SnmpAgent) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *SnmpAgent) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetEngineId
 

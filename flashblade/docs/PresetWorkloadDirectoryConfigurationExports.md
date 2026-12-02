@@ -5,8 +5,8 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ExportConfigurations** | Pointer to [**PresetWorkloadDirectoryConfigurationExportConfigurations**](PresetWorkloadDirectoryConfigurationExportConfigurations.md) | The name of NFS, SMB, or SMB share configurations defined in the preset. This can be either an NFS configuration, or an SMB configuration, or both. If an SMB share configuration is specified, SMB configuration must also be specified.  | [optional] 
-**NamingPatterns** | Pointer to [**[]NamingPattern**](NamingPattern.md) | A naming pattern for the name of the export used by clients to mount the file system or directory. Export names must be unique within the same protocol+server combination.  | [optional] 
-**Servers** | Pointer to **[]string** | An optional reference to a parameterized server resource. Defaults to _array_server if no parameter is specified.  | [optional] 
+**NamingPatterns** | Pointer to [**[]NamingPattern**](NamingPattern.md) | The naming pattern for the export used by clients to mount the file system or directory. The export name must be unique within the same protocol and server combination.  | [optional] 
+**Servers** | Pointer to **[]string** | The optional reference to a parameterized server resource. The default is &#x60;_array_server&#x60; if no parameter is specified.  | [optional] 
 
 ## Methods
 

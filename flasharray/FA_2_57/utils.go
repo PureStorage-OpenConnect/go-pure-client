@@ -17,6 +17,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"net/http"
 	"reflect"
 	"sync"
 	"time"
@@ -228,29 +229,29 @@ func buildOAuthToken(userName, issuer, keyId, clientId, privateKeyPassword strin
 	return tokenString, nil
 }
 
-// API token authenticator. Safe for concurrent use by multiple goroutines.
-type APITokenAuthenticator struct {
-	apiToken *string // immutable after construction
+// sessionLogin sends the login request that creates an X-Auth-Token session.
+type sessionLogin interface {
+	login(ctx context.Context, authorizationAPI AuthorizationAPIService) (*http.Response, error)
+}
+
+// sessionAuthenticator holds the logic shared by authenticators that log in
+// to get an X-Auth-Token session and log it out on Close.
+// Safe for concurrent use by multiple goroutines.
+type sessionAuthenticator struct {
+	credentials sessionLogin // immutable after construction
 
 	mu          sync.Mutex // guards accessToken
 	accessToken *string
 	refresher   sharedCallRefresher
 }
 
-// Creates a new API token authenticator
-func NewAPITokenAuthenticator(apiToken string) *APITokenAuthenticator {
-	return &APITokenAuthenticator{
-		apiToken: &apiToken,
-	}
-}
-
-func (t *APITokenAuthenticator) currentAccessToken() *string {
+func (t *sessionAuthenticator) currentAccessToken() *string {
 	t.mu.Lock()
 	defer t.mu.Unlock()
 	return t.accessToken
 }
 
-// Refreshes API access token by logging in again. Concurrent calls share a
+// Refreshes the session token by logging in again. Concurrent calls share a
 // single refresh.
 //
 // The previous session is deliberately not logged out. A refresh is normally
@@ -259,12 +260,9 @@ func (t *APITokenAuthenticator) currentAccessToken() *string {
 // issued, or a 403), logging it out would kill the session other goroutines
 // are using and start a chain of refreshes. A still-valid session is left to
 // expire on the array; Close logs out the current one.
-func (t *APITokenAuthenticator) RefreshAccessToken(ctx context.Context, authorizationAPI AuthorizationAPIService) error {
+func (t *sessionAuthenticator) RefreshAccessToken(ctx context.Context, authorizationAPI AuthorizationAPIService) error {
 	return t.refresher.do(ctx, func() error {
-		_, response, err := authorizationAPI.LoginPost(ctx).
-			APIToken(*t.apiToken).
-			Execute()
-
+		response, err := t.credentials.login(ctx, authorizationAPI)
 		if err != nil {
 			return fmt.Errorf("failed to retrieve access token with error: %w", err)
 		}
@@ -279,7 +277,7 @@ func (t *APITokenAuthenticator) RefreshAccessToken(ctx context.Context, authoriz
 }
 
 // Sets authentication header X-Auth-Token, gets authentication token if required.
-func (t *APITokenAuthenticator) SetAuthHeader(ctx context.Context, authorizationAPI AuthorizationAPIService, headers map[string]string) error {
+func (t *sessionAuthenticator) SetAuthHeader(ctx context.Context, authorizationAPI AuthorizationAPIService, headers map[string]string) error {
 	accessToken := t.currentAccessToken()
 	if accessToken == nil {
 		err := t.RefreshAccessToken(ctx, authorizationAPI)
@@ -296,7 +294,7 @@ func (t *APITokenAuthenticator) SetAuthHeader(ctx context.Context, authorization
 }
 
 // Closes authenticator - logs out if a client was previously logged in
-func (t *APITokenAuthenticator) Close(ctx context.Context, authorizationAPI AuthorizationAPIService) error {
+func (t *sessionAuthenticator) Close(ctx context.Context, authorizationAPI AuthorizationAPIService) error {
 	token := t.currentAccessToken()
 	if token == nil {
 		return nil
@@ -315,9 +313,52 @@ func (t *APITokenAuthenticator) Close(ctx context.Context, authorizationAPI Auth
 	return nil
 }
 
-// Checks if access token is expired - can't check for API token, return true only when token is not set
-func (t *APITokenAuthenticator) IsAccessTokenExpired(ctx context.Context) bool {
+// Checks if access token is expired - can't check for a session token, return true only when token is not set
+func (t *sessionAuthenticator) IsAccessTokenExpired(ctx context.Context) bool {
 	return t.currentAccessToken() == nil
+}
+
+type apiTokenLogin struct {
+	apiToken string
+}
+
+func (l apiTokenLogin) login(ctx context.Context, authorizationAPI AuthorizationAPIService) (*http.Response, error) {
+	_, response, err := authorizationAPI.LoginPost(ctx).APIToken(l.apiToken).Execute()
+	return response, err
+}
+
+// API token authenticator. Safe for concurrent use by multiple goroutines.
+type APITokenAuthenticator struct {
+	sessionAuthenticator
+}
+
+// Creates a new API token authenticator
+func NewAPITokenAuthenticator(apiToken string) *APITokenAuthenticator {
+	return &APITokenAuthenticator{sessionAuthenticator{credentials: apiTokenLogin{apiToken}}}
+}
+
+type usernamePasswordLogin struct {
+	username, password string
+}
+
+func (l usernamePasswordLogin) login(ctx context.Context, authorizationAPI AuthorizationAPIService) (*http.Response, error) {
+	_, response, err := authorizationAPI.LoginPost(ctx).
+		Login(LoginPost{Username: &l.username, Password: &l.password}).
+		Execute()
+	return response, err
+}
+
+// Username and password authenticator. Safe for concurrent use by multiple goroutines.
+type UsernamePasswordAuthenticator struct {
+	sessionAuthenticator
+}
+
+// Creates a new authenticator that logs in with a username and password
+func NewUsernamePasswordAuthenticator(username, password string) (*UsernamePasswordAuthenticator, error) {
+	if username == "" || password == "" {
+		return nil, errors.New("both username and password are required")
+	}
+	return &UsernamePasswordAuthenticator{sessionAuthenticator{credentials: usernamePasswordLogin{username, password}}}, nil
 }
 
 // PtrBool is a helper routine that returns a pointer to given boolean value.

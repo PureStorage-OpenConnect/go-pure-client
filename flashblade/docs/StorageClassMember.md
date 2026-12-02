@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Member** | Pointer to [**FixedReference**](FixedReference.md) | A reference to the storage class member. | [optional] 
-**StorageClass** | Pointer to [**FixedReferenceWithoutId**](FixedReferenceWithoutId.md) | A reference to the storage class. | [optional] 
+**Member** | Pointer to [**FixedReference**](FixedReference.md) | A reference to the &#x60;storage class member&#x60;. | [optional] 
+**StorageClass** | Pointer to [**FixedReferenceWithoutId**](FixedReferenceWithoutId.md) | A reference to the &#x60;storage class&#x60;. | [optional] 
 
 ## Methods
 

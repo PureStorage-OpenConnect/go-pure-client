@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**PublicKeysDelete**](PublicKeysAPI.md#PublicKeysDelete) | **Delete** /api/2.30/public-keys | Delete public key configurations
-[**PublicKeysGet**](PublicKeysAPI.md#PublicKeysGet) | **Get** /api/2.30/public-keys | List public key configurations
-[**PublicKeysPost**](PublicKeysAPI.md#PublicKeysPost) | **Post** /api/2.30/public-keys | Create public key configurations
-[**PublicKeysUsesGet**](PublicKeysAPI.md#PublicKeysUsesGet) | **Get** /api/2.30/public-keys/uses | GET public-keys/uses
+[**PublicKeysDelete**](PublicKeysAPI.md#PublicKeysDelete) | **Delete** /api/2.31/public-keys | Delete public key configurations
+[**PublicKeysGet**](PublicKeysAPI.md#PublicKeysGet) | **Get** /api/2.31/public-keys | List public key configurations
+[**PublicKeysPost**](PublicKeysAPI.md#PublicKeysPost) | **Post** /api/2.31/public-keys | Create public key configurations
+[**PublicKeysUsesGet**](PublicKeysAPI.md#PublicKeysUsesGet) | **Get** /api/2.31/public-keys/uses | GET public-keys/uses
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -103,7 +103,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -185,7 +185,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -262,7 +262,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

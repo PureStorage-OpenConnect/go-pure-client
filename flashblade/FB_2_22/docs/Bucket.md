@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 **PublicAccessConfig** | Pointer to [**PublicAccessConfig**](PublicAccessConfig.md) |  | [optional] 
 **PublicStatus** | Pointer to **string** | Bucket&#39;s public status. Valid values include &#x60;bucket-and-objects-not-public&#x60;, &#x60;only-authorized-users-of-this-account&#x60; and &#x60;public&#x60;.  | [optional] [readonly] 
 **QosPolicy** | Pointer to [**FixedReference**](FixedReference.md) | The QoS policy for the bucket defines the performance controls that can be applied to the aggregate performance of all the clients accessing the bucket. If no policy is configured for a bucket, then no performance controls are applied to it.  | [optional] 
-**QuotaLimit** | Pointer to **int32** | The effective quota limit applied against the size of the bucket, displayed in bytes. If unset, the bucket is unlimited in size.  | [optional] 
+**QuotaLimit** | Pointer to **int64** | The effective quota limit applied against the size of the bucket, displayed in bytes. If unset, the bucket is unlimited in size.  | [optional] 
 **RetentionLock** | Pointer to **string** | If set to &#x60;ratcheted&#x60;, then &#x60;object_lock_config.default_retention_mode&#x60; cannot be changed if set to &#x60;compliance&#x60;. In this case, the value of &#x60;object_lock_config.default_retention&#x60; can only be increased and &#x60;object_lock_config.default_retention_mode&#x60; cannot be changed once set to &#x60;compliance&#x60;. Valid values are &#x60;unlocked&#x60; and &#x60;ratcheted&#x60;. Contact Pure Technical Services to change &#x60;ratcheted&#x60; to &#x60;unlocked&#x60;.  | [optional] 
 **Space** | Pointer to [**Space**](Space.md) | The space specification of the bucket. | [optional] 
 **StorageClass** | Pointer to [**StorageClassInfo**](StorageClassInfo.md) |  | [optional] 
@@ -397,20 +397,20 @@ HasQosPolicy returns a boolean if a field has been set.
 
 ### GetQuotaLimit
 
-`func (o *Bucket) GetQuotaLimit() int32`
+`func (o *Bucket) GetQuotaLimit() int64`
 
 GetQuotaLimit returns the QuotaLimit field if non-nil, zero value otherwise.
 
 ### GetQuotaLimitOk
 
-`func (o *Bucket) GetQuotaLimitOk() (*int32, bool)`
+`func (o *Bucket) GetQuotaLimitOk() (*int64, bool)`
 
 GetQuotaLimitOk returns a tuple with the QuotaLimit field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetQuotaLimit
 
-`func (o *Bucket) SetQuotaLimit(v int32)`
+`func (o *Bucket) SetQuotaLimit(v int64)`
 
 SetQuotaLimit sets QuotaLimit field to given value.
 

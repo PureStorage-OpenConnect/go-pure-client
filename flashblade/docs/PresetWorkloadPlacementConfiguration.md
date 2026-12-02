@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | The name of the configuration object, by which other configuration objects in the preset can reference it. Name must be unique across all configuration objects in the preset.  | 
+**Name** | **string** | The name of the configuration object, used by other configuration objects in the preset to reference it. The name must be unique across all configuration objects in the preset.  | 
 **QosConfigurations** | Pointer to **[]string** | The names of the QoS configurations to apply to the storage resources (such as volumes) in the placement. The limits defined in the QoS configurations will be shared across all storage resources in the placement.  | [optional] 
 **StorageClass** | [**ReferenceWritable**](ReferenceWritable.md) | The storage class to which the placement and its associated storage resources may be deployed. Supports parameterization.  | 
 **Targets** | Pointer to [**[]ReferenceWritable**](ReferenceWritable.md) | The target arrays for this placement configuration. Must reference &#x60;remote-arrays&#x60; resources. If not specified, the targets default to the context of the executing API. Supports parameterization.  | [optional] 

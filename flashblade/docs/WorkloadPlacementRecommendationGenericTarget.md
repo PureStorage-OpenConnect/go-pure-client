@@ -6,13 +6,13 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified.  | [optional] 
 **Name** | Pointer to **string** | The resource name, such as volume name, pod name, snapshot name, and so on.  | [optional] 
-**ResourceType** | Pointer to **string** | Type of the object (full name of the endpoint). Valid values are &#x60;hosts&#x60;, &#x60;host-groups&#x60;, &#x60;network-interfaces&#x60;, &#x60;pods&#x60;, &#x60;ports&#x60;, &#x60;pod-replica-links&#x60;, &#x60;subnets&#x60;, &#x60;volumes&#x60;, &#x60;volume-snapshots&#x60;, &#x60;volume-groups&#x60;, &#x60;directories&#x60;, &#x60;policies/nfs&#x60;, &#x60;policies/smb&#x60;, &#x60;policies/snapshot&#x60;, etc.  | [optional] 
+**ResourceType** | Pointer to **string** | Type of the object (full name of the endpoint). Valid values are &#x60;hosts&#x60;, &#x60;host-groups&#x60;, &#x60;network-interfaces&#x60;, &#x60;pods&#x60;, &#x60;ports&#x60;, &#x60;pod-replica-links&#x60;, &#x60;subnets&#x60;, &#x60;volumes&#x60;, &#x60;volume-snapshots&#x60;, &#x60;volume-groups&#x60;, &#x60;directories&#x60;, &#x60;servers&#x60;, &#x60;policies/nfs&#x60;, &#x60;policies/smb&#x60;, &#x60;policies/snapshot&#x60;, etc.  | [optional] 
 **Capacity** | Pointer to **int64** | The usable capacity of the target, measured in bytes.  | [optional] 
 **CapacityUsedProjections** | Pointer to [**WorkloadPlacementRecommendationTargetCapacityUsedProjections**](WorkloadPlacementRecommendationTargetCapacityUsedProjections.md) |  | [optional] 
 **LoadProjections** | Pointer to [**WorkloadPlacementRecommendationTargetLoadProjections**](WorkloadPlacementRecommendationTargetLoadProjections.md) |  | [optional] 
 **Model** | Pointer to **string** | The model of the target. For example, &#x60;FA-X20R2&#x60;.  | [optional] 
-**PeriodicReplicationConfigurations** | Pointer to **[]string** | The preset periodic replication configurations in which this array should be used.  | [optional] 
-**PlacementConfigurations** | Pointer to **[]string** | The preset placement configurations in which this array should be used.  | [optional] 
+**PeriodicReplicationConfigurations** | Pointer to **[]string** | The preset periodic replication configurations supported by the array.  | [optional] 
+**PlacementConfigurations** | Pointer to **[]string** | The preset placement configurations supported by the array.  | [optional] 
 **Warnings** | Pointer to [**[]WorkloadPlacementRecommendationWarning**](WorkloadPlacementRecommendationWarning.md) | The warnings for the target.  | [optional] 
 
 ## Methods

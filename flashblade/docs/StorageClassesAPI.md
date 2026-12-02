@@ -4,7 +4,7 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**StorageClassesMembersGet**](StorageClassesAPI.md#StorageClassesMembersGet) | **Get** /api/2.30/storage-classes/members | GET storage-classes/members
+[**StorageClassesMembersGet**](StorageClassesAPI.md#StorageClassesMembersGet) | **Get** /api/2.31/storage-classes/members | GET storage-classes/members
 
 
 
@@ -25,7 +25,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -71,7 +71,7 @@ Name | Type | Description  | Notes
  **memberNames** | **[]string** | A comma-separated list of member names.  | 
  **offset** | **int32** | The offset of the first resource to return from a collection.  | 
  **sort** | **[]string** | Sort the response by the specified fields (in descending order if &#39;-&#39; is appended to the field name). NOTE: If you provide a sort you will not get a &#x60;continuation_token&#x60; in the response.  | 
- **storageClassNames** | **[]string** | Selects storage classes by name. Enter multiple names in comma-separated format.  | 
+ **storageClassNames** | **[]string** | The comma-separated list of &#x60;storage class&#x60; &#x60;names&#x60; to select.  | 
 
 ### Return type
 
