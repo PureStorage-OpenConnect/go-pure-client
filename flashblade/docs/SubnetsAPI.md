@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**SubnetsDelete**](SubnetsAPI.md#SubnetsDelete) | **Delete** /api/2.30/subnets | DELETE subnets
-[**SubnetsGet**](SubnetsAPI.md#SubnetsGet) | **Get** /api/2.30/subnets | GET subnets
-[**SubnetsPatch**](SubnetsAPI.md#SubnetsPatch) | **Patch** /api/2.30/subnets | PATCH subnets
-[**SubnetsPost**](SubnetsAPI.md#SubnetsPost) | **Post** /api/2.30/subnets | POST subnets
+[**SubnetsDelete**](SubnetsAPI.md#SubnetsDelete) | **Delete** /api/2.31/subnets | DELETE subnets
+[**SubnetsGet**](SubnetsAPI.md#SubnetsGet) | **Get** /api/2.31/subnets | GET subnets
+[**SubnetsPatch**](SubnetsAPI.md#SubnetsPatch) | **Patch** /api/2.31/subnets | PATCH subnets
+[**SubnetsPost**](SubnetsAPI.md#SubnetsPost) | **Post** /api/2.31/subnets | POST subnets
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -103,7 +103,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -185,7 +185,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -263,7 +263,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

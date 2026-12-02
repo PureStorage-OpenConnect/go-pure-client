@@ -4,10 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AuthenticationCredentials** | Pointer to [**AuthenticationCredentials**](AuthenticationCredentials.md) | Credentials used to authenticate to this remote array.  | [optional] 
-**CaCertificate** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | Certificate used to verify the certificate presented by the remote target. If specified, the &#x60;resource_type&#x60; must be &#x60;certificates&#x60;. This field is mutually exclusive with &#x60;ca_certificate_group&#x60;.  | [optional] 
-**CaCertificateGroup** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | Certificate group used to verify the certificate presented by the remote target. If specified, the &#x60;resource_type&#x60; must be &#x60;certificate-groups&#x60;. This field is mutually exclusive with &#x60;ca_certificate&#x60;.  | [optional] 
-**ManagementAddress** | Pointer to **string** | Management address or host name of the remote array to be added to the fleet.  | [optional] 
+**AuthenticationCredentials** | Pointer to [**AuthenticationCredentials**](AuthenticationCredentials.md) | The credentials used to authenticate to this remote array.  | [optional] 
+**CaCertificate** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | The certificate used to verify the certificate presented by the remote target. If specified, the &#x60;resource_type&#x60; must be &#x60;certificates&#x60;. This field is mutually exclusive with &#x60;ca_certificate_group&#x60;.  | [optional] 
+**CaCertificateGroup** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | The certificate group used to verify the certificate presented by the remote target. If specified, the &#x60;resource_type&#x60; must be &#x60;certificate-groups&#x60;. This field is mutually exclusive with &#x60;ca_certificate&#x60;.  | [optional] 
+**ManagementAddress** | Pointer to **string** | The management address or host name of the remote array to be added to the fleet.  | [optional] 
 
 ## Methods
 

@@ -44,7 +44,7 @@ type Bucket struct {
 	// The QoS policy for the bucket defines the performance controls that can be applied to the aggregate performance of all the clients accessing the bucket. If no policy is configured for a bucket, then no performance controls are applied to it.
 	QosPolicy *FixedReference `json:"qos_policy,omitempty"`
 	// The effective quota limit applied against the size of the bucket, displayed in bytes. If unset, the bucket is unlimited in size.
-	QuotaLimit *int32 `json:"quota_limit,omitempty"`
+	QuotaLimit *int64 `json:"quota_limit,omitempty"`
 	// If set to `ratcheted`, then `object_lock_config.default_retention_mode` cannot be changed if set to `compliance`. In this case, the value of `object_lock_config.default_retention` can only be increased and `object_lock_config.default_retention_mode` cannot be changed once set to `compliance`. Valid values are `unlocked` and `ratcheted`. Contact Pure Technical Services to change `ratcheted` to `unlocked`.
 	RetentionLock *string `json:"retention_lock,omitempty"`
 	// The space specification of the bucket.
@@ -524,9 +524,9 @@ func (o *Bucket) SetQosPolicy(v FixedReference) {
 }
 
 // GetQuotaLimit returns the QuotaLimit field value if set, zero value otherwise.
-func (o *Bucket) GetQuotaLimit() int32 {
+func (o *Bucket) GetQuotaLimit() int64 {
 	if o == nil || IsNil(o.QuotaLimit) {
-		var ret int32
+		var ret int64
 		return ret
 	}
 	return *o.QuotaLimit
@@ -534,7 +534,7 @@ func (o *Bucket) GetQuotaLimit() int32 {
 
 // GetQuotaLimitOk returns a tuple with the QuotaLimit field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *Bucket) GetQuotaLimitOk() (*int32, bool) {
+func (o *Bucket) GetQuotaLimitOk() (*int64, bool) {
 	if o == nil || IsNil(o.QuotaLimit) {
 		return nil, false
 	}
@@ -550,8 +550,8 @@ func (o *Bucket) HasQuotaLimit() bool {
 	return false
 }
 
-// SetQuotaLimit gets a reference to the given int32 and assigns it to the QuotaLimit field.
-func (o *Bucket) SetQuotaLimit(v int32) {
+// SetQuotaLimit gets a reference to the given int64 and assigns it to the QuotaLimit field.
+func (o *Bucket) SetQuotaLimit(v int64) {
 	o.QuotaLimit = &v
 }
 

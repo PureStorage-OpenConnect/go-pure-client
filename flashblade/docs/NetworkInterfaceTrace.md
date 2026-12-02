@@ -4,6 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **ComponentName** | Pointer to **string** | Name of the component running the check. | [optional] [readonly] 
 **Destination** | Pointer to **string** | The destination address or hostname provided in the request that the operation is run against.  | [optional] [readonly] 
 **Details** | Pointer to **string** | Giant text block that contains raw output of the operation and a client needs to parse.  | [optional] [readonly] 
@@ -27,6 +28,31 @@ will change when the set of required properties is changed
 NewNetworkInterfaceTraceWithDefaults instantiates a new NetworkInterfaceTrace object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetContext
+
+`func (o *NetworkInterfaceTrace) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *NetworkInterfaceTrace) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *NetworkInterfaceTrace) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *NetworkInterfaceTrace) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetComponentName
 

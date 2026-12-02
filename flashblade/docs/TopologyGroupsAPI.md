@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**TopologyGroupsArraysGet**](TopologyGroupsAPI.md#TopologyGroupsArraysGet) | **Get** /api/2.30/topology-groups/arrays | List topology group arrays
-[**TopologyGroupsDelete**](TopologyGroupsAPI.md#TopologyGroupsDelete) | **Delete** /api/2.30/topology-groups | Delete topology groups
-[**TopologyGroupsGet**](TopologyGroupsAPI.md#TopologyGroupsGet) | **Get** /api/2.30/topology-groups | List topology groups
-[**TopologyGroupsMembersDelete**](TopologyGroupsAPI.md#TopologyGroupsMembersDelete) | **Delete** /api/2.30/topology-groups/members | Remove topology group members
-[**TopologyGroupsMembersGet**](TopologyGroupsAPI.md#TopologyGroupsMembersGet) | **Get** /api/2.30/topology-groups/members | List topology group members
-[**TopologyGroupsMembersPost**](TopologyGroupsAPI.md#TopologyGroupsMembersPost) | **Post** /api/2.30/topology-groups/members | Add topology group members
-[**TopologyGroupsPatch**](TopologyGroupsAPI.md#TopologyGroupsPatch) | **Patch** /api/2.30/topology-groups | Modify topology groups
-[**TopologyGroupsPost**](TopologyGroupsAPI.md#TopologyGroupsPost) | **Post** /api/2.30/topology-groups | Create topology groups
+[**TopologyGroupsArraysGet**](TopologyGroupsAPI.md#TopologyGroupsArraysGet) | **Get** /api/2.31/topology-groups/arrays | List topology group arrays
+[**TopologyGroupsDelete**](TopologyGroupsAPI.md#TopologyGroupsDelete) | **Delete** /api/2.31/topology-groups | Delete topology groups
+[**TopologyGroupsGet**](TopologyGroupsAPI.md#TopologyGroupsGet) | **Get** /api/2.31/topology-groups | List topology groups
+[**TopologyGroupsMembersDelete**](TopologyGroupsAPI.md#TopologyGroupsMembersDelete) | **Delete** /api/2.31/topology-groups/members | Remove topology group members
+[**TopologyGroupsMembersGet**](TopologyGroupsAPI.md#TopologyGroupsMembersGet) | **Get** /api/2.31/topology-groups/members | List topology group members
+[**TopologyGroupsMembersPost**](TopologyGroupsAPI.md#TopologyGroupsMembersPost) | **Post** /api/2.31/topology-groups/members | Add topology group members
+[**TopologyGroupsPatch**](TopologyGroupsAPI.md#TopologyGroupsPatch) | **Patch** /api/2.31/topology-groups | Modify topology groups
+[**TopologyGroupsPost**](TopologyGroupsAPI.md#TopologyGroupsPost) | **Post** /api/2.31/topology-groups | Create topology groups
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -79,8 +79,8 @@ Name | Type | Description  | Notes
  **memberNames** | **[]string** | A comma-separated list of member names.  | 
  **offset** | **int32** | The offset of the first resource to return from a collection.  | 
  **sort** | **[]string** | Sort the response by the specified fields (in descending order if &#39;-&#39; is appended to the field name). NOTE: If you provide a sort you will not get a &#x60;continuation_token&#x60; in the response.  | 
- **topologyGroupIds** | **[]string** | Selects topology groups by ID. Enter multiple IDs in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
- **topologyGroupNames** | **[]string** | Selects topology groups by name. Enter multiple names in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
+ **topologyGroupIds** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by ID. Multiple IDs must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
+ **topologyGroupNames** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by name. Multiple names must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
  **totalItemCount** | **bool** | If set to &#x60;true&#x60;, the &#x60;total_item_count&#x60; matching the specified query parameters is calculated and returned in the response. If set to &#x60;false&#x60;, the &#x60;total_item_count&#x60; is &#x60;null&#x60; in the response. This may speed up queries where the &#x60;total_item_count&#x60; is large. If not specified, defaults to &#x60;false&#x60;.  | 
 
 ### Return type
@@ -118,7 +118,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -194,7 +194,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -238,7 +238,7 @@ Name | Type | Description  | Notes
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of resource IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;name&#x60; or &#x60;names&#x60; query parameters.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
- **listAllParents** | **bool** | When set to &#x60;true&#x60;, the results returned are expanded to also include all ancestors of every topology group matching &#x60;names&#x60; or &#x60;ids&#x60;. This may only be specified if &#x60;names&#x60; or &#x60;ids&#x60; is also specified. If not specified, defaults to &#x60;false&#x60;.  | 
+ **listAllParents** | **bool** | The flag that, when set to &#x60;true&#x60;, expands the results to include all ancestors of every &#x60;topology group&#x60; matching the provided &#x60;names&#x60; or &#x60;ids&#x60;. This parameter may only be specified if &#x60;names&#x60; or &#x60;ids&#x60; is also provided. If not specified, this value defaults to &#x60;false&#x60;.  | 
  **names** | **[]string** | Performs the operation on the unique names specified. Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  If there is not at least one resource that matches each of the elements of &#x60;names&#x60;, then an error is returned, except when creating new resources.  | 
  **offset** | **int32** | The offset of the first resource to return from a collection.  | 
  **sort** | **[]string** | Sort the response by the specified fields (in descending order if &#39;-&#39; is appended to the field name). NOTE: If you provide a sort you will not get a &#x60;continuation_token&#x60; in the response.  | 
@@ -279,7 +279,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -319,8 +319,8 @@ Name | Type | Description  | Notes
  **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **memberIds** | **[]string** | A comma-separated list of member IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;member_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;member_names&#x60; query parameter.  | 
  **memberNames** | **[]string** | A comma-separated list of member names.  | 
- **topologyGroupIds** | **[]string** | Selects topology groups by ID. Enter multiple IDs in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
- **topologyGroupNames** | **[]string** | Selects topology groups by name. Enter multiple names in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
+ **topologyGroupIds** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by ID. Multiple IDs must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
+ **topologyGroupNames** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by name. Multiple names must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
 
 ### Return type
 
@@ -357,7 +357,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -403,10 +403,10 @@ Name | Type | Description  | Notes
  **memberIds** | **[]string** | A comma-separated list of member IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;member_ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;member_names&#x60; query parameter.  | 
  **memberNames** | **[]string** | A comma-separated list of member names.  | 
  **offset** | **int32** | The offset of the first resource to return from a collection.  | 
- **recursive** | **bool** | If set to &#x60;true&#x60;, recursively includes all members of a specified topology group. Must be used with &#x60;topology_group_names&#x60; or &#x60;topology_group_ids&#x60;. If not specified, defaults to &#x60;false&#x60;.  | 
+ **recursive** | **bool** | The flag that, when set to &#x60;true&#x60;, recursively includes all members of a specified &#x60;topology group&#x60;. This parameter must be used in conjunction with &#x60;topology_group_names&#x60; or &#x60;topology_group_ids&#x60;. If not specified, this value defaults to &#x60;false&#x60;.  | 
  **sort** | **[]string** | Sort the response by the specified fields (in descending order if &#39;-&#39; is appended to the field name). NOTE: If you provide a sort you will not get a &#x60;continuation_token&#x60; in the response.  | 
- **topologyGroupIds** | **[]string** | Selects topology groups by ID. Enter multiple IDs in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
- **topologyGroupNames** | **[]string** | Selects topology groups by name. Enter multiple names in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
+ **topologyGroupIds** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by ID. Multiple IDs must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
+ **topologyGroupNames** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by name. Multiple names must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
  **totalItemCount** | **bool** | If set to &#x60;true&#x60;, the &#x60;total_item_count&#x60; matching the specified query parameters is calculated and returned in the response. If set to &#x60;false&#x60;, the &#x60;total_item_count&#x60; is &#x60;null&#x60; in the response. This may speed up queries where the &#x60;total_item_count&#x60; is large. If not specified, defaults to &#x60;false&#x60;.  | 
 
 ### Return type
@@ -444,7 +444,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -485,8 +485,8 @@ Name | Type | Description  | Notes
  **members** | [**TgroupMembersPost**](TgroupMembersPost.md) |  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
- **topologyGroupIds** | **[]string** | Selects topology groups by ID. Enter multiple IDs in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
- **topologyGroupNames** | **[]string** | Selects topology groups by name. Enter multiple names in comma-separated format. One of the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
+ **topologyGroupIds** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by ID. Multiple IDs must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
+ **topologyGroupNames** | **[]string** | The parameter that selects &#x60;topology groups&#x60; by name. Multiple names must be entered in a comma-separated format. Either the &#x60;topology_group_ids&#x60; or &#x60;topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
 
 ### Return type
 
@@ -523,7 +523,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -566,8 +566,8 @@ Name | Type | Description  | Notes
  **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **ids** | **[]string** | A comma-separated list of resource IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;name&#x60; or &#x60;names&#x60; query parameters.  | 
  **names** | **[]string** | Performs the operation on the unique names specified. Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  If there is not at least one resource that matches each of the elements of &#x60;names&#x60;, then an error is returned, except when creating new resources.  | 
- **toParentTopologyGroupIds** | **[]string** | Moves selected topology groups to the specified parent topology group by ID. One of the &#x60;to_parent_topology_group_ids&#x60; or &#x60;to_parent_topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
- **toParentTopologyGroupNames** | **[]string** | Moves selected topology groups to the specified parent topology group by name. One of the &#x60;to_parent_topology_group_ids&#x60; or &#x60;to_parent_topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
+ **toParentTopologyGroupIds** | **[]string** | The operation that moves selected &#x60;topology groups&#x60; to a specified parent group by ID. Either the &#x60;to_parent_topology_group_ids&#x60; or &#x60;to_parent_topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
+ **toParentTopologyGroupNames** | **[]string** | The operation that moves selected &#x60;topology groups&#x60; to a specified parent group by name. Either the &#x60;to_parent_topology_group_ids&#x60; or &#x60;to_parent_topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
 
 ### Return type
 
@@ -604,7 +604,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -645,8 +645,8 @@ Name | Type | Description  | Notes
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **names** | **[]string** | Performs the operation on the unique names specified. Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  If there is not at least one resource that matches each of the elements of &#x60;names&#x60;, then an error is returned, except when creating new resources.  | 
- **parentTopologyGroupIds** | **[]string** | Assigns selected topology groups to the specified parent topology group by ID. One of the &#x60;parent_topology_group_ids&#x60; or &#x60;parent_topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
- **parentTopologyGroupNames** | **[]string** | Assigns selected topology groups to the specified parent topology group by name. One of the &#x60;parent_topology_group_ids&#x60; or &#x60;parent_topology_group_names&#x60; parameters is required, but they cannot be set together.  | 
+ **parentTopologyGroupIds** | **[]string** | The operation that assigns selected &#x60;topology groups&#x60; to a specified parent group. Either the &#x60;parent_topology_group_ids&#x60; or &#x60;parent_topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
+ **parentTopologyGroupNames** | **[]string** | The operation that assigns selected &#x60;topology groups&#x60; to the specified parent topology group by name. Either the &#x60;parent_topology_group_ids&#x60; or &#x60;parent_topology_group_names&#x60; parameter is required, but they cannot be set together.  | 
 
 ### Return type
 

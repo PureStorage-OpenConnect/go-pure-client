@@ -35,7 +35,7 @@ type ObjectStoreAccount struct {
 	ObjectCount        *int64              `json:"object_count,omitempty"`
 	PublicAccessConfig *PublicAccessConfig `json:"public_access_config,omitempty"`
 	// The effective quota limit applied against the size of the account, displayed in bytes. If unset, the account is unlimited in size.
-	QuotaLimit *int32 `json:"quota_limit,omitempty"`
+	QuotaLimit *int64 `json:"quota_limit,omitempty"`
 	// The realms containing this account.
 	Realms []FixedReference `json:"realms,omitempty"`
 	// The space specification of the object store account.
@@ -316,9 +316,9 @@ func (o *ObjectStoreAccount) SetPublicAccessConfig(v PublicAccessConfig) {
 }
 
 // GetQuotaLimit returns the QuotaLimit field value if set, zero value otherwise.
-func (o *ObjectStoreAccount) GetQuotaLimit() int32 {
+func (o *ObjectStoreAccount) GetQuotaLimit() int64 {
 	if o == nil || IsNil(o.QuotaLimit) {
-		var ret int32
+		var ret int64
 		return ret
 	}
 	return *o.QuotaLimit
@@ -326,7 +326,7 @@ func (o *ObjectStoreAccount) GetQuotaLimit() int32 {
 
 // GetQuotaLimitOk returns a tuple with the QuotaLimit field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *ObjectStoreAccount) GetQuotaLimitOk() (*int32, bool) {
+func (o *ObjectStoreAccount) GetQuotaLimitOk() (*int64, bool) {
 	if o == nil || IsNil(o.QuotaLimit) {
 		return nil, false
 	}
@@ -342,8 +342,8 @@ func (o *ObjectStoreAccount) HasQuotaLimit() bool {
 	return false
 }
 
-// SetQuotaLimit gets a reference to the given int32 and assigns it to the QuotaLimit field.
-func (o *ObjectStoreAccount) SetQuotaLimit(v int32) {
+// SetQuotaLimit gets a reference to the given int64 and assigns it to the QuotaLimit field.
+func (o *ObjectStoreAccount) SetQuotaLimit(v int64) {
 	o.QuotaLimit = &v
 }
 

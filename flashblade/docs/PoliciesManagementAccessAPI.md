@@ -4,35 +4,35 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**AdminsManagementAccessPoliciesDelete**](PoliciesManagementAccessAPI.md#AdminsManagementAccessPoliciesDelete) | **Delete** /api/2.30/admins/management-access-policies | DELETE admins/management-access-policies
-[**AdminsManagementAccessPoliciesGet**](PoliciesManagementAccessAPI.md#AdminsManagementAccessPoliciesGet) | **Get** /api/2.30/admins/management-access-policies | GET admins/management-access-policies
-[**AdminsManagementAccessPoliciesPost**](PoliciesManagementAccessAPI.md#AdminsManagementAccessPoliciesPost) | **Post** /api/2.30/admins/management-access-policies | POST admins/management-access-policies
-[**DirectoryServicesRolesManagementAccessPoliciesDelete**](PoliciesManagementAccessAPI.md#DirectoryServicesRolesManagementAccessPoliciesDelete) | **Delete** /api/2.30/directory-services/roles/management-access-policies | DELETE directory-services/roles/management-access-policies
-[**DirectoryServicesRolesManagementAccessPoliciesGet**](PoliciesManagementAccessAPI.md#DirectoryServicesRolesManagementAccessPoliciesGet) | **Get** /api/2.30/directory-services/roles/management-access-policies | GET directory-services/roles/management-access-policies
-[**DirectoryServicesRolesManagementAccessPoliciesPost**](PoliciesManagementAccessAPI.md#DirectoryServicesRolesManagementAccessPoliciesPost) | **Post** /api/2.30/directory-services/roles/management-access-policies | POST directory-services/roles/management-access-policies
-[**ManagementAccessPoliciesAdminsDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesAdminsDelete) | **Delete** /api/2.30/management-access-policies/admins | DELETE management-access-policies/admins
-[**ManagementAccessPoliciesAdminsGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesAdminsGet) | **Get** /api/2.30/management-access-policies/admins | GET management-access-policies/admins
-[**ManagementAccessPoliciesAdminsPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesAdminsPost) | **Post** /api/2.30/management-access-policies/admins | POST management-access-policies/admins
-[**ManagementAccessPoliciesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDelete) | **Delete** /api/2.30/management-access-policies | DELETE management-access-policies
-[**ManagementAccessPoliciesDirectoryServicesRolesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDirectoryServicesRolesDelete) | **Delete** /api/2.30/management-access-policies/directory-services/roles | DELETE management-access-policies/directory-services/roles
-[**ManagementAccessPoliciesDirectoryServicesRolesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDirectoryServicesRolesGet) | **Get** /api/2.30/management-access-policies/directory-services/roles | GET management-access-policies/directory-services/roles
-[**ManagementAccessPoliciesDirectoryServicesRolesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDirectoryServicesRolesPost) | **Post** /api/2.30/management-access-policies/directory-services/roles | POST management-access-policies/directory-services/roles
-[**ManagementAccessPoliciesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesGet) | **Get** /api/2.30/management-access-policies | GET management-access-policies
-[**ManagementAccessPoliciesMembersGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesMembersGet) | **Get** /api/2.30/management-access-policies/members | GET management-access-policies/members
-[**ManagementAccessPoliciesPatch**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesPatch) | **Patch** /api/2.30/management-access-policies | PATCH management-access-policies
-[**ManagementAccessPoliciesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesPost) | **Post** /api/2.30/management-access-policies | POST management-access-policies
-[**ManagementAccessPoliciesRolesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesDelete) | **Delete** /api/2.30/management-access-policies/roles | DELETE management-access-policies/roles
-[**ManagementAccessPoliciesRolesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesGet) | **Get** /api/2.30/management-access-policies/roles | GET management-access-policies/roles
-[**ManagementAccessPoliciesRolesPermissionsDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsDelete) | **Delete** /api/2.30/management-access-policies/roles/permissions | DELETE management-access-policies/roles/permissions
-[**ManagementAccessPoliciesRolesPermissionsGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsGet) | **Get** /api/2.30/management-access-policies/roles/permissions | GET management-access-policies/roles/permissions
-[**ManagementAccessPoliciesRolesPermissionsPatch**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsPatch) | **Patch** /api/2.30/management-access-policies/roles/permissions | PATCH management-access-policies/roles/permissions
-[**ManagementAccessPoliciesRolesPermissionsPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsPost) | **Post** /api/2.30/management-access-policies/roles/permissions | POST management-access-policies/roles/permissions
-[**ManagementAccessPoliciesRolesPermissionsSupportedResourcesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsSupportedResourcesGet) | **Get** /api/2.30/management-access-policies/roles/permissions/supported-resources | GET management-access-policies/roles/permissions/supported-resources
-[**ManagementAccessPoliciesRolesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPost) | **Post** /api/2.30/management-access-policies/roles | POST management-access-policies/roles
-[**ManagementAccessPoliciesRulesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesDelete) | **Delete** /api/2.30/management-access-policies/rules | DELETE management-access-policies/rules
-[**ManagementAccessPoliciesRulesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesGet) | **Get** /api/2.30/management-access-policies/rules | GET management-access-policies/rules
-[**ManagementAccessPoliciesRulesPatch**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesPatch) | **Patch** /api/2.30/management-access-policies/rules | PATCH management-access-policies/rules
-[**ManagementAccessPoliciesRulesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesPost) | **Post** /api/2.30/management-access-policies/rules | POST management-access-policies/rules
+[**AdminsManagementAccessPoliciesDelete**](PoliciesManagementAccessAPI.md#AdminsManagementAccessPoliciesDelete) | **Delete** /api/2.31/admins/management-access-policies | DELETE admins/management-access-policies
+[**AdminsManagementAccessPoliciesGet**](PoliciesManagementAccessAPI.md#AdminsManagementAccessPoliciesGet) | **Get** /api/2.31/admins/management-access-policies | GET admins/management-access-policies
+[**AdminsManagementAccessPoliciesPost**](PoliciesManagementAccessAPI.md#AdminsManagementAccessPoliciesPost) | **Post** /api/2.31/admins/management-access-policies | POST admins/management-access-policies
+[**DirectoryServicesRolesManagementAccessPoliciesDelete**](PoliciesManagementAccessAPI.md#DirectoryServicesRolesManagementAccessPoliciesDelete) | **Delete** /api/2.31/directory-services/roles/management-access-policies | DELETE directory-services/roles/management-access-policies
+[**DirectoryServicesRolesManagementAccessPoliciesGet**](PoliciesManagementAccessAPI.md#DirectoryServicesRolesManagementAccessPoliciesGet) | **Get** /api/2.31/directory-services/roles/management-access-policies | GET directory-services/roles/management-access-policies
+[**DirectoryServicesRolesManagementAccessPoliciesPost**](PoliciesManagementAccessAPI.md#DirectoryServicesRolesManagementAccessPoliciesPost) | **Post** /api/2.31/directory-services/roles/management-access-policies | POST directory-services/roles/management-access-policies
+[**ManagementAccessPoliciesAdminsDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesAdminsDelete) | **Delete** /api/2.31/management-access-policies/admins | DELETE management-access-policies/admins
+[**ManagementAccessPoliciesAdminsGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesAdminsGet) | **Get** /api/2.31/management-access-policies/admins | GET management-access-policies/admins
+[**ManagementAccessPoliciesAdminsPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesAdminsPost) | **Post** /api/2.31/management-access-policies/admins | POST management-access-policies/admins
+[**ManagementAccessPoliciesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDelete) | **Delete** /api/2.31/management-access-policies | DELETE management-access-policies
+[**ManagementAccessPoliciesDirectoryServicesRolesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDirectoryServicesRolesDelete) | **Delete** /api/2.31/management-access-policies/directory-services/roles | DELETE management-access-policies/directory-services/roles
+[**ManagementAccessPoliciesDirectoryServicesRolesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDirectoryServicesRolesGet) | **Get** /api/2.31/management-access-policies/directory-services/roles | GET management-access-policies/directory-services/roles
+[**ManagementAccessPoliciesDirectoryServicesRolesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesDirectoryServicesRolesPost) | **Post** /api/2.31/management-access-policies/directory-services/roles | POST management-access-policies/directory-services/roles
+[**ManagementAccessPoliciesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesGet) | **Get** /api/2.31/management-access-policies | GET management-access-policies
+[**ManagementAccessPoliciesMembersGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesMembersGet) | **Get** /api/2.31/management-access-policies/members | GET management-access-policies/members
+[**ManagementAccessPoliciesPatch**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesPatch) | **Patch** /api/2.31/management-access-policies | PATCH management-access-policies
+[**ManagementAccessPoliciesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesPost) | **Post** /api/2.31/management-access-policies | POST management-access-policies
+[**ManagementAccessPoliciesRolesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesDelete) | **Delete** /api/2.31/management-access-policies/roles | DELETE management-access-policies/roles
+[**ManagementAccessPoliciesRolesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesGet) | **Get** /api/2.31/management-access-policies/roles | GET management-access-policies/roles
+[**ManagementAccessPoliciesRolesPermissionsDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsDelete) | **Delete** /api/2.31/management-access-policies/roles/permissions | DELETE management-access-policies/roles/permissions
+[**ManagementAccessPoliciesRolesPermissionsGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsGet) | **Get** /api/2.31/management-access-policies/roles/permissions | GET management-access-policies/roles/permissions
+[**ManagementAccessPoliciesRolesPermissionsPatch**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsPatch) | **Patch** /api/2.31/management-access-policies/roles/permissions | PATCH management-access-policies/roles/permissions
+[**ManagementAccessPoliciesRolesPermissionsPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsPost) | **Post** /api/2.31/management-access-policies/roles/permissions | POST management-access-policies/roles/permissions
+[**ManagementAccessPoliciesRolesPermissionsSupportedResourcesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPermissionsSupportedResourcesGet) | **Get** /api/2.31/management-access-policies/roles/permissions/supported-resources | GET management-access-policies/roles/permissions/supported-resources
+[**ManagementAccessPoliciesRolesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRolesPost) | **Post** /api/2.31/management-access-policies/roles | POST management-access-policies/roles
+[**ManagementAccessPoliciesRulesDelete**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesDelete) | **Delete** /api/2.31/management-access-policies/rules | DELETE management-access-policies/rules
+[**ManagementAccessPoliciesRulesGet**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesGet) | **Get** /api/2.31/management-access-policies/rules | GET management-access-policies/rules
+[**ManagementAccessPoliciesRulesPatch**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesPatch) | **Patch** /api/2.31/management-access-policies/rules | PATCH management-access-policies/rules
+[**ManagementAccessPoliciesRulesPost**](PoliciesManagementAccessAPI.md#ManagementAccessPoliciesRulesPost) | **Post** /api/2.31/management-access-policies/rules | POST management-access-policies/rules
 
 
 
@@ -53,7 +53,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -131,7 +131,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -217,7 +217,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -297,7 +297,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -374,7 +374,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -458,7 +458,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -537,7 +537,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -615,7 +615,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -701,7 +701,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -781,7 +781,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -857,7 +857,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -934,7 +934,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1018,7 +1018,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1097,7 +1097,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1181,7 +1181,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1267,7 +1267,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1346,7 +1346,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1424,7 +1424,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1500,7 +1500,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1584,7 +1584,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1660,7 +1660,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1746,7 +1746,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1825,7 +1825,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1904,7 +1904,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1987,7 +1987,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2065,7 +2065,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2142,7 +2142,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2228,7 +2228,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -2310,7 +2310,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

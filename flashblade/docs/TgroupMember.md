@@ -5,10 +5,10 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
-**Member** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | A reference to the topology group member. | [optional] 
-**Status** | Pointer to **string** | Current topology group membership status Valid values are one of &#x60;joining&#x60;, &#x60;joined&#x60;, or &#x60;removing&#x60;. A status of &#x60;joining&#x60; indicates that the member is attempting to join the topology group. A status of &#x60;joined&#x60; indicates that the member has joined the topology group. A status of &#x60;removing&#x60; indicates that the member is being removed from the topology group.  | [optional] 
-**StatusDetails** | Pointer to **string** | Additional details about the member join status, if any. | [optional] 
-**TopologyGroup** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | A reference to the topology group. | [optional] 
+**Member** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | The reference to the &#x60;topology group member&#x60;. | [optional] 
+**Status** | Pointer to **string** | The current &#x60;topology group&#x60; membership status. Valid values include &#x60;joining&#x60;, &#x60;joined&#x60;, and &#x60;removing&#x60;. A status of &#x60;joining&#x60; indicates that the &#x60;member&#x60; is attempting to join the &#x60;topology group&#x60;. A status of &#x60;joined&#x60; indicates that the &#x60;member&#x60; has joined the &#x60;topology group&#x60;. A status of &#x60;removing&#x60; indicates that the &#x60;member&#x60; is being removed from the &#x60;topology group&#x60;.  | [optional] 
+**StatusDetails** | Pointer to **string** | The property that provides additional details about the &#x60;member join status&#x60;, if any exist. | [optional] 
+**TopologyGroup** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | The reference to the &#x60;topology group&#x60;. | [optional] 
 
 ## Methods
 

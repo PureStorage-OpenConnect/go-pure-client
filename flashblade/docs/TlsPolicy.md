@@ -18,6 +18,7 @@ Name | Type | Description | Notes
 **MinTlsVersion** | Pointer to **string** | The minimum TLS version that will be allowed for inbound connections on IPs to which this policy applies. Changing this setting can disrupt connections for any clients relying on older TLS versions that are disabled. If set to &#x60;default&#x60;, then the lowest TLS version permitted may be automatically raised upon upgrade to newer software in order to align with the best known practices at the time of software release. Configuring an explicit, low value can prevent upgrades to newer software versions that no longer support older TLS versions. Valid values include &#x60;default&#x60;, &#x60;TLSv1.1&#x60;, &#x60;TLSv1.0&#x60;, &#x60;TLSv1.2&#x60;, and &#x60;TLSv1.3&#x60;.  | [optional] 
 **TrustedClientCertificateAuthority** | Pointer to [**ReferenceWritable**](ReferenceWritable.md) | A reference to a certificate or certificate group. The certificate referenced, or the certificates in the referenced group, will be used to verify the certificates presented by clients when &#x60;verify_client_certificate_trust&#x60; is &#x60;true&#x60;.  | [optional] 
 **VerifyClientCertificateTrust** | Pointer to **bool** | If &#x60;true&#x60;, then any certificate presented by a client in TLS negotiation will undergo strict trust verification using the certificate(s) referenced by &#x60;trusted_client_certificate_authority&#x60;. If &#x60;false&#x60;, then certificates presented by clients in TLS negotiation will only be checked to ensure they&#39;re properly constructed and non-expired, and the certificates specified by &#x60;trusted_client_certificate_authority&#x60; will not be used. Details of client certificates may still be recorded for certain audit purposes, even if they do not undergo trust verification. If &#x60;client_certificates_required&#x60; is &#x60;false&#x60;, and no client certificate is provided during TLS negotiation, then no trust verification will be performed; if a client chooses to provide a certificate, even when not required, and this field is &#x60;true&#x60;, then the certificate will undergo trust verification. If not specified, defaults to &#x60;false&#x60;.  | [optional] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 
 ## Methods
 
@@ -387,6 +388,31 @@ SetVerifyClientCertificateTrust sets VerifyClientCertificateTrust field to given
 `func (o *TlsPolicy) HasVerifyClientCertificateTrust() bool`
 
 HasVerifyClientCertificateTrust returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *TlsPolicy) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *TlsPolicy) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *TlsPolicy) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *TlsPolicy) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

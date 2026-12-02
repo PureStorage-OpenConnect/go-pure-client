@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **HardLimitEnabled** | Pointer to **bool** | The value of this field will be used to configure the &#x60;hard_limit_enabled&#x60; field of newly created buckets associated with this object store account, if the bucket creation does not specify its own value. If not specified, defaults to &#x60;false&#x60;.  | [optional] 
-**QuotaLimit** | Pointer to **int32** | The value of this field will be used to configure the &#x60;quota_limit&#x60; field of newly created buckets associated with this object store account, if the bucket creation does not specify its own value. If unset, the bucket default is unlimited in size.  | [optional] 
+**QuotaLimit** | Pointer to **int64** | The value of this field will be used to configure the &#x60;quota_limit&#x60; field of newly created buckets associated with this object store account, if the bucket creation does not specify its own value. If unset, the bucket default is unlimited in size.  | [optional] 
 
 ## Methods
 
@@ -53,20 +53,20 @@ HasHardLimitEnabled returns a boolean if a field has been set.
 
 ### GetQuotaLimit
 
-`func (o *BucketDefaultsReadonly) GetQuotaLimit() int32`
+`func (o *BucketDefaultsReadonly) GetQuotaLimit() int64`
 
 GetQuotaLimit returns the QuotaLimit field if non-nil, zero value otherwise.
 
 ### GetQuotaLimitOk
 
-`func (o *BucketDefaultsReadonly) GetQuotaLimitOk() (*int32, bool)`
+`func (o *BucketDefaultsReadonly) GetQuotaLimitOk() (*int64, bool)`
 
 GetQuotaLimitOk returns a tuple with the QuotaLimit field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetQuotaLimit
 
-`func (o *BucketDefaultsReadonly) SetQuotaLimit(v int32)`
+`func (o *BucketDefaultsReadonly) SetQuotaLimit(v int64)`
 
 SetQuotaLimit sets QuotaLimit field to given value.
 

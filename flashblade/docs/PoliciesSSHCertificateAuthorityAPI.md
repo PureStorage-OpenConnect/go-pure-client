@@ -4,23 +4,23 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**AdminsSshCertificateAuthorityPoliciesDelete**](PoliciesSSHCertificateAuthorityAPI.md#AdminsSshCertificateAuthorityPoliciesDelete) | **Delete** /api/2.30/admins/ssh-certificate-authority-policies | DELETE admins/ssh-certificate-authority-policies
-[**AdminsSshCertificateAuthorityPoliciesGet**](PoliciesSSHCertificateAuthorityAPI.md#AdminsSshCertificateAuthorityPoliciesGet) | **Get** /api/2.30/admins/ssh-certificate-authority-policies | GET admins/ssh-certificate-authority-policies
-[**AdminsSshCertificateAuthorityPoliciesPost**](PoliciesSSHCertificateAuthorityAPI.md#AdminsSshCertificateAuthorityPoliciesPost) | **Post** /api/2.30/admins/ssh-certificate-authority-policies | POST admins/ssh-certificate-authority-policies
-[**ArraysSshCertificateAuthorityPoliciesDelete**](PoliciesSSHCertificateAuthorityAPI.md#ArraysSshCertificateAuthorityPoliciesDelete) | **Delete** /api/2.30/arrays/ssh-certificate-authority-policies | DELETE admins/settings/ssh-certificate-authority-policies
-[**ArraysSshCertificateAuthorityPoliciesGet**](PoliciesSSHCertificateAuthorityAPI.md#ArraysSshCertificateAuthorityPoliciesGet) | **Get** /api/2.30/arrays/ssh-certificate-authority-policies | GET admins/settings/ssh-certificate-authority-policies
-[**ArraysSshCertificateAuthorityPoliciesPost**](PoliciesSSHCertificateAuthorityAPI.md#ArraysSshCertificateAuthorityPoliciesPost) | **Post** /api/2.30/arrays/ssh-certificate-authority-policies | POST admins/settings/ssh-certificate-authority-policies
-[**SshCertificateAuthorityPoliciesAdminsDelete**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesAdminsDelete) | **Delete** /api/2.30/ssh-certificate-authority-policies/admins | DELETE ssh-certificate-authority-policies/admins
-[**SshCertificateAuthorityPoliciesAdminsGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesAdminsGet) | **Get** /api/2.30/ssh-certificate-authority-policies/admins | GET ssh-certificate-authority-policies/admins
-[**SshCertificateAuthorityPoliciesAdminsPost**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesAdminsPost) | **Post** /api/2.30/ssh-certificate-authority-policies/admins | POST ssh-certificate-authority-policies/admins
-[**SshCertificateAuthorityPoliciesArraysDelete**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesArraysDelete) | **Delete** /api/2.30/ssh-certificate-authority-policies/arrays | DELETE ssh-certificate-authority-policies/arrays
-[**SshCertificateAuthorityPoliciesArraysGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesArraysGet) | **Get** /api/2.30/ssh-certificate-authority-policies/arrays | GET ssh-certificate-authority-policies/arrays
-[**SshCertificateAuthorityPoliciesArraysPost**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesArraysPost) | **Post** /api/2.30/ssh-certificate-authority-policies/arrays | POST ssh-certificate-authority-policies/arrays
-[**SshCertificateAuthorityPoliciesDelete**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesDelete) | **Delete** /api/2.30/ssh-certificate-authority-policies | Delete SSH Certificate Authority configurations
-[**SshCertificateAuthorityPoliciesGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesGet) | **Get** /api/2.30/ssh-certificate-authority-policies | List SSH Certificate Authority configurations
-[**SshCertificateAuthorityPoliciesMembersGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesMembersGet) | **Get** /api/2.30/ssh-certificate-authority-policies/members | GET ssh-certificate-authority-policies/members
-[**SshCertificateAuthorityPoliciesPatch**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesPatch) | **Patch** /api/2.30/ssh-certificate-authority-policies | Modify SSH Certificate Authority configurations
-[**SshCertificateAuthorityPoliciesPost**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesPost) | **Post** /api/2.30/ssh-certificate-authority-policies | Create SSH Certificate Authority configurations
+[**AdminsSshCertificateAuthorityPoliciesDelete**](PoliciesSSHCertificateAuthorityAPI.md#AdminsSshCertificateAuthorityPoliciesDelete) | **Delete** /api/2.31/admins/ssh-certificate-authority-policies | DELETE admins/ssh-certificate-authority-policies
+[**AdminsSshCertificateAuthorityPoliciesGet**](PoliciesSSHCertificateAuthorityAPI.md#AdminsSshCertificateAuthorityPoliciesGet) | **Get** /api/2.31/admins/ssh-certificate-authority-policies | GET admins/ssh-certificate-authority-policies
+[**AdminsSshCertificateAuthorityPoliciesPost**](PoliciesSSHCertificateAuthorityAPI.md#AdminsSshCertificateAuthorityPoliciesPost) | **Post** /api/2.31/admins/ssh-certificate-authority-policies | POST admins/ssh-certificate-authority-policies
+[**ArraysSshCertificateAuthorityPoliciesDelete**](PoliciesSSHCertificateAuthorityAPI.md#ArraysSshCertificateAuthorityPoliciesDelete) | **Delete** /api/2.31/arrays/ssh-certificate-authority-policies | DELETE admins/settings/ssh-certificate-authority-policies
+[**ArraysSshCertificateAuthorityPoliciesGet**](PoliciesSSHCertificateAuthorityAPI.md#ArraysSshCertificateAuthorityPoliciesGet) | **Get** /api/2.31/arrays/ssh-certificate-authority-policies | GET admins/settings/ssh-certificate-authority-policies
+[**ArraysSshCertificateAuthorityPoliciesPost**](PoliciesSSHCertificateAuthorityAPI.md#ArraysSshCertificateAuthorityPoliciesPost) | **Post** /api/2.31/arrays/ssh-certificate-authority-policies | POST admins/settings/ssh-certificate-authority-policies
+[**SshCertificateAuthorityPoliciesAdminsDelete**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesAdminsDelete) | **Delete** /api/2.31/ssh-certificate-authority-policies/admins | DELETE ssh-certificate-authority-policies/admins
+[**SshCertificateAuthorityPoliciesAdminsGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesAdminsGet) | **Get** /api/2.31/ssh-certificate-authority-policies/admins | GET ssh-certificate-authority-policies/admins
+[**SshCertificateAuthorityPoliciesAdminsPost**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesAdminsPost) | **Post** /api/2.31/ssh-certificate-authority-policies/admins | POST ssh-certificate-authority-policies/admins
+[**SshCertificateAuthorityPoliciesArraysDelete**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesArraysDelete) | **Delete** /api/2.31/ssh-certificate-authority-policies/arrays | DELETE ssh-certificate-authority-policies/arrays
+[**SshCertificateAuthorityPoliciesArraysGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesArraysGet) | **Get** /api/2.31/ssh-certificate-authority-policies/arrays | GET ssh-certificate-authority-policies/arrays
+[**SshCertificateAuthorityPoliciesArraysPost**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesArraysPost) | **Post** /api/2.31/ssh-certificate-authority-policies/arrays | POST ssh-certificate-authority-policies/arrays
+[**SshCertificateAuthorityPoliciesDelete**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesDelete) | **Delete** /api/2.31/ssh-certificate-authority-policies | Delete SSH Certificate Authority configurations
+[**SshCertificateAuthorityPoliciesGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesGet) | **Get** /api/2.31/ssh-certificate-authority-policies | List SSH Certificate Authority configurations
+[**SshCertificateAuthorityPoliciesMembersGet**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesMembersGet) | **Get** /api/2.31/ssh-certificate-authority-policies/members | GET ssh-certificate-authority-policies/members
+[**SshCertificateAuthorityPoliciesPatch**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesPatch) | **Patch** /api/2.31/ssh-certificate-authority-policies | Modify SSH Certificate Authority configurations
+[**SshCertificateAuthorityPoliciesPost**](PoliciesSSHCertificateAuthorityAPI.md#SshCertificateAuthorityPoliciesPost) | **Post** /api/2.31/ssh-certificate-authority-policies | Create SSH Certificate Authority configurations
 
 
 
@@ -41,7 +41,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -119,7 +119,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -205,7 +205,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -285,7 +285,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -363,7 +363,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -449,7 +449,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -529,7 +529,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -607,7 +607,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -693,7 +693,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -773,7 +773,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -851,7 +851,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -937,7 +937,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1017,7 +1017,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1093,7 +1093,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1177,7 +1177,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1263,7 +1263,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1342,7 +1342,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

@@ -4,13 +4,13 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**AuditObjectStorePoliciesDelete**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesDelete) | **Delete** /api/2.30/audit-object-store-policies | DELETE audit-object-store-policies
-[**AuditObjectStorePoliciesGet**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesGet) | **Get** /api/2.30/audit-object-store-policies | GET audit-object-store-policies
-[**AuditObjectStorePoliciesMembersDelete**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesMembersDelete) | **Delete** /api/2.30/audit-object-store-policies/members | DELETE audit-object-store-policies/members
-[**AuditObjectStorePoliciesMembersGet**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesMembersGet) | **Get** /api/2.30/audit-object-store-policies/members | GET audit-object-store-policies/members
-[**AuditObjectStorePoliciesMembersPost**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesMembersPost) | **Post** /api/2.30/audit-object-store-policies/members | POST audit-object-store-policies/members
-[**AuditObjectStorePoliciesPatch**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesPatch) | **Patch** /api/2.30/audit-object-store-policies | PATCH audit-object-store-policies
-[**AuditObjectStorePoliciesPost**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesPost) | **Post** /api/2.30/audit-object-store-policies | POST audit-object-store-policies
+[**AuditObjectStorePoliciesDelete**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesDelete) | **Delete** /api/2.31/audit-object-store-policies | DELETE audit-object-store-policies
+[**AuditObjectStorePoliciesGet**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesGet) | **Get** /api/2.31/audit-object-store-policies | GET audit-object-store-policies
+[**AuditObjectStorePoliciesMembersDelete**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesMembersDelete) | **Delete** /api/2.31/audit-object-store-policies/members | DELETE audit-object-store-policies/members
+[**AuditObjectStorePoliciesMembersGet**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesMembersGet) | **Get** /api/2.31/audit-object-store-policies/members | GET audit-object-store-policies/members
+[**AuditObjectStorePoliciesMembersPost**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesMembersPost) | **Post** /api/2.31/audit-object-store-policies/members | POST audit-object-store-policies/members
+[**AuditObjectStorePoliciesPatch**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesPatch) | **Patch** /api/2.31/audit-object-store-policies | PATCH audit-object-store-policies
+[**AuditObjectStorePoliciesPost**](PoliciesAuditForObjectStoreAPI.md#AuditObjectStorePoliciesPost) | **Post** /api/2.31/audit-object-store-policies | POST audit-object-store-policies
 
 
 
@@ -31,7 +31,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -107,7 +107,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -191,7 +191,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -269,7 +269,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -355,7 +355,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -435,7 +435,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -514,7 +514,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

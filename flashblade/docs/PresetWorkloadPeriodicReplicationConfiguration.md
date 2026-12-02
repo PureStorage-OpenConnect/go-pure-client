@@ -4,10 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | The name of the configuration object, by which other configuration objects in the preset can reference it. Name must be unique across all configuration objects in the preset.  | 
+**Name** | **string** | The name of the configuration object, used by other configuration objects in the preset to reference it. The name must be unique across all configuration objects in the preset.  | 
 **NamingPatterns** | Pointer to [**[]NamingPattern**](NamingPattern.md) | The naming patterns that are applied to the storage resources that are provisioned by the workload for this configuration.  | [optional] 
 **RemoteTargets** | [**[]ReferenceWritable**](ReferenceWritable.md) | The remote targets to which snapshots may be replicated. | 
-**Rules** | [**[]PresetWorkloadSnapshotRule**](PresetWorkloadSnapshotRule.md) | Rules describe the frequency and retention of snapshots taken by the configuration. | 
+**Rules** | [**[]PresetWorkloadSnapshotRule**](PresetWorkloadSnapshotRule.md) | The rules describe the frequency and retention of snapshots taken by the configuration. | 
 
 ## Methods
 

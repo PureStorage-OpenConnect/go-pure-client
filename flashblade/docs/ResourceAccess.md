@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A non-modifiable, globally unique ID chosen by the system.  | [optional] [readonly] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **Resource** | Pointer to [**Reference**](Reference.md) | Resource to which the scope has access to. | [optional] 
 **Scope** | Pointer to [**Reference**](Reference.md) | Scope which has access to the resource. | [optional] 
 
@@ -51,6 +52,31 @@ SetId sets Id field to given value.
 `func (o *ResourceAccess) HasId() bool`
 
 HasId returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *ResourceAccess) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *ResourceAccess) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *ResourceAccess) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *ResourceAccess) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetResource
 

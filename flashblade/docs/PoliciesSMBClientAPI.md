@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**SmbClientPoliciesDelete**](PoliciesSMBClientAPI.md#SmbClientPoliciesDelete) | **Delete** /api/2.30/smb-client-policies | DELETE smb-client-policies
-[**SmbClientPoliciesGet**](PoliciesSMBClientAPI.md#SmbClientPoliciesGet) | **Get** /api/2.30/smb-client-policies | GET smb-client-policies
-[**SmbClientPoliciesPatch**](PoliciesSMBClientAPI.md#SmbClientPoliciesPatch) | **Patch** /api/2.30/smb-client-policies | PATCH smb-client-policies
-[**SmbClientPoliciesPost**](PoliciesSMBClientAPI.md#SmbClientPoliciesPost) | **Post** /api/2.30/smb-client-policies | POST smb-client-policies
-[**SmbClientPoliciesRulesDelete**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesDelete) | **Delete** /api/2.30/smb-client-policies/rules | DELETE smb-client-policies/rules
-[**SmbClientPoliciesRulesGet**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesGet) | **Get** /api/2.30/smb-client-policies/rules | GET smb-client-policies/rules
-[**SmbClientPoliciesRulesPatch**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesPatch) | **Patch** /api/2.30/smb-client-policies/rules | PATCH smb-client-policies/rules
-[**SmbClientPoliciesRulesPost**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesPost) | **Post** /api/2.30/smb-client-policies/rules | POST smb-client-policies/rules
+[**SmbClientPoliciesDelete**](PoliciesSMBClientAPI.md#SmbClientPoliciesDelete) | **Delete** /api/2.31/smb-client-policies | DELETE smb-client-policies
+[**SmbClientPoliciesGet**](PoliciesSMBClientAPI.md#SmbClientPoliciesGet) | **Get** /api/2.31/smb-client-policies | GET smb-client-policies
+[**SmbClientPoliciesPatch**](PoliciesSMBClientAPI.md#SmbClientPoliciesPatch) | **Patch** /api/2.31/smb-client-policies | PATCH smb-client-policies
+[**SmbClientPoliciesPost**](PoliciesSMBClientAPI.md#SmbClientPoliciesPost) | **Post** /api/2.31/smb-client-policies | POST smb-client-policies
+[**SmbClientPoliciesRulesDelete**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesDelete) | **Delete** /api/2.31/smb-client-policies/rules | DELETE smb-client-policies/rules
+[**SmbClientPoliciesRulesGet**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesGet) | **Get** /api/2.31/smb-client-policies/rules | GET smb-client-policies/rules
+[**SmbClientPoliciesRulesPatch**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesPatch) | **Patch** /api/2.31/smb-client-policies/rules | PATCH smb-client-policies/rules
+[**SmbClientPoliciesRulesPost**](PoliciesSMBClientAPI.md#SmbClientPoliciesRulesPost) | **Post** /api/2.31/smb-client-policies/rules | POST smb-client-policies/rules
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -108,7 +108,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -194,7 +194,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -273,7 +273,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -351,7 +351,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -428,7 +428,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -514,7 +514,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -596,7 +596,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

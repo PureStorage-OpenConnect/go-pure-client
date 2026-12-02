@@ -4,11 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**CertificateDetails** | Pointer to [**FleetMemberBatchCertificateDetails**](FleetMemberBatchCertificateDetails.md) | Details about the certificate presented by the remote target during the batch fleet member operation, including issuer, subject, and validity period when available.  | [optional] 
+**CertificateDetails** | Pointer to [**FleetMemberBatchCertificateDetails**](FleetMemberBatchCertificateDetails.md) | The details about the certificate presented by the remote target during the batch fleet member operation, including issuer, subject, and validity period when available.  | [optional] 
 **ManagementAddress** | Pointer to **string** | The management address or host name of the remote array that was targeted in the batch operation. This corresponds to the address provided in the request.  | [optional] 
-**Member** | Pointer to [**FixedReference**](FixedReference.md) | Reference to the fleet member that was created or identified during the batch operation. This field is populated when the target&#39;s array information was successfully retrieved, providing the member name and ID that can be used to track the join status.  | [optional] 
-**Status** | Pointer to **string** | The status of the join attempt for this target. Valid values are &#x60;joining&#x60;, &#x60;joined&#x60;, or &#x60;failed&#x60;. A status of &#x60;joining&#x60; indicates that the join request was sent and the operation is in progress. A status of &#x60;joined&#x60; indicates that the target has successfully joined the fleet. A status of &#x60;failed&#x60; indicates that the join attempt failed either during one of the preparatory steps or early on during the final join request.  | [optional] 
-**StatusDetails** | Pointer to **string** | Additional details about the status of the join attempt.  | [optional] 
+**Member** | Pointer to [**FixedReference**](FixedReference.md) | The reference to the fleet member that was created or identified during the batch operation. This field is populated when the target&#39;s array information was successfully retrieved, providing the member name and ID that can be used to track the join status.  | [optional] 
+**Status** | Pointer to **string** | The status of the join attempt for this target. Values include &#x60;joining&#x60;, &#x60;joined&#x60;, and &#x60;failed&#x60;. A status of &#x60;joining&#x60; indicates that the join request was sent and the operation is in progress. A status of &#x60;joined&#x60; indicates that the target has successfully joined the fleet. A status of &#x60;failed&#x60; indicates that the join attempt failed either during one of the preparatory steps or early on during the final join request.  | [optional] 
+**StatusDetails** | Pointer to **string** | The additional details about the status of the join attempt.  | [optional] 
 
 ## Methods
 

@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**LinkAggregationGroupsDelete**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsDelete) | **Delete** /api/2.30/link-aggregation-groups | DELETE link-aggregation-groups
-[**LinkAggregationGroupsGet**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsGet) | **Get** /api/2.30/link-aggregation-groups | GET link-aggregation-groups
-[**LinkAggregationGroupsPatch**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsPatch) | **Patch** /api/2.30/link-aggregation-groups | PATCH link-aggregation-groups
-[**LinkAggregationGroupsPost**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsPost) | **Post** /api/2.30/link-aggregation-groups | POST link-aggregation-groups
+[**LinkAggregationGroupsDelete**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsDelete) | **Delete** /api/2.31/link-aggregation-groups | DELETE link-aggregation-groups
+[**LinkAggregationGroupsGet**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsGet) | **Get** /api/2.31/link-aggregation-groups | GET link-aggregation-groups
+[**LinkAggregationGroupsPatch**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsPatch) | **Patch** /api/2.31/link-aggregation-groups | PATCH link-aggregation-groups
+[**LinkAggregationGroupsPost**](LinkAggregationGroupsAPI.md#LinkAggregationGroupsPost) | **Post** /api/2.31/link-aggregation-groups | POST link-aggregation-groups
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -103,7 +103,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -185,7 +185,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -263,7 +263,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

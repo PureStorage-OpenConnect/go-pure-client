@@ -11,6 +11,7 @@ Name | Type | Description | Notes
 **Destroyed** | Pointer to **bool** | Returns a value of &#x60;true&#x60; if the realm has been destroyed and is pending eradication. The realm cannot be modified while it is in the destroyed state. The &#x60;time_remaining&#x60; value displays the amount of time left until the destroyed realm is permanently eradicated. Once eradication has begun, the realm can no longer be recovered. Before the &#x60;time_remaining&#x60; period has elapsed, the destroyed realm can be recovered through the PATCH method by setting &#x60;destroyed&#x3D;false&#x60;.  | [optional] 
 **Space** | Pointer to [**Space**](Space.md) | The space usage of the realm. | [optional] 
 **TimeRemaining** | Pointer to **int64** | Time in milliseconds before the realm is eradicated. &#x60;null&#x60; if not destroyed.  | [optional] [readonly] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 
 ## Methods
 
@@ -205,6 +206,31 @@ SetTimeRemaining sets TimeRemaining field to given value.
 `func (o *Realm) HasTimeRemaining() bool`
 
 HasTimeRemaining returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *Realm) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *Realm) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *Realm) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *Realm) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

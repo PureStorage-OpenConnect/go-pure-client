@@ -4,11 +4,11 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**TargetsDelete**](TargetsAPI.md#TargetsDelete) | **Delete** /api/2.30/targets | DELETE targets
-[**TargetsGet**](TargetsAPI.md#TargetsGet) | **Get** /api/2.30/targets | GET targets
-[**TargetsPatch**](TargetsAPI.md#TargetsPatch) | **Patch** /api/2.30/targets | PATCH targets
-[**TargetsPerformanceReplicationGet**](TargetsAPI.md#TargetsPerformanceReplicationGet) | **Get** /api/2.30/targets/performance/replication | GET targets/performance/replication
-[**TargetsPost**](TargetsAPI.md#TargetsPost) | **Post** /api/2.30/targets | POST targets
+[**TargetsDelete**](TargetsAPI.md#TargetsDelete) | **Delete** /api/2.31/targets | DELETE targets
+[**TargetsGet**](TargetsAPI.md#TargetsGet) | **Get** /api/2.31/targets | GET targets
+[**TargetsPatch**](TargetsAPI.md#TargetsPatch) | **Patch** /api/2.31/targets | PATCH targets
+[**TargetsPerformanceReplicationGet**](TargetsAPI.md#TargetsPerformanceReplicationGet) | **Get** /api/2.31/targets/performance/replication | GET targets/performance/replication
+[**TargetsPost**](TargetsAPI.md#TargetsPost) | **Post** /api/2.31/targets | POST targets
 
 
 
@@ -29,7 +29,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -104,7 +104,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -188,7 +188,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -266,7 +266,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -352,7 +352,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

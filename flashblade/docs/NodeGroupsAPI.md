@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**NodeGroupsDelete**](NodeGroupsAPI.md#NodeGroupsDelete) | **Delete** /api/2.30/node-groups | DELETE node-groups
-[**NodeGroupsGet**](NodeGroupsAPI.md#NodeGroupsGet) | **Get** /api/2.30/node-groups | GET node-groups
-[**NodeGroupsNodesDelete**](NodeGroupsAPI.md#NodeGroupsNodesDelete) | **Delete** /api/2.30/node-groups/nodes | DELETE node-groups/nodes
-[**NodeGroupsNodesGet**](NodeGroupsAPI.md#NodeGroupsNodesGet) | **Get** /api/2.30/node-groups/nodes | GET node-groups/nodes
-[**NodeGroupsNodesPost**](NodeGroupsAPI.md#NodeGroupsNodesPost) | **Post** /api/2.30/node-groups/nodes | POST node-groups/nodes
-[**NodeGroupsPatch**](NodeGroupsAPI.md#NodeGroupsPatch) | **Patch** /api/2.30/node-groups | PATCH node-groups
-[**NodeGroupsPost**](NodeGroupsAPI.md#NodeGroupsPost) | **Post** /api/2.30/node-groups | POST node-groups
-[**NodeGroupsUsesGet**](NodeGroupsAPI.md#NodeGroupsUsesGet) | **Get** /api/2.30/node-groups/uses | GET node-groups/uses
+[**NodeGroupsDelete**](NodeGroupsAPI.md#NodeGroupsDelete) | **Delete** /api/2.31/node-groups | DELETE node-groups
+[**NodeGroupsGet**](NodeGroupsAPI.md#NodeGroupsGet) | **Get** /api/2.31/node-groups | GET node-groups
+[**NodeGroupsNodesDelete**](NodeGroupsAPI.md#NodeGroupsNodesDelete) | **Delete** /api/2.31/node-groups/nodes | DELETE node-groups/nodes
+[**NodeGroupsNodesGet**](NodeGroupsAPI.md#NodeGroupsNodesGet) | **Get** /api/2.31/node-groups/nodes | GET node-groups/nodes
+[**NodeGroupsNodesPost**](NodeGroupsAPI.md#NodeGroupsNodesPost) | **Post** /api/2.31/node-groups/nodes | POST node-groups/nodes
+[**NodeGroupsPatch**](NodeGroupsAPI.md#NodeGroupsPatch) | **Patch** /api/2.31/node-groups | PATCH node-groups
+[**NodeGroupsPost**](NodeGroupsAPI.md#NodeGroupsPost) | **Post** /api/2.31/node-groups | POST node-groups
+[**NodeGroupsUsesGet**](NodeGroupsAPI.md#NodeGroupsUsesGet) | **Get** /api/2.31/node-groups/uses | GET node-groups/uses
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -107,7 +107,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -189,7 +189,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -266,7 +266,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -350,7 +350,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -429,7 +429,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -507,7 +507,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -583,7 +583,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

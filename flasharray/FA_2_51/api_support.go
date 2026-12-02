@@ -748,9 +748,9 @@ func (r APISupportGetRequest) Execute() (*SupportGetResponse, *http.Response, er
 }
 
 /*
-SupportGet List connection paths
+SupportGet List support settings
 
-Displays connection paths between the current array and each connected array.
+Displays the array's phonehome and proxy settings and the status of remote assist.
 
 	@param ctx context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
 	@return APISupportGetRequest
@@ -949,9 +949,9 @@ func (r APISupportPatchRequest) Execute() (*SupportResponse, *http.Response, err
 }
 
 /*
-SupportPatch Create connection path
+SupportPatch Update support settings
 
-Creates a connection path from the array to another array.
+Updates the array's phonehome or proxy settings, or starts or stops a remote assist session.
 
 	@param ctx context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
 	@return APISupportPatchRequest

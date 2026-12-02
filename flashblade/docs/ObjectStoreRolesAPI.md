@@ -4,20 +4,21 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**ObjectStoreRolesDelete**](ObjectStoreRolesAPI.md#ObjectStoreRolesDelete) | **Delete** /api/2.30/object-store-roles | DELETE object-store-roles
-[**ObjectStoreRolesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesGet) | **Get** /api/2.30/object-store-roles | GET object-store-roles
-[**ObjectStoreRolesObjectStoreAccessPoliciesDelete**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreAccessPoliciesDelete) | **Delete** /api/2.30/object-store-roles/object-store-access-policies | DELETE object-store-roles/object-store-access-policies
-[**ObjectStoreRolesObjectStoreAccessPoliciesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreAccessPoliciesGet) | **Get** /api/2.30/object-store-roles/object-store-access-policies | GET object-store-roles/object-store-access-policies
-[**ObjectStoreRolesObjectStoreAccessPoliciesPost**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreAccessPoliciesPost) | **Post** /api/2.30/object-store-roles/object-store-access-policies | POST object-store-roles/object-store-access-policies
-[**ObjectStoreRolesObjectStoreTrustPoliciesDownloadGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesDownloadGet) | **Get** /api/2.30/object-store-roles/object-store-trust-policies/download | GET object-store-roles/object-store-trust-policies/download
-[**ObjectStoreRolesObjectStoreTrustPoliciesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesGet) | **Get** /api/2.30/object-store-roles/object-store-trust-policies | GET object-store-roles/object-store-trust-policies
-[**ObjectStoreRolesObjectStoreTrustPoliciesRulesDelete**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesDelete) | **Delete** /api/2.30/object-store-roles/object-store-trust-policies/rules | DELETE object-store-roles/object-store-trust-policies/rules
-[**ObjectStoreRolesObjectStoreTrustPoliciesRulesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesGet) | **Get** /api/2.30/object-store-roles/object-store-trust-policies/rules | GET object-store-roles/object-store-trust-policies/rules
-[**ObjectStoreRolesObjectStoreTrustPoliciesRulesPatch**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesPatch) | **Patch** /api/2.30/object-store-roles/object-store-trust-policies/rules | PATCH object-store-roles/object-store-trust-policies/rules
-[**ObjectStoreRolesObjectStoreTrustPoliciesRulesPost**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesPost) | **Post** /api/2.30/object-store-roles/object-store-trust-policies/rules | POST object-store-roles/object-store-trust-policies/rules
-[**ObjectStoreRolesObjectStoreTrustPoliciesUploadPatch**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesUploadPatch) | **Patch** /api/2.30/object-store-roles/object-store-trust-policies/upload | PATCH object-store-roles/object-store-trust-policies/upload
-[**ObjectStoreRolesPatch**](ObjectStoreRolesAPI.md#ObjectStoreRolesPatch) | **Patch** /api/2.30/object-store-roles | PATCH object-store-roles
-[**ObjectStoreRolesPost**](ObjectStoreRolesAPI.md#ObjectStoreRolesPost) | **Post** /api/2.30/object-store-roles | POST object-store-roles
+[**ObjectStoreRolesDelete**](ObjectStoreRolesAPI.md#ObjectStoreRolesDelete) | **Delete** /api/2.31/object-store-roles | DELETE object-store-roles
+[**ObjectStoreRolesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesGet) | **Get** /api/2.31/object-store-roles | GET object-store-roles
+[**ObjectStoreRolesObjectStoreAccessPoliciesDelete**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreAccessPoliciesDelete) | **Delete** /api/2.31/object-store-roles/object-store-access-policies | DELETE object-store-roles/object-store-access-policies
+[**ObjectStoreRolesObjectStoreAccessPoliciesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreAccessPoliciesGet) | **Get** /api/2.31/object-store-roles/object-store-access-policies | GET object-store-roles/object-store-access-policies
+[**ObjectStoreRolesObjectStoreAccessPoliciesPost**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreAccessPoliciesPost) | **Post** /api/2.31/object-store-roles/object-store-access-policies | POST object-store-roles/object-store-access-policies
+[**ObjectStoreRolesObjectStoreTrustPoliciesDownloadGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesDownloadGet) | **Get** /api/2.31/object-store-roles/object-store-trust-policies/download | GET object-store-roles/object-store-trust-policies/download
+[**ObjectStoreRolesObjectStoreTrustPoliciesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesGet) | **Get** /api/2.31/object-store-roles/object-store-trust-policies | GET object-store-roles/object-store-trust-policies
+[**ObjectStoreRolesObjectStoreTrustPoliciesRulesDelete**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesDelete) | **Delete** /api/2.31/object-store-roles/object-store-trust-policies/rules | DELETE object-store-roles/object-store-trust-policies/rules
+[**ObjectStoreRolesObjectStoreTrustPoliciesRulesGet**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesGet) | **Get** /api/2.31/object-store-roles/object-store-trust-policies/rules | GET object-store-roles/object-store-trust-policies/rules
+[**ObjectStoreRolesObjectStoreTrustPoliciesRulesPatch**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesPatch) | **Patch** /api/2.31/object-store-roles/object-store-trust-policies/rules | PATCH object-store-roles/object-store-trust-policies/rules
+[**ObjectStoreRolesObjectStoreTrustPoliciesRulesPost**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesRulesPost) | **Post** /api/2.31/object-store-roles/object-store-trust-policies/rules | POST object-store-roles/object-store-trust-policies/rules
+[**ObjectStoreRolesObjectStoreTrustPoliciesUploadPatch**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesUploadPatch) | **Patch** /api/2.31/object-store-roles/object-store-trust-policies/upload | PATCH object-store-roles/object-store-trust-policies/upload
+[**ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch**](ObjectStoreRolesAPI.md#ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch) | **Patch** /api/2.31/object-store-roles/object-store-trust-policies/upload/test | PATCH object-store-roles/object-store-trust-policies/upload/test
+[**ObjectStoreRolesPatch**](ObjectStoreRolesAPI.md#ObjectStoreRolesPatch) | **Patch** /api/2.31/object-store-roles | PATCH object-store-roles
+[**ObjectStoreRolesPost**](ObjectStoreRolesAPI.md#ObjectStoreRolesPost) | **Post** /api/2.31/object-store-roles | POST object-store-roles
 
 
 
@@ -38,7 +39,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -114,7 +115,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -198,7 +199,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -276,7 +277,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -362,7 +363,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -442,7 +443,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -520,7 +521,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -605,7 +606,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -684,7 +685,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -771,7 +772,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -853,7 +854,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -934,7 +935,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -997,6 +998,85 @@ Authorization is handled by the Authenticator specified in the configuration and
 [[Back to README]](../README.md)
 
 
+## ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch
+
+> ObjectStoreTrustPolicyTestResponse ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch(ctx).Policy(policy).XRequestID(xRequestID).ContextNames(contextNames).RoleIds(roleIds).RoleNames(roleNames).Execute()
+
+PATCH object-store-roles/object-store-trust-policies/upload/test
+
+
+
+### Example
+
+```go
+package main
+
+import (
+    "context"
+    "fmt"
+    "os"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
+)
+
+func main() {
+    configuration, err := openapiclient.NewConfigurationBuilder(server.URL).
+        APIToken(apiToken).
+        Build()
+    if err != nil {
+        fmt.Fprintf(os.Stderr, "Error when creating api client configuration: %v\n", err)
+    }
+    apiClient, err := openapiclient.NewClient(configuration)
+    if err != nil {
+        fmt.Fprintf(os.Stderr, "Error when creating api client: %v\n", err)
+    }
+    req := apiClient.ObjectStoreRolesAPI.ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch(context.Background())
+    // Set request parameters ...
+
+    resp, r, err := req.Execute()
+    if err != nil {
+        fmt.Fprintf(os.Stderr, "Error when calling `ObjectStoreRolesAPI.ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch``: %v\n", err)
+        fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+    }
+    // response from `ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch`: ObjectStoreTrustPolicyTestResponse
+    fmt.Fprintf(os.Stdout, "Response from `ObjectStoreRolesAPI.ObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatch`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiObjectStoreRolesObjectStoreTrustPoliciesUploadTestPatchRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **policy** | [**ObjectStoreTrustPolicyTest**](ObjectStoreTrustPolicyTest.md) | The candidate role-assumption request to test. | 
+ **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
+ **roleIds** | **[]string** | Performs the operation on the single object store role specified by ID. Only one value is supported; specifying multiple IDs in comma-separated format is not allowed. The &#x60;role_ids&#x60; or &#x60;role_names&#x60; parameter is required, but they cannot be set together.  | 
+ **roleNames** | **[]string** | Performs the operation on the single object store role specified. Only one value is supported; specifying multiple values in comma-separated format is not allowed. The &#x60;role_ids&#x60; or &#x60;role_names&#x60; parameter is required, but they cannot be set together.  | 
+
+### Return type
+
+[**ObjectStoreTrustPolicyTestResponse**](ObjectStoreTrustPolicyTestResponse.md)
+
+### Authorization
+
+Authorization is handled by the Authenticator specified in the configuration and data are filled automatically. Use param authorization only when you need to override this behaviour.
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
 ## ObjectStoreRolesPatch
 
 > ObjectStoreRoleResponse ObjectStoreRolesPatch(ctx).ObjectStoreRole(objectStoreRole).XRequestID(xRequestID).ContextNames(contextNames).Ids(ids).Names(names).Execute()
@@ -1014,7 +1094,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1093,7 +1173,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**ObjectStoreRemoteCredentialsDelete**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsDelete) | **Delete** /api/2.30/object-store-remote-credentials | DELETE object-store-remote-credentials
-[**ObjectStoreRemoteCredentialsGet**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsGet) | **Get** /api/2.30/object-store-remote-credentials | GET object-store-remote-credentials
-[**ObjectStoreRemoteCredentialsPatch**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsPatch) | **Patch** /api/2.30/object-store-remote-credentials | PATCH object-store-remote-credentials
-[**ObjectStoreRemoteCredentialsPost**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsPost) | **Post** /api/2.30/object-store-remote-credentials | POST object-store-remote-credentials
+[**ObjectStoreRemoteCredentialsDelete**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsDelete) | **Delete** /api/2.31/object-store-remote-credentials | DELETE object-store-remote-credentials
+[**ObjectStoreRemoteCredentialsGet**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsGet) | **Get** /api/2.31/object-store-remote-credentials | GET object-store-remote-credentials
+[**ObjectStoreRemoteCredentialsPatch**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsPatch) | **Patch** /api/2.31/object-store-remote-credentials | PATCH object-store-remote-credentials
+[**ObjectStoreRemoteCredentialsPost**](ObjectStoreRemoteCredentialsAPI.md#ObjectStoreRemoteCredentialsPost) | **Post** /api/2.31/object-store-remote-credentials | POST object-store-remote-credentials
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -104,7 +104,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -188,7 +188,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -267,7 +267,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

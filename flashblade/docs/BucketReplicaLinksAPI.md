@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**BucketReplicaLinksDelete**](BucketReplicaLinksAPI.md#BucketReplicaLinksDelete) | **Delete** /api/2.30/bucket-replica-links | DELETE bucket-replica-links
-[**BucketReplicaLinksGet**](BucketReplicaLinksAPI.md#BucketReplicaLinksGet) | **Get** /api/2.30/bucket-replica-links | GET bucket-replica-links
-[**BucketReplicaLinksPatch**](BucketReplicaLinksAPI.md#BucketReplicaLinksPatch) | **Patch** /api/2.30/bucket-replica-links | PATCH bucket-replica-links
-[**BucketReplicaLinksPost**](BucketReplicaLinksAPI.md#BucketReplicaLinksPost) | **Post** /api/2.30/bucket-replica-links | POST bucket-replica-links
+[**BucketReplicaLinksDelete**](BucketReplicaLinksAPI.md#BucketReplicaLinksDelete) | **Delete** /api/2.31/bucket-replica-links | DELETE bucket-replica-links
+[**BucketReplicaLinksGet**](BucketReplicaLinksAPI.md#BucketReplicaLinksGet) | **Get** /api/2.31/bucket-replica-links | GET bucket-replica-links
+[**BucketReplicaLinksPatch**](BucketReplicaLinksAPI.md#BucketReplicaLinksPatch) | **Patch** /api/2.31/bucket-replica-links | PATCH bucket-replica-links
+[**BucketReplicaLinksPost**](BucketReplicaLinksAPI.md#BucketReplicaLinksPost) | **Post** /api/2.31/bucket-replica-links | POST bucket-replica-links
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -108,7 +108,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -197,7 +197,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -280,7 +280,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

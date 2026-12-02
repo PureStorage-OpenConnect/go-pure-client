@@ -4,19 +4,19 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**AdminsManagementAuthenticationPoliciesDelete**](PoliciesManagementAuthenticationAPI.md#AdminsManagementAuthenticationPoliciesDelete) | **Delete** /api/2.30/admins/management-authentication-policies | DELETE admins/management-authentication-policies
-[**AdminsManagementAuthenticationPoliciesGet**](PoliciesManagementAuthenticationAPI.md#AdminsManagementAuthenticationPoliciesGet) | **Get** /api/2.30/admins/management-authentication-policies | GET admins/management-authentication-policies
-[**AdminsManagementAuthenticationPoliciesPost**](PoliciesManagementAuthenticationAPI.md#AdminsManagementAuthenticationPoliciesPost) | **Post** /api/2.30/admins/management-authentication-policies | POST admins/management-authentication-policies
-[**ArraysManagementAuthenticationPoliciesDelete**](PoliciesManagementAuthenticationAPI.md#ArraysManagementAuthenticationPoliciesDelete) | **Delete** /api/2.30/arrays/management-authentication-policies | DELETE arrays/management-authentication-policies
-[**ArraysManagementAuthenticationPoliciesGet**](PoliciesManagementAuthenticationAPI.md#ArraysManagementAuthenticationPoliciesGet) | **Get** /api/2.30/arrays/management-authentication-policies | GET arrays/management-authentication-policies
-[**ArraysManagementAuthenticationPoliciesPost**](PoliciesManagementAuthenticationAPI.md#ArraysManagementAuthenticationPoliciesPost) | **Post** /api/2.30/arrays/management-authentication-policies | POST arrays/management-authentication-policies
-[**ManagementAuthenticationPoliciesDelete**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesDelete) | **Delete** /api/2.30/management-authentication-policies | DELETE management-authentication-policies
-[**ManagementAuthenticationPoliciesGet**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesGet) | **Get** /api/2.30/management-authentication-policies | GET management-authentication-policies
-[**ManagementAuthenticationPoliciesMembersDelete**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesMembersDelete) | **Delete** /api/2.30/management-authentication-policies/members | DELETE management-authentication-policies/members
-[**ManagementAuthenticationPoliciesMembersGet**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesMembersGet) | **Get** /api/2.30/management-authentication-policies/members | GET management-authentication-policies/members
-[**ManagementAuthenticationPoliciesMembersPost**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesMembersPost) | **Post** /api/2.30/management-authentication-policies/members | POST management-authentication-policies/members
-[**ManagementAuthenticationPoliciesPatch**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesPatch) | **Patch** /api/2.30/management-authentication-policies | PATCH management-authentication-policies
-[**ManagementAuthenticationPoliciesPost**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesPost) | **Post** /api/2.30/management-authentication-policies | POST management-authentication-policies
+[**AdminsManagementAuthenticationPoliciesDelete**](PoliciesManagementAuthenticationAPI.md#AdminsManagementAuthenticationPoliciesDelete) | **Delete** /api/2.31/admins/management-authentication-policies | DELETE admins/management-authentication-policies
+[**AdminsManagementAuthenticationPoliciesGet**](PoliciesManagementAuthenticationAPI.md#AdminsManagementAuthenticationPoliciesGet) | **Get** /api/2.31/admins/management-authentication-policies | GET admins/management-authentication-policies
+[**AdminsManagementAuthenticationPoliciesPost**](PoliciesManagementAuthenticationAPI.md#AdminsManagementAuthenticationPoliciesPost) | **Post** /api/2.31/admins/management-authentication-policies | POST admins/management-authentication-policies
+[**ArraysManagementAuthenticationPoliciesDelete**](PoliciesManagementAuthenticationAPI.md#ArraysManagementAuthenticationPoliciesDelete) | **Delete** /api/2.31/arrays/management-authentication-policies | DELETE arrays/management-authentication-policies
+[**ArraysManagementAuthenticationPoliciesGet**](PoliciesManagementAuthenticationAPI.md#ArraysManagementAuthenticationPoliciesGet) | **Get** /api/2.31/arrays/management-authentication-policies | GET arrays/management-authentication-policies
+[**ArraysManagementAuthenticationPoliciesPost**](PoliciesManagementAuthenticationAPI.md#ArraysManagementAuthenticationPoliciesPost) | **Post** /api/2.31/arrays/management-authentication-policies | POST arrays/management-authentication-policies
+[**ManagementAuthenticationPoliciesDelete**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesDelete) | **Delete** /api/2.31/management-authentication-policies | DELETE management-authentication-policies
+[**ManagementAuthenticationPoliciesGet**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesGet) | **Get** /api/2.31/management-authentication-policies | GET management-authentication-policies
+[**ManagementAuthenticationPoliciesMembersDelete**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesMembersDelete) | **Delete** /api/2.31/management-authentication-policies/members | DELETE management-authentication-policies/members
+[**ManagementAuthenticationPoliciesMembersGet**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesMembersGet) | **Get** /api/2.31/management-authentication-policies/members | GET management-authentication-policies/members
+[**ManagementAuthenticationPoliciesMembersPost**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesMembersPost) | **Post** /api/2.31/management-authentication-policies/members | POST management-authentication-policies/members
+[**ManagementAuthenticationPoliciesPatch**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesPatch) | **Patch** /api/2.31/management-authentication-policies | PATCH management-authentication-policies
+[**ManagementAuthenticationPoliciesPost**](PoliciesManagementAuthenticationAPI.md#ManagementAuthenticationPoliciesPost) | **Post** /api/2.31/management-authentication-policies | POST management-authentication-policies
 
 
 
@@ -37,7 +37,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -115,7 +115,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -201,7 +201,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -281,7 +281,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -359,7 +359,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -445,7 +445,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -525,7 +525,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -601,7 +601,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -685,7 +685,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -764,7 +764,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -851,7 +851,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -932,7 +932,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -1011,7 +1011,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified.  | [optional] [readonly] 
 **Name** | Pointer to **string** | Name of the resource. The name cannot be modified.  | [optional] [readonly] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **AlertCode** | Pointer to **int64** | Alert code for the Software Patch. This code is used to uniquely identify the Software Patch.  | [optional] 
 **Description** | Pointer to **string** | The detailed description of the patch. | [optional] 
 **Details** | Pointer to **string** | The detailed reason for the &#x60;status&#x60;. | [optional] 
@@ -81,6 +82,31 @@ SetName sets Name field to given value.
 `func (o *SoftwarePatch) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *SoftwarePatch) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *SoftwarePatch) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *SoftwarePatch) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *SoftwarePatch) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetAlertCode
 

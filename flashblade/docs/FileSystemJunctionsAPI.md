@@ -4,9 +4,9 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**FileSystemJunctionsDelete**](FileSystemJunctionsAPI.md#FileSystemJunctionsDelete) | **Delete** /api/2.30/file-system-junctions | DELETE file-system-junctions
-[**FileSystemJunctionsGet**](FileSystemJunctionsAPI.md#FileSystemJunctionsGet) | **Get** /api/2.30/file-system-junctions | GET file-system-junctions
-[**FileSystemJunctionsPost**](FileSystemJunctionsAPI.md#FileSystemJunctionsPost) | **Post** /api/2.30/file-system-junctions | POST file-system-junctions
+[**FileSystemJunctionsDelete**](FileSystemJunctionsAPI.md#FileSystemJunctionsDelete) | **Delete** /api/2.31/file-system-junctions | DELETE file-system-junctions
+[**FileSystemJunctionsGet**](FileSystemJunctionsAPI.md#FileSystemJunctionsGet) | **Get** /api/2.31/file-system-junctions | GET file-system-junctions
+[**FileSystemJunctionsPost**](FileSystemJunctionsAPI.md#FileSystemJunctionsPost) | **Post** /api/2.31/file-system-junctions | POST file-system-junctions
 
 
 
@@ -27,7 +27,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -103,7 +103,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -191,7 +191,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

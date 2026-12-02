@@ -22,11 +22,18 @@ import (
 type ArraysAPIService service
 
 type APIArraysCacheGetRequest struct {
-	ctx        context.Context
-	APIService *ArraysAPIService
-	endTime    *int64
-	resolution *int64
-	startTime  *int64
+	ctx           context.Context
+	APIService    *ArraysAPIService
+	authorization *string
+	endTime       *int64
+	resolution    *int64
+	startTime     *int64
+}
+
+// Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)
+func (r APIArraysCacheGetRequest) Authorization(authorization string) APIArraysCacheGetRequest {
+	r.authorization = &authorization
+	return r
 }
 
 // Displays historical performance data for the specified time window, where &#x60;start_time&#x60; is the beginning of the time window, and &#x60;end_time&#x60; is the end of the time window. The &#x60;start_time&#x60; and &#x60;end_time&#x60; parameters are specified in milliseconds since the UNIX epoch. If &#x60;start_time&#x60; is not specified, the start time will default to one resolution before the end time, meaning that the most recent sample of performance data will be displayed. If &#x60;end_time&#x60;is not specified, the end time will default to the current time. Include the &#x60;resolution&#x60; parameter to display the performance data at the specified resolution. If not specified, &#x60;resolution&#x60; defaults to the lowest valid resolution.
@@ -129,6 +136,9 @@ func (a *ArraysAPIService) ArraysCacheGetExecute(r APIArraysCacheGetRequest) (*C
 	localVarHTTPHeaderAccept := selectHeaderAccept(localVarHTTPHeaderAccepts)
 	if localVarHTTPHeaderAccept != "" {
 		localVarHeaderParams["Accept"] = localVarHTTPHeaderAccept
+	}
+	if r.authorization != nil {
+		parameterAddToHeaderOrQuery(localVarHeaderParams, http.CanonicalHeaderKey("Authorization"), r.authorization, "")
 	}
 	req, err := a.client.prepareRequest(r.ctx, localVarPath, localVarHTTPMethod, localVarPostBody, localVarHeaderParams, localVarQueryParams, localVarFormParams, formFiles)
 	if err != nil {

@@ -391,8 +391,8 @@ Class | Method | HTTP request | Description
 *SubnetsAPI* | [**SubnetsGet**](docs/SubnetsAPI.md#api222subnetsget) | **Get** /api/2.22/subnets | List subnets
 *SubnetsAPI* | [**SubnetsPatch**](docs/SubnetsAPI.md#api222subnetspatch) | **Patch** /api/2.22/subnets | Modify subnet
 *SubnetsAPI* | [**SubnetsPost**](docs/SubnetsAPI.md#api222subnetspost) | **Post** /api/2.22/subnets | Create subnet
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api222supportget) | **Get** /api/2.22/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api222supportpatch) | **Patch** /api/2.22/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api222supportget) | **Get** /api/2.22/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api222supportpatch) | **Patch** /api/2.22/support | Update support settings
 *SupportAPI* | [**SupportTestGet**](docs/SupportAPI.md#api222supporttestget) | **Get** /api/2.22/support/test | List Everpure Support connection data
 *SyslogAPI* | [**SyslogServersDelete**](docs/SyslogAPI.md#api222syslogserversdelete) | **Delete** /api/2.22/syslog-servers | Delete syslog server
 *SyslogAPI* | [**SyslogServersGet**](docs/SyslogAPI.md#api222syslogserversget) | **Get** /api/2.22/syslog-servers | List syslog servers

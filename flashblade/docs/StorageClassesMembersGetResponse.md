@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ContinuationToken** | Pointer to **string** | Continuation token that can be provided in the &#x60;continuation_token&#x60; query param to get the next page of data. If you use the &#x60;continuation_token&#x60; to page through data you are guaranteed to get all items exactly once regardless of how items are modified. If an item is added or deleted during the pagination then it may or may not be returned. The &#x60;continuation_token&#x60; is generated if the &#x60;limit&#x60; is less than the remaining number of items, and the default sort is used (no sort is specified).  | [optional] 
 **TotalItemCount** | Pointer to **int32** | Total number of items after applying &#x60;filter&#x60; params. | [optional] 
-**Items** | Pointer to [**[]StorageClassMember**](StorageClassMember.md) | Displays a list of storage class membership results.  | [optional] 
+**Items** | Pointer to [**[]StorageClassMember**](StorageClassMember.md) | The list of &#x60;storage class membership&#x60; results.  | [optional] 
 
 ## Methods
 

@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | The name of a directory_configuration within this Preset.  | [optional] 
+**Name** | Pointer to **string** | The name of the &#x60;directory_configuration&#x60; within the preset.  | [optional] 
 
 ## Methods
 

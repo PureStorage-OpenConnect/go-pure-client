@@ -4,21 +4,21 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**CertificatesCertificateGroupsDelete**](CertificatesAPI.md#CertificatesCertificateGroupsDelete) | **Delete** /api/2.30/certificates/certificate-groups | DELETE certificates/certificate-groups
-[**CertificatesCertificateGroupsGet**](CertificatesAPI.md#CertificatesCertificateGroupsGet) | **Get** /api/2.30/certificates/certificate-groups | GET certificates/certificate-groups
-[**CertificatesCertificateGroupsPost**](CertificatesAPI.md#CertificatesCertificateGroupsPost) | **Post** /api/2.30/certificates/certificate-groups | POST certificates/certificate-groups
-[**CertificatesCertificateSigningRequestsPost**](CertificatesAPI.md#CertificatesCertificateSigningRequestsPost) | **Post** /api/2.30/certificates/certificate-signing-requests | Create certificate-signing-requests
-[**CertificatesDelete**](CertificatesAPI.md#CertificatesDelete) | **Delete** /api/2.30/certificates | DELETE certificates
-[**CertificatesGet**](CertificatesAPI.md#CertificatesGet) | **Get** /api/2.30/certificates | GET certificates
-[**CertificatesPatch**](CertificatesAPI.md#CertificatesPatch) | **Patch** /api/2.30/certificates | PATCH certificates
-[**CertificatesPost**](CertificatesAPI.md#CertificatesPost) | **Post** /api/2.30/certificates | POST certificates
-[**CertificatesUsesGet**](CertificatesAPI.md#CertificatesUsesGet) | **Get** /api/2.30/certificates/uses | GET certificates/uses
+[**CertificatesCertificateGroupsDelete**](CertificatesAPI.md#CertificatesCertificateGroupsDelete) | **Delete** /api/2.31/certificates/certificate-groups | DELETE certificates/certificate-groups
+[**CertificatesCertificateGroupsGet**](CertificatesAPI.md#CertificatesCertificateGroupsGet) | **Get** /api/2.31/certificates/certificate-groups | GET certificates/certificate-groups
+[**CertificatesCertificateGroupsPost**](CertificatesAPI.md#CertificatesCertificateGroupsPost) | **Post** /api/2.31/certificates/certificate-groups | POST certificates/certificate-groups
+[**CertificatesCertificateSigningRequestsPost**](CertificatesAPI.md#CertificatesCertificateSigningRequestsPost) | **Post** /api/2.31/certificates/certificate-signing-requests | Create certificate-signing-requests
+[**CertificatesDelete**](CertificatesAPI.md#CertificatesDelete) | **Delete** /api/2.31/certificates | DELETE certificates
+[**CertificatesGet**](CertificatesAPI.md#CertificatesGet) | **Get** /api/2.31/certificates | GET certificates
+[**CertificatesPatch**](CertificatesAPI.md#CertificatesPatch) | **Patch** /api/2.31/certificates | PATCH certificates
+[**CertificatesPost**](CertificatesAPI.md#CertificatesPost) | **Post** /api/2.31/certificates | POST certificates
+[**CertificatesUsesGet**](CertificatesAPI.md#CertificatesUsesGet) | **Get** /api/2.31/certificates/uses | GET certificates/uses
 
 
 
 ## CertificatesCertificateGroupsDelete
 
-> CertificatesCertificateGroupsDelete(ctx).XRequestID(xRequestID).CertificateGroupIds(certificateGroupIds).CertificateGroupNames(certificateGroupNames).CertificateIds(certificateIds).CertificateNames(certificateNames).Execute()
+> CertificatesCertificateGroupsDelete(ctx).XRequestID(xRequestID).CertificateGroupIds(certificateGroupIds).CertificateGroupNames(certificateGroupNames).CertificateIds(certificateIds).CertificateNames(certificateNames).ContextNames(contextNames).Execute()
 
 DELETE certificates/certificate-groups
 
@@ -33,7 +33,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -74,6 +74,7 @@ Name | Type | Description  | Notes
  **certificateGroupNames** | **[]string** | A comma-separated list of certificate group names. If no resource matches each of the elements of &#x60;certificate_group_names&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_group_ids&#x60; parameter.  | 
  **certificateIds** | **[]string** | A comma-separated list of certificate ids. If there is not at least one resource that matches each of the elements of &#x60;certificate_ids&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_names&#x60; parameter.  | 
  **certificateNames** | **[]string** | A comma-separated list of certificate names. If there is not at least one resource that matches each of the elements of &#x60;certificate_names&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_ids&#x60; parameter.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -95,7 +96,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesCertificateGroupsGet
 
-> CertificateCertificateGroupGetResp CertificatesCertificateGroupsGet(ctx).XRequestID(xRequestID).CertificateGroupIds(certificateGroupIds).CertificateGroupNames(certificateGroupNames).CertificateIds(certificateIds).CertificateNames(certificateNames).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).Execute()
+> CertificateCertificateGroupGetResp CertificatesCertificateGroupsGet(ctx).XRequestID(xRequestID).AllowErrors(allowErrors).CertificateGroupIds(certificateGroupIds).CertificateGroupNames(certificateGroupNames).CertificateIds(certificateIds).CertificateNames(certificateNames).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).Execute()
 
 GET certificates/certificate-groups
 
@@ -110,7 +111,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -149,10 +150,12 @@ Other parameters are passed through a pointer to a apiCertificatesCertificateGro
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
  **certificateGroupIds** | **[]string** | A comma-separated list of certificate group ids. If there is not at least one resource that matches each of the elements of &#x60;certificate_group_ids&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_group_names&#x60; parameter.  | 
  **certificateGroupNames** | **[]string** | A comma-separated list of certificate group names. If no resource matches each of the elements of &#x60;certificate_group_names&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_group_ids&#x60; parameter.  | 
  **certificateIds** | **[]string** | A comma-separated list of certificate ids. If there is not at least one resource that matches each of the elements of &#x60;certificate_ids&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_names&#x60; parameter.  | 
  **certificateNames** | **[]string** | A comma-separated list of certificate names. If there is not at least one resource that matches each of the elements of &#x60;certificate_names&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_ids&#x60; parameter.  | 
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
@@ -179,7 +182,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesCertificateGroupsPost
 
-> CertificateCertificateGroupResponse CertificatesCertificateGroupsPost(ctx).XRequestID(xRequestID).CertificateGroupIds(certificateGroupIds).CertificateGroupNames(certificateGroupNames).CertificateIds(certificateIds).CertificateNames(certificateNames).Execute()
+> CertificateCertificateGroupResponse CertificatesCertificateGroupsPost(ctx).XRequestID(xRequestID).CertificateGroupIds(certificateGroupIds).CertificateGroupNames(certificateGroupNames).CertificateIds(certificateIds).CertificateNames(certificateNames).ContextNames(contextNames).Execute()
 
 POST certificates/certificate-groups
 
@@ -194,7 +197,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -237,6 +240,7 @@ Name | Type | Description  | Notes
  **certificateGroupNames** | **[]string** | A comma-separated list of certificate group names. If no resource matches each of the elements of &#x60;certificate_group_names&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_group_ids&#x60; parameter.  | 
  **certificateIds** | **[]string** | A comma-separated list of certificate ids. If there is not at least one resource that matches each of the elements of &#x60;certificate_ids&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_names&#x60; parameter.  | 
  **certificateNames** | **[]string** | A comma-separated list of certificate names. If there is not at least one resource that matches each of the elements of &#x60;certificate_names&#x60;, then an error is returned. This cannot be provided in conjunction with the &#x60;certificate_ids&#x60; parameter.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -258,7 +262,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesCertificateSigningRequestsPost
 
-> CertificateSigningRequestResponse CertificatesCertificateSigningRequestsPost(ctx).Certificate(certificate).XRequestID(xRequestID).Execute()
+> CertificateSigningRequestResponse CertificatesCertificateSigningRequestsPost(ctx).Certificate(certificate).XRequestID(xRequestID).ContextNames(contextNames).Execute()
 
 Create certificate-signing-requests
 
@@ -273,7 +277,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -313,6 +317,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **certificate** | [**CertificateSigningRequestPost**](CertificateSigningRequestPost.md) |  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -334,7 +339,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesDelete
 
-> CertificatesDelete(ctx).XRequestID(xRequestID).Ids(ids).Names(names).Execute()
+> CertificatesDelete(ctx).XRequestID(xRequestID).ContextNames(contextNames).Ids(ids).Names(names).Execute()
 
 DELETE certificates
 
@@ -349,7 +354,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -386,6 +391,7 @@ Other parameters are passed through a pointer to a apiCertificatesDeleteRequest 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **ids** | **[]string** | Performs the operation on the single resource specified by ID. Only one value is supported; specifying multiple IDs in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
  **names** | **[]string** | Performs the operation on the single resource specified. Only one value is supported; specifying multiple values in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
 
@@ -409,7 +415,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesGet
 
-> CertificateGetResponse CertificatesGet(ctx).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).Execute()
+> CertificateGetResponse CertificatesGet(ctx).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).Execute()
 
 GET certificates
 
@@ -424,7 +430,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -463,6 +469,8 @@ Other parameters are passed through a pointer to a apiCertificatesGetRequest str
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of resource IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;name&#x60; or &#x60;names&#x60; query parameters.  | 
@@ -491,7 +499,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesPatch
 
-> CertificateResponse CertificatesPatch(ctx).Certificate(certificate).XRequestID(xRequestID).GenerateNewKey(generateNewKey).Ids(ids).Names(names).Execute()
+> CertificateResponse CertificatesPatch(ctx).Certificate(certificate).XRequestID(xRequestID).ContextNames(contextNames).GenerateNewKey(generateNewKey).Ids(ids).Names(names).Execute()
 
 PATCH certificates
 
@@ -506,7 +514,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -546,6 +554,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **certificate** | [**CertificatePatch**](CertificatePatch.md) |  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **generateNewKey** | **bool** | If set to &#x60;true&#x60;, a new private key is generated when generating a new certificate with the specified attributes. This may not be set to &#x60;true&#x60; when importing a certificate and private key, and may not be set to &#x60;false&#x60; when generating a new self-signed certificate to replace a certificate that was imported. Default setting is &#x60;false&#x60;.  | 
  **ids** | **[]string** | Performs the operation on the single resource specified by ID. Only one value is supported; specifying multiple IDs in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
  **names** | **[]string** | Performs the operation on the single resource specified. Only one value is supported; specifying multiple values in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
@@ -570,7 +579,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesPost
 
-> CertificateResponse CertificatesPost(ctx).Certificate(certificate).XRequestID(xRequestID).Names(names).Execute()
+> CertificateResponse CertificatesPost(ctx).Certificate(certificate).XRequestID(xRequestID).ContextNames(contextNames).Names(names).Execute()
 
 POST certificates
 
@@ -585,7 +594,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -625,6 +634,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **certificate** | [**CertificatePost**](CertificatePost.md) |  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **names** | **[]string** | Performs the operation on the single resource specified. Only one value is supported; specifying multiple values in comma-separated format is not allowed. The &#x60;ids&#x60; or &#x60;names&#x60; parameter is required, but they cannot be set together.  | 
 
 ### Return type
@@ -647,7 +657,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## CertificatesUsesGet
 
-> CertificateUseGetResponse CertificatesUsesGet(ctx).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).Execute()
+> CertificateUseGetResponse CertificatesUsesGet(ctx).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).Execute()
 
 GET certificates/uses
 
@@ -662,7 +672,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -701,6 +711,8 @@ Other parameters are passed through a pointer to a apiCertificatesUsesGetRequest
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of resource IDs. If after filtering, there is not at least one resource that matches each of the elements of &#x60;ids&#x60;, then an error is returned. This cannot be provided together with the &#x60;name&#x60; or &#x60;names&#x60; query parameters.  | 

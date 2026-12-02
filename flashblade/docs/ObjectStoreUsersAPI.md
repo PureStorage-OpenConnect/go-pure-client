@@ -4,12 +4,12 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**ObjectStoreUsersDelete**](ObjectStoreUsersAPI.md#ObjectStoreUsersDelete) | **Delete** /api/2.30/object-store-users | DELETE object-store-users
-[**ObjectStoreUsersGet**](ObjectStoreUsersAPI.md#ObjectStoreUsersGet) | **Get** /api/2.30/object-store-users | GET object-store-users
-[**ObjectStoreUsersObjectStoreAccessPoliciesDelete**](ObjectStoreUsersAPI.md#ObjectStoreUsersObjectStoreAccessPoliciesDelete) | **Delete** /api/2.30/object-store-users/object-store-access-policies | DELETE object-store-users/object-store-access-policies
-[**ObjectStoreUsersObjectStoreAccessPoliciesGet**](ObjectStoreUsersAPI.md#ObjectStoreUsersObjectStoreAccessPoliciesGet) | **Get** /api/2.30/object-store-users/object-store-access-policies | GET object-store-users/object-store-access-policies
-[**ObjectStoreUsersObjectStoreAccessPoliciesPost**](ObjectStoreUsersAPI.md#ObjectStoreUsersObjectStoreAccessPoliciesPost) | **Post** /api/2.30/object-store-users/object-store-access-policies | POST object-store-users/object-store-access-policies
-[**ObjectStoreUsersPost**](ObjectStoreUsersAPI.md#ObjectStoreUsersPost) | **Post** /api/2.30/object-store-users | POST object-store-users
+[**ObjectStoreUsersDelete**](ObjectStoreUsersAPI.md#ObjectStoreUsersDelete) | **Delete** /api/2.31/object-store-users | DELETE object-store-users
+[**ObjectStoreUsersGet**](ObjectStoreUsersAPI.md#ObjectStoreUsersGet) | **Get** /api/2.31/object-store-users | GET object-store-users
+[**ObjectStoreUsersObjectStoreAccessPoliciesDelete**](ObjectStoreUsersAPI.md#ObjectStoreUsersObjectStoreAccessPoliciesDelete) | **Delete** /api/2.31/object-store-users/object-store-access-policies | DELETE object-store-users/object-store-access-policies
+[**ObjectStoreUsersObjectStoreAccessPoliciesGet**](ObjectStoreUsersAPI.md#ObjectStoreUsersObjectStoreAccessPoliciesGet) | **Get** /api/2.31/object-store-users/object-store-access-policies | GET object-store-users/object-store-access-policies
+[**ObjectStoreUsersObjectStoreAccessPoliciesPost**](ObjectStoreUsersAPI.md#ObjectStoreUsersObjectStoreAccessPoliciesPost) | **Post** /api/2.31/object-store-users/object-store-access-policies | POST object-store-users/object-store-access-policies
+[**ObjectStoreUsersPost**](ObjectStoreUsersAPI.md#ObjectStoreUsersPost) | **Post** /api/2.31/object-store-users | POST object-store-users
 
 
 
@@ -30,7 +30,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -106,7 +106,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -190,7 +190,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -268,7 +268,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -354,7 +354,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -434,7 +434,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

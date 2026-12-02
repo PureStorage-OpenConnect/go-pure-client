@@ -4,14 +4,14 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**NfsExportPoliciesDelete**](PoliciesNFSAPI.md#NfsExportPoliciesDelete) | **Delete** /api/2.30/nfs-export-policies | DELETE nfs-export-policies
-[**NfsExportPoliciesGet**](PoliciesNFSAPI.md#NfsExportPoliciesGet) | **Get** /api/2.30/nfs-export-policies | GET nfs-export-policies
-[**NfsExportPoliciesPatch**](PoliciesNFSAPI.md#NfsExportPoliciesPatch) | **Patch** /api/2.30/nfs-export-policies | PATCH nfs-export-policies
-[**NfsExportPoliciesPost**](PoliciesNFSAPI.md#NfsExportPoliciesPost) | **Post** /api/2.30/nfs-export-policies | POST nfs-export-policies
-[**NfsExportPoliciesRulesDelete**](PoliciesNFSAPI.md#NfsExportPoliciesRulesDelete) | **Delete** /api/2.30/nfs-export-policies/rules | DELETE nfs-export-policies/rules
-[**NfsExportPoliciesRulesGet**](PoliciesNFSAPI.md#NfsExportPoliciesRulesGet) | **Get** /api/2.30/nfs-export-policies/rules | GET nfs-export-policies/rules
-[**NfsExportPoliciesRulesPatch**](PoliciesNFSAPI.md#NfsExportPoliciesRulesPatch) | **Patch** /api/2.30/nfs-export-policies/rules | PATCH nfs-export-policies/rules
-[**NfsExportPoliciesRulesPost**](PoliciesNFSAPI.md#NfsExportPoliciesRulesPost) | **Post** /api/2.30/nfs-export-policies/rules | POST nfs-export-policies/rules
+[**NfsExportPoliciesDelete**](PoliciesNFSAPI.md#NfsExportPoliciesDelete) | **Delete** /api/2.31/nfs-export-policies | DELETE nfs-export-policies
+[**NfsExportPoliciesGet**](PoliciesNFSAPI.md#NfsExportPoliciesGet) | **Get** /api/2.31/nfs-export-policies | GET nfs-export-policies
+[**NfsExportPoliciesPatch**](PoliciesNFSAPI.md#NfsExportPoliciesPatch) | **Patch** /api/2.31/nfs-export-policies | PATCH nfs-export-policies
+[**NfsExportPoliciesPost**](PoliciesNFSAPI.md#NfsExportPoliciesPost) | **Post** /api/2.31/nfs-export-policies | POST nfs-export-policies
+[**NfsExportPoliciesRulesDelete**](PoliciesNFSAPI.md#NfsExportPoliciesRulesDelete) | **Delete** /api/2.31/nfs-export-policies/rules | DELETE nfs-export-policies/rules
+[**NfsExportPoliciesRulesGet**](PoliciesNFSAPI.md#NfsExportPoliciesRulesGet) | **Get** /api/2.31/nfs-export-policies/rules | GET nfs-export-policies/rules
+[**NfsExportPoliciesRulesPatch**](PoliciesNFSAPI.md#NfsExportPoliciesRulesPatch) | **Patch** /api/2.31/nfs-export-policies/rules | PATCH nfs-export-policies/rules
+[**NfsExportPoliciesRulesPost**](PoliciesNFSAPI.md#NfsExportPoliciesRulesPost) | **Post** /api/2.31/nfs-export-policies/rules | POST nfs-export-policies/rules
 
 
 
@@ -32,7 +32,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -109,7 +109,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -195,7 +195,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -275,7 +275,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -353,7 +353,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -430,7 +430,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -516,7 +516,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -598,7 +598,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

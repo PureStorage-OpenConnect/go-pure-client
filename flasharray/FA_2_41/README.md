@@ -537,8 +537,8 @@ Class | Method | HTTP request | Description
 *SupportAPI* | [**SupportDiagnosticsDetailsGet**](docs/SupportAPI.md#api241supportdiagnosticsdetailsget) | **Get** /api/2.41/support-diagnostics/details | List diagnostics details
 *SupportAPI* | [**SupportDiagnosticsSettingsGet**](docs/SupportAPI.md#api241supportdiagnosticssettingsget) | **Get** /api/2.41/support-diagnostics/settings | List diagnostics tools version and last updated date
 *SupportAPI* | [**SupportDiagnosticsSettingsPatch**](docs/SupportAPI.md#api241supportdiagnosticssettingspatch) | **Patch** /api/2.41/support-diagnostics/settings | Update diagnostics tools
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api241supportget) | **Get** /api/2.41/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api241supportpatch) | **Patch** /api/2.41/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api241supportget) | **Get** /api/2.41/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api241supportpatch) | **Patch** /api/2.41/support | Update support settings
 *SupportAPI* | [**SupportRemoteAssistSessionsGet**](docs/SupportAPI.md#api241supportremoteassistsessionsget) | **Get** /api/2.41/support/remote-assist-sessions | List remote assist session
 *SupportAPI* | [**SupportRemoteAssistSessionsPatch**](docs/SupportAPI.md#api241supportremoteassistsessionspatch) | **Patch** /api/2.41/support/remote-assist-sessions | Modify remote assist session
 *SupportAPI* | [**SupportRemoteAssistSessionsSettingsGet**](docs/SupportAPI.md#api241supportremoteassistsessionssettingsget) | **Get** /api/2.41/support/remote-assist-sessions/settings | List remote assist session global settings

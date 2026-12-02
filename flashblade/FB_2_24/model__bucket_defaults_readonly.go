@@ -22,7 +22,7 @@ type BucketDefaultsReadonly struct {
 	// The value of this field will be used to configure the `hard_limit_enabled` field of newly created buckets associated with this object store account, if the bucket creation does not specify its own value. If not specified, defaults to `false`.
 	HardLimitEnabled *bool `json:"hard_limit_enabled,omitempty"`
 	// The value of this field will be used to configure the `quota_limit` field of newly created buckets associated with this object store account, if the bucket creation does not specify its own value. If unset, the bucket default is unlimited in size.
-	QuotaLimit *int32 `json:"quota_limit,omitempty"`
+	QuotaLimit *int64 `json:"quota_limit,omitempty"`
 }
 
 // NewBucketDefaultsReadonly instantiates a new BucketDefaultsReadonly object
@@ -75,9 +75,9 @@ func (o *BucketDefaultsReadonly) SetHardLimitEnabled(v bool) {
 }
 
 // GetQuotaLimit returns the QuotaLimit field value if set, zero value otherwise.
-func (o *BucketDefaultsReadonly) GetQuotaLimit() int32 {
+func (o *BucketDefaultsReadonly) GetQuotaLimit() int64 {
 	if o == nil || IsNil(o.QuotaLimit) {
-		var ret int32
+		var ret int64
 		return ret
 	}
 	return *o.QuotaLimit
@@ -85,7 +85,7 @@ func (o *BucketDefaultsReadonly) GetQuotaLimit() int32 {
 
 // GetQuotaLimitOk returns a tuple with the QuotaLimit field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *BucketDefaultsReadonly) GetQuotaLimitOk() (*int32, bool) {
+func (o *BucketDefaultsReadonly) GetQuotaLimitOk() (*int64, bool) {
 	if o == nil || IsNil(o.QuotaLimit) {
 		return nil, false
 	}
@@ -101,8 +101,8 @@ func (o *BucketDefaultsReadonly) HasQuotaLimit() bool {
 	return false
 }
 
-// SetQuotaLimit gets a reference to the given int32 and assigns it to the QuotaLimit field.
-func (o *BucketDefaultsReadonly) SetQuotaLimit(v int32) {
+// SetQuotaLimit gets a reference to the given int64 and assigns it to the QuotaLimit field.
+func (o *BucketDefaultsReadonly) SetQuotaLimit(v int64) {
 	o.QuotaLimit = &v
 }
 

@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**DnsDelete**](DNSAPI.md#DnsDelete) | **Delete** /api/2.30/dns | DELETE dns
-[**DnsGet**](DNSAPI.md#DnsGet) | **Get** /api/2.30/dns | GET dns
-[**DnsPatch**](DNSAPI.md#DnsPatch) | **Patch** /api/2.30/dns | PATCH dns
-[**DnsPost**](DNSAPI.md#DnsPost) | **Post** /api/2.30/dns | POST dns
+[**DnsDelete**](DNSAPI.md#DnsDelete) | **Delete** /api/2.31/dns | DELETE dns
+[**DnsGet**](DNSAPI.md#DnsGet) | **Get** /api/2.31/dns | GET dns
+[**DnsPatch**](DNSAPI.md#DnsPatch) | **Patch** /api/2.31/dns | PATCH dns
+[**DnsPost**](DNSAPI.md#DnsPost) | **Post** /api/2.31/dns | POST dns
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -104,7 +104,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -188,7 +188,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -267,7 +267,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

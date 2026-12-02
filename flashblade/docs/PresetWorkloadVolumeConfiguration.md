@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Count** | **string** | The number of volumes to provision. Supports parameterization. | 
-**Name** | **string** | The name of the configuration object, by which other configuration objects in the preset can reference it. Name must be unique across all configuration objects in the preset.  | 
+**Name** | **string** | The name of the configuration object, used by other configuration objects in the preset to reference it. The name must be unique across all configuration objects in the preset.  | 
 **NamingPatterns** | Pointer to [**[]NamingPattern**](NamingPattern.md) | The naming patterns that are applied to the storage resources that are provisioned by the workload for this configuration.  | [optional] 
 **PeriodicReplicationConfigurations** | Pointer to **[]string** | The names of the periodic replication configurations to apply to the volumes.  | [optional] 
 **PlacementConfigurations** | **[]string** | The names of the placement configurations with which to associate the volumes.  | 

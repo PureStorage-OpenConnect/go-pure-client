@@ -4,13 +4,13 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**NetworkAccessPoliciesGet**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesGet) | **Get** /api/2.30/network-access-policies | GET network-access-policies
-[**NetworkAccessPoliciesMembersGet**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesMembersGet) | **Get** /api/2.30/network-access-policies/members | GET network-access-policies/members
-[**NetworkAccessPoliciesPatch**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesPatch) | **Patch** /api/2.30/network-access-policies | PATCH network-access-policies
-[**NetworkAccessPoliciesRulesDelete**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesDelete) | **Delete** /api/2.30/network-access-policies/rules | DELETE network-access-policies/rules
-[**NetworkAccessPoliciesRulesGet**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesGet) | **Get** /api/2.30/network-access-policies/rules | GET network-access-policies/rules
-[**NetworkAccessPoliciesRulesPatch**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesPatch) | **Patch** /api/2.30/network-access-policies/rules | PATCH network-access-policies/rules
-[**NetworkAccessPoliciesRulesPost**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesPost) | **Post** /api/2.30/network-access-policies/rules | POST network-access-policies/rules
+[**NetworkAccessPoliciesGet**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesGet) | **Get** /api/2.31/network-access-policies | GET network-access-policies
+[**NetworkAccessPoliciesMembersGet**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesMembersGet) | **Get** /api/2.31/network-access-policies/members | GET network-access-policies/members
+[**NetworkAccessPoliciesPatch**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesPatch) | **Patch** /api/2.31/network-access-policies | PATCH network-access-policies
+[**NetworkAccessPoliciesRulesDelete**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesDelete) | **Delete** /api/2.31/network-access-policies/rules | DELETE network-access-policies/rules
+[**NetworkAccessPoliciesRulesGet**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesGet) | **Get** /api/2.31/network-access-policies/rules | GET network-access-policies/rules
+[**NetworkAccessPoliciesRulesPatch**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesPatch) | **Patch** /api/2.31/network-access-policies/rules | PATCH network-access-policies/rules
+[**NetworkAccessPoliciesRulesPost**](PoliciesNetworkAccessAPI.md#NetworkAccessPoliciesRulesPost) | **Post** /api/2.31/network-access-policies/rules | POST network-access-policies/rules
 
 
 
@@ -31,7 +31,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -113,7 +113,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -197,7 +197,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -276,7 +276,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -352,7 +352,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -436,7 +436,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -517,7 +517,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

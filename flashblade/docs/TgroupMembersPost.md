@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Members** | Pointer to [**[]TgroupMembersPostMember**](TgroupMembersPostMember.md) | The list of members to add to the topology group. | [optional] 
+**Members** | Pointer to [**[]TgroupMembersPostMember**](TgroupMembersPostMember.md) | The list of &#x60;members&#x60; to add to the &#x60;topology group&#x60;. | [optional] 
 
 ## Methods
 

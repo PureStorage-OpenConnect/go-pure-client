@@ -4,11 +4,11 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**StorageClassTieringPoliciesDelete**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesDelete) | **Delete** /api/2.30/storage-class-tiering-policies | DELETE storage-class-tiering-policies
-[**StorageClassTieringPoliciesGet**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesGet) | **Get** /api/2.30/storage-class-tiering-policies | GET storage-class-tiering-policies
-[**StorageClassTieringPoliciesMembersGet**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesMembersGet) | **Get** /api/2.30/storage-class-tiering-policies/members | GET storage-class-tiering-policies/members
-[**StorageClassTieringPoliciesPatch**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesPatch) | **Patch** /api/2.30/storage-class-tiering-policies | PATCH storage-class-tiering-policies
-[**StorageClassTieringPoliciesPost**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesPost) | **Post** /api/2.30/storage-class-tiering-policies | POST storage-class-tiering-policies
+[**StorageClassTieringPoliciesDelete**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesDelete) | **Delete** /api/2.31/storage-class-tiering-policies | DELETE storage-class-tiering-policies
+[**StorageClassTieringPoliciesGet**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesGet) | **Get** /api/2.31/storage-class-tiering-policies | GET storage-class-tiering-policies
+[**StorageClassTieringPoliciesMembersGet**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesMembersGet) | **Get** /api/2.31/storage-class-tiering-policies/members | GET storage-class-tiering-policies/members
+[**StorageClassTieringPoliciesPatch**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesPatch) | **Patch** /api/2.31/storage-class-tiering-policies | PATCH storage-class-tiering-policies
+[**StorageClassTieringPoliciesPost**](PoliciesStorageClassTieringAPI.md#StorageClassTieringPoliciesPost) | **Post** /api/2.31/storage-class-tiering-policies | POST storage-class-tiering-policies
 
 
 
@@ -29,7 +29,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -104,7 +104,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -186,7 +186,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -272,7 +272,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -350,7 +350,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AnonymousAccessAllowed** | Pointer to **string** | Specifies whether access to information is allowed for anonymous users. If not specified, defaults to \&quot;false\&quot;. Supports parameterization.  | [optional] 
+**AnonymousAccessAllowed** | Pointer to **string** | The flag controlling access to information for anonymous users. The default is &#x60;false&#x60;. It supports parameterization.  | [optional] 
 **Client** | Pointer to **string** | Specifies the clients that will be permitted to access the export. Accepted notation is a single IP address, subnet in CIDR notation, netgroup, hostname (see RFC-1123 part 2.1), fully qualified domain name (see RFC-1123 part 2.1, RFC 2181 part 11), wildcards with fully qualified domain name or hostname, or anonymous (&#x60;*&#x60;). The default is &#x60;*&#x60; if not specified. Supports parameterization.  | [optional] 
 **Encryption** | Pointer to **string** | Specifies whether the remote client is required to use SMB encryption. Valid values are &#x60;required&#x60;, &#x60;disabled&#x60;, and &#x60;optional&#x60;. If not specified, defaults to &#x60;optional&#x60;. Supports parameterization.  | [optional] 
 **Permission** | Pointer to **string** | Specifies which read-write client access permissions are allowed for the export. Valid values are &#x60;rw&#x60; and &#x60;ro&#x60;. The default is &#x60;ro&#x60; if not specified. Supports parameterization.  | [optional] 

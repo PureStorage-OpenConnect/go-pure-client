@@ -470,8 +470,8 @@ Class | Method | HTTP request | Description
 *SubnetsAPI* | [**SubnetsPost**](docs/SubnetsAPI.md#api235subnetspost) | **Post** /api/2.35/subnets | Create subnet
 *SubscriptionAssetsAPI* | [**SubscriptionAssetsGet**](docs/SubscriptionAssetsAPI.md#api235subscriptionassetsget) | **Get** /api/2.35/subscription-assets | List subscription assets
 *SubscriptionsAPI* | [**SubscriptionsGet**](docs/SubscriptionsAPI.md#api235subscriptionsget) | **Get** /api/2.35/subscriptions | List subscriptions
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api235supportget) | **Get** /api/2.35/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api235supportpatch) | **Patch** /api/2.35/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api235supportget) | **Get** /api/2.35/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api235supportpatch) | **Patch** /api/2.35/support | Update support settings
 *SupportAPI* | [**SupportTestGet**](docs/SupportAPI.md#api235supporttestget) | **Get** /api/2.35/support/test | List Everpure Support connection data
 *SyslogAPI* | [**SyslogServersDelete**](docs/SyslogAPI.md#api235syslogserversdelete) | **Delete** /api/2.35/syslog-servers | Delete syslog server
 *SyslogAPI* | [**SyslogServersGet**](docs/SyslogAPI.md#api235syslogserversget) | **Get** /api/2.35/syslog-servers | List syslog servers

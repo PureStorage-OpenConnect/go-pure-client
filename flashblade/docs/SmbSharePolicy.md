@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
+**ExclusiveMember** | Pointer to [**Reference**](Reference.md) | Reference to the resource the exclusive policy is created for. For reusable policies this field will be null. | [optional] 
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified and cannot refer to another resource.  | [optional] [readonly] 
 **Name** | Pointer to **string** | A user-specified name. The name must be locally unique and can be changed.  | [optional] 
 **Realms** | Pointer to [**[]FixedReference**](FixedReference.md) | Reference to the realms this resource belongs to. The value is set to empty array when the resource lives outside of a realm.  | [optional] [readonly] 
@@ -58,6 +59,31 @@ SetContext sets Context field to given value.
 `func (o *SmbSharePolicy) HasContext() bool`
 
 HasContext returns a boolean if a field has been set.
+
+### GetExclusiveMember
+
+`func (o *SmbSharePolicy) GetExclusiveMember() Reference`
+
+GetExclusiveMember returns the ExclusiveMember field if non-nil, zero value otherwise.
+
+### GetExclusiveMemberOk
+
+`func (o *SmbSharePolicy) GetExclusiveMemberOk() (*Reference, bool)`
+
+GetExclusiveMemberOk returns a tuple with the ExclusiveMember field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExclusiveMember
+
+`func (o *SmbSharePolicy) SetExclusiveMember(v Reference)`
+
+SetExclusiveMember sets ExclusiveMember field to given value.
+
+### HasExclusiveMember
+
+`func (o *SmbSharePolicy) HasExclusiveMember() bool`
+
+HasExclusiveMember returns a boolean if a field has been set.
 
 ### GetId
 

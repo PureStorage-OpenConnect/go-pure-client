@@ -4,10 +4,10 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**LogTargetsFileSystemsDelete**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsDelete) | **Delete** /api/2.30/log-targets/file-systems | DELETE log-target-file-systems
-[**LogTargetsFileSystemsGet**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsGet) | **Get** /api/2.30/log-targets/file-systems | GET log-target-file-systems
-[**LogTargetsFileSystemsPatch**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsPatch) | **Patch** /api/2.30/log-targets/file-systems | PATCH log-target-file-systems
-[**LogTargetsFileSystemsPost**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsPost) | **Post** /api/2.30/log-targets/file-systems | POST log-target-file-systems
+[**LogTargetsFileSystemsDelete**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsDelete) | **Delete** /api/2.31/log-targets/file-systems | DELETE log-target-file-systems
+[**LogTargetsFileSystemsGet**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsGet) | **Get** /api/2.31/log-targets/file-systems | GET log-target-file-systems
+[**LogTargetsFileSystemsPatch**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsPatch) | **Patch** /api/2.31/log-targets/file-systems | PATCH log-target-file-systems
+[**LogTargetsFileSystemsPost**](AuditLogTargetForFileSystemsAPI.md#LogTargetsFileSystemsPost) | **Post** /api/2.31/log-targets/file-systems | POST log-target-file-systems
 
 
 
@@ -28,7 +28,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -104,7 +104,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -188,7 +188,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -267,7 +267,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

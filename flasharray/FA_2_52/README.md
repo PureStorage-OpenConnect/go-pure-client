@@ -45,6 +45,14 @@ configuration, err := openapiclient.NewConfigurationBuilder("[ARRAY_URL]").
 	Build()
 ```
 
+An example for username and password authentication. Storing passwords client-side is not recommended: use it only to retrieve an API token, and use the API token for all subsequent logins:
+```golang
+configuration, err := openapiclient.NewConfigurationBuilder("[ARRAY_URL]").
+	UsernamePassword(username, password).
+	DisableSSLVerification().
+	Build()
+```
+
 An example for anonymous authentication:
 ```golang
 configuration, err := openapiclient.NewConfigurationBuilder("[ARRAY_URL]").
@@ -64,6 +72,7 @@ Timeout | Sets request timeout of the default HTTP client
 OAuthWithRawTokenID | Sets OAuth authentication with raw ID token
 OAuth | Sets OAuth authentication with private key
 APIToken | Sets API token authentication
+UsernamePassword | Sets username and password authentication
 
 By default requests time out after 90 seconds, including reading the response
 body. Use `Timeout` to change this, or `Timeout(0)` to disable it. When you
@@ -627,8 +636,8 @@ Class | Method | HTTP request | Description
 *SupportAPI* | [**SupportDiagnosticsDetailsGet**](docs/SupportAPI.md#api252supportdiagnosticsdetailsget) | **Get** /api/2.52/support-diagnostics/details | List diagnostics details
 *SupportAPI* | [**SupportDiagnosticsSettingsGet**](docs/SupportAPI.md#api252supportdiagnosticssettingsget) | **Get** /api/2.52/support-diagnostics/settings | List diagnostics tools version and last updated date
 *SupportAPI* | [**SupportDiagnosticsSettingsPatch**](docs/SupportAPI.md#api252supportdiagnosticssettingspatch) | **Patch** /api/2.52/support-diagnostics/settings | Update diagnostics tools
-*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api252supportget) | **Get** /api/2.52/support | List connection paths
-*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api252supportpatch) | **Patch** /api/2.52/support | Create connection path
+*SupportAPI* | [**SupportGet**](docs/SupportAPI.md#api252supportget) | **Get** /api/2.52/support | List support settings
+*SupportAPI* | [**SupportPatch**](docs/SupportAPI.md#api252supportpatch) | **Patch** /api/2.52/support | Update support settings
 *SupportAPI* | [**SupportRemoteAssistSessionsGet**](docs/SupportAPI.md#api252supportremoteassistsessionsget) | **Get** /api/2.52/support/remote-assist-sessions | List remote assist session
 *SupportAPI* | [**SupportRemoteAssistSessionsPatch**](docs/SupportAPI.md#api252supportremoteassistsessionspatch) | **Patch** /api/2.52/support/remote-assist-sessions | Modify remote assist session
 *SupportAPI* | [**SupportRemoteAssistSessionsSettingsGet**](docs/SupportAPI.md#api252supportremoteassistsessionssettingsget) | **Get** /api/2.52/support/remote-assist-sessions/settings | List remote assist session global settings

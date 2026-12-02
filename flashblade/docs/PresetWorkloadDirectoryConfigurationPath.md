@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NamingPatterns** | Pointer to [**[]NamingPattern**](NamingPattern.md) | A naming pattern for the directory path.  | [optional] 
+**NamingPatterns** | Pointer to [**[]NamingPattern**](NamingPattern.md) | The naming pattern for the directory path.  | [optional] 
 
 ## Methods
 

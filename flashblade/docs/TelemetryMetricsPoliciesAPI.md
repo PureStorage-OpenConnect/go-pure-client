@@ -4,16 +4,16 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**TelemetryMetricsPoliciesArraysGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesArraysGet) | **Get** /api/2.30/telemetry-metrics-policies/arrays | GET telemetry-metrics-policies/arrays
-[**TelemetryMetricsPoliciesDelete**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesDelete) | **Delete** /api/2.30/telemetry-metrics-policies | DELETE telemetry-metrics-policies
-[**TelemetryMetricsPoliciesGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesGet) | **Get** /api/2.30/telemetry-metrics-policies | GET telemetry-metrics-policies
-[**TelemetryMetricsPoliciesMembersGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesMembersGet) | **Get** /api/2.30/telemetry-metrics-policies/members | GET telemetry-metrics-policies/members
-[**TelemetryMetricsPoliciesPatch**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesPatch) | **Patch** /api/2.30/telemetry-metrics-policies | PATCH telemetry-metrics-policies
-[**TelemetryMetricsPoliciesPost**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesPost) | **Post** /api/2.30/telemetry-metrics-policies | POST telemetry-metrics-policies
-[**TelemetryMetricsPoliciesRulesDelete**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesDelete) | **Delete** /api/2.30/telemetry-metrics-policies/rules | DELETE telemetry-metrics-policies/rules
-[**TelemetryMetricsPoliciesRulesGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesGet) | **Get** /api/2.30/telemetry-metrics-policies/rules | GET telemetry-metrics-policies/rules
-[**TelemetryMetricsPoliciesRulesPatch**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesPatch) | **Patch** /api/2.30/telemetry-metrics-policies/rules | PATCH telemetry-metrics-policies/rules
-[**TelemetryMetricsPoliciesRulesPost**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesPost) | **Post** /api/2.30/telemetry-metrics-policies/rules | POST telemetry-metrics-policies/rules
+[**TelemetryMetricsPoliciesArraysGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesArraysGet) | **Get** /api/2.31/telemetry-metrics-policies/arrays | GET telemetry-metrics-policies/arrays
+[**TelemetryMetricsPoliciesDelete**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesDelete) | **Delete** /api/2.31/telemetry-metrics-policies | DELETE telemetry-metrics-policies
+[**TelemetryMetricsPoliciesGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesGet) | **Get** /api/2.31/telemetry-metrics-policies | GET telemetry-metrics-policies
+[**TelemetryMetricsPoliciesMembersGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesMembersGet) | **Get** /api/2.31/telemetry-metrics-policies/members | GET telemetry-metrics-policies/members
+[**TelemetryMetricsPoliciesPatch**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesPatch) | **Patch** /api/2.31/telemetry-metrics-policies | PATCH telemetry-metrics-policies
+[**TelemetryMetricsPoliciesPost**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesPost) | **Post** /api/2.31/telemetry-metrics-policies | POST telemetry-metrics-policies
+[**TelemetryMetricsPoliciesRulesDelete**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesDelete) | **Delete** /api/2.31/telemetry-metrics-policies/rules | DELETE telemetry-metrics-policies/rules
+[**TelemetryMetricsPoliciesRulesGet**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesGet) | **Get** /api/2.31/telemetry-metrics-policies/rules | GET telemetry-metrics-policies/rules
+[**TelemetryMetricsPoliciesRulesPatch**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesPatch) | **Patch** /api/2.31/telemetry-metrics-policies/rules | PATCH telemetry-metrics-policies/rules
+[**TelemetryMetricsPoliciesRulesPost**](TelemetryMetricsPoliciesAPI.md#TelemetryMetricsPoliciesRulesPost) | **Post** /api/2.31/telemetry-metrics-policies/rules | POST telemetry-metrics-policies/rules
 
 
 
@@ -34,7 +34,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -120,7 +120,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -199,7 +199,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -283,7 +283,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -369,7 +369,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -449,7 +449,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -529,7 +529,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -606,7 +606,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -692,7 +692,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {
@@ -772,7 +772,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_30"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flashblade/FB_2_31"
 )
 
 func main() {

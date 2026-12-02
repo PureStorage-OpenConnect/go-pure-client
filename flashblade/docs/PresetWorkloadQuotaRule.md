@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Enforced** | Pointer to **string** | Defines whether the quota rule is enforced or unenforced. If the quota rule is enforced and logical space usage exceeds the quota limit, any modification operations that result in a need for more space are blocked. If the quota rule is unenforced and logical space usage exceeds the quota limit, notification emails can be sent. No client operations are blocked when an unenforced limit is exceeded. If set to \&quot;true\&quot;, the limit is enforced. Supports parameterization.  | [optional] 
-**QuotaLimit** | Pointer to **string** | Logical space limit of the quota assigned by the rule, measured in bytes. This value cannot be set to 0. Supports parameterization.  | [optional] 
+**QuotaLimit** | Pointer to **string** | The logical space limit of the quota assigned by the rule, measured in bytes. The value cannot be &#x60;0&#x60;. It supports parameterization.  | [optional] 
 
 ## Methods
 

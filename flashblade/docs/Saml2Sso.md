@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified and cannot refer to another resource.  | [optional] [readonly] 
 **Name** | Pointer to **string** | A user-specified name. The name must be locally unique and can be changed.  | [optional] 
+**Context** | Pointer to [**FixedReference**](FixedReference.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **ArrayUrl** | Pointer to **string** | The URL of the array. | [optional] 
 **Binding** | Pointer to **string** | SAML2 binding to use for the request from Flashblade to the Identity Provider. Valid values: &#x60;http-redirect&#x60;, &#x60;none&#x60;. Defaults to &#x60;http-redirect&#x60;.  | [optional] 
 **Enabled** | Pointer to **bool** | If set to &#x60;true&#x60;, the SAML2 SSO configuration is enabled. | [optional] 
@@ -83,6 +84,31 @@ SetName sets Name field to given value.
 `func (o *Saml2Sso) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *Saml2Sso) GetContext() FixedReference`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *Saml2Sso) GetContextOk() (*FixedReference, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *Saml2Sso) SetContext(v FixedReference)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *Saml2Sso) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetArrayUrl
 
