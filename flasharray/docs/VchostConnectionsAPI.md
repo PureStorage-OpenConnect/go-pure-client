@@ -4,9 +4,9 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**VchostConnectionsDelete**](VchostConnectionsAPI.md#VchostConnectionsDelete) | **Delete** /api/2.59/vchost-connections | Delete the vchost-connection between a protocol endpoint and its vchost
-[**VchostConnectionsGet**](VchostConnectionsAPI.md#VchostConnectionsGet) | **Get** /api/2.59/vchost-connections | List the vchost-connections between protocol endpoint and vchost.
-[**VchostConnectionsPost**](VchostConnectionsAPI.md#VchostConnectionsPost) | **Post** /api/2.59/vchost-connections | Create a vchost-connection between protocol endpoint and vchost.
+[**VchostConnectionsDelete**](VchostConnectionsAPI.md#VchostConnectionsDelete) | **Delete** /api/2.60/vchost-connections | Delete the vchost-connection between a protocol endpoint and its vchost
+[**VchostConnectionsGet**](VchostConnectionsAPI.md#VchostConnectionsGet) | **Get** /api/2.60/vchost-connections | List the vchost-connections between protocol endpoint and vchost.
+[**VchostConnectionsPost**](VchostConnectionsAPI.md#VchostConnectionsPost) | **Post** /api/2.60/vchost-connections | Create a vchost-connection between protocol endpoint and vchost.
 
 
 
@@ -27,7 +27,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -107,7 +107,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -196,7 +196,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {

@@ -4,6 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **LockoutDuration** | Pointer to **int64** | The lockout duration, in milliseconds, if a user is locked out after reaching the maximum number of login attempts. Ranges from 1 second to 90 days.  | [optional] 
 **MaxLoginAttempts** | Pointer to **int32** | Maximum number of failed login attempts allowed before the user is locked out.  | [optional] 
 **MinPasswordLength** | Pointer to **int32** | Minimum password length. If not specified, defaults to 1.  | [optional] 
@@ -28,6 +29,31 @@ will change when the set of required properties is changed
 NewAdminSettingsWithDefaults instantiates a new AdminSettings object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetContext
+
+`func (o *AdminSettings) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *AdminSettings) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *AdminSettings) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *AdminSettings) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetLockoutDuration
 

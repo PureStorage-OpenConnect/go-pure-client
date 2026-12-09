@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Name** | Pointer to **string** | A locally unique, system-generated name. The name cannot be modified.  | [optional] [readonly] 
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **InterfaceType** | Pointer to **string** | The interface type. Valid values are &#x60;eth&#x60; and &#x60;fc&#x60;.  | [optional] [readonly] 
 **RxLos** | Pointer to [**[]NetworkInterfacePortDetailsRxLos**](NetworkInterfacePortDetailsRxLos.md) | Displays status flags for Rx LOS. A value of &#x60;true&#x60; indicates Rx Loss-of-Signal. For four-lane modules, the array contains a flag for each channel. If the transceiver does not support digital diagnostic monitoring, the array is empty.  | [optional] [readonly] 
 **RxPower** | Pointer to [**[]NetworkInterfacePortDetailsRxPower**](NetworkInterfacePortDetailsRxPower.md) | Displays real-time measurement of Rx input power and whether it is within range. For four-lane modules, the array contains a measurement and status for each channel. If the transceiver does not support digital diagnostic monitoring, the array is empty.  | [optional] [readonly] 
@@ -58,6 +59,31 @@ SetName sets Name field to given value.
 `func (o *NetworkInterfacesPortDetails) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *NetworkInterfacesPortDetails) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *NetworkInterfacesPortDetails) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *NetworkInterfacesPortDetails) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *NetworkInterfacesPortDetails) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetInterfaceType
 

@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **Name** | Pointer to **string** | Name of the resource. The name cannot be modified.  | [optional] [readonly] 
 **EndTime** | Pointer to **int64** | End time in milliseconds since the UNIX epoch. | [optional] 
 **StartTime** | Pointer to **int64** | Start time in milliseconds since the UNIX epoch. | [optional] 
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **CurrentStepId** | Pointer to **string** | The &#x60;id&#x60; of the current step or &#x60;null&#x60; if the upgrade is not active. | [optional] 
 **Details** | Pointer to **string** | The detailed reason for the &#x60;status&#x60;. | [optional] 
 **Mode** | Pointer to **string** | Mode that the upgrade is in. Valid values are &#x60;check-only&#x60;, &#x60;interactive&#x60;, &#x60;semi-interactive&#x60;, and &#x60;one-click&#x60;. The &#x60;check_only&#x60; mode is deprecated. Use &#x60;/software-checks&#x60;. In this mode, the upgrade only runs pre-upgrade checks and returns. In &#x60;interactive&#x60; mode, the upgrade pauses at several points, at which users must enter certain commands to proceed. In &#x60;semi-interactive&#x60; mode, the upgrade pauses if there are any upgrade check failures, and functions like &#x60;one-click&#x60; mode otherwise. In &#x60;one-click&#x60; mode, the upgrade proceeds automatically without pausing.  | [optional] 
@@ -134,6 +135,31 @@ SetStartTime sets StartTime field to given value.
 `func (o *SoftwareInstallation) HasStartTime() bool`
 
 HasStartTime returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *SoftwareInstallation) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *SoftwareInstallation) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *SoftwareInstallation) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *SoftwareInstallation) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetCurrentStepId
 

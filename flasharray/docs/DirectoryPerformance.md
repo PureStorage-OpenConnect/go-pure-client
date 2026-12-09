@@ -11,6 +11,10 @@ Name | Type | Description | Notes
 **OthersPerSec** | Pointer to **int64** | The number of other requests processed per second. | [optional] [readonly] 
 **UsecPerMirroredOtherOp** | Pointer to **int64** | The average time it takes the array to process a mirrored I/O other request, measured in microseconds.  | [optional] [readonly] 
 **UsecPerOtherOp** | Pointer to **int64** | The average time it takes the array to process an I/O other request, measured in microseconds.  | [optional] [readonly] 
+**AntivirusPolicyEvaluationUsecPerReadOp** | Pointer to **int64** | The average time it takes to evaluate the antivirus policy for an I/O read request, measured in microseconds.  | [optional] [readonly] 
+**AntivirusQueueUsecPerReadOp** | Pointer to **int64** | The average time an I/O read request waits in the antivirus scan queue, measured in microseconds.  | [optional] [readonly] 
+**AntivirusScanUsecPerReadOp** | Pointer to **int64** | The average time it takes the array to scan a file for viruses during an I/O read request, measured in microseconds.  | [optional] [readonly] 
+**AntivirusUsecPerReadOp** | Pointer to **int64** | The average time it takes to complete antivirus processing for an I/O read request, measured in microseconds. This is the total antivirus read-path latency, which includes policy evaluation, scan queuing, and scanning.  | [optional] [readonly] 
 **BytesPerMirroredWrite** | Pointer to **int64** | The average I/O size per mirrored write, measured in bytes.  | [optional] [readonly] 
 **BytesPerOp** | Pointer to **int64** | The average I/O size for both read and write (all) operations.  | [optional] [readonly] 
 **BytesPerRead** | Pointer to **int64** | The average I/O size per read, measured in bytes. | [optional] [readonly] 
@@ -219,6 +223,106 @@ SetUsecPerOtherOp sets UsecPerOtherOp field to given value.
 `func (o *DirectoryPerformance) HasUsecPerOtherOp() bool`
 
 HasUsecPerOtherOp returns a boolean if a field has been set.
+
+### GetAntivirusPolicyEvaluationUsecPerReadOp
+
+`func (o *DirectoryPerformance) GetAntivirusPolicyEvaluationUsecPerReadOp() int64`
+
+GetAntivirusPolicyEvaluationUsecPerReadOp returns the AntivirusPolicyEvaluationUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusPolicyEvaluationUsecPerReadOpOk
+
+`func (o *DirectoryPerformance) GetAntivirusPolicyEvaluationUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusPolicyEvaluationUsecPerReadOpOk returns a tuple with the AntivirusPolicyEvaluationUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusPolicyEvaluationUsecPerReadOp
+
+`func (o *DirectoryPerformance) SetAntivirusPolicyEvaluationUsecPerReadOp(v int64)`
+
+SetAntivirusPolicyEvaluationUsecPerReadOp sets AntivirusPolicyEvaluationUsecPerReadOp field to given value.
+
+### HasAntivirusPolicyEvaluationUsecPerReadOp
+
+`func (o *DirectoryPerformance) HasAntivirusPolicyEvaluationUsecPerReadOp() bool`
+
+HasAntivirusPolicyEvaluationUsecPerReadOp returns a boolean if a field has been set.
+
+### GetAntivirusQueueUsecPerReadOp
+
+`func (o *DirectoryPerformance) GetAntivirusQueueUsecPerReadOp() int64`
+
+GetAntivirusQueueUsecPerReadOp returns the AntivirusQueueUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusQueueUsecPerReadOpOk
+
+`func (o *DirectoryPerformance) GetAntivirusQueueUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusQueueUsecPerReadOpOk returns a tuple with the AntivirusQueueUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusQueueUsecPerReadOp
+
+`func (o *DirectoryPerformance) SetAntivirusQueueUsecPerReadOp(v int64)`
+
+SetAntivirusQueueUsecPerReadOp sets AntivirusQueueUsecPerReadOp field to given value.
+
+### HasAntivirusQueueUsecPerReadOp
+
+`func (o *DirectoryPerformance) HasAntivirusQueueUsecPerReadOp() bool`
+
+HasAntivirusQueueUsecPerReadOp returns a boolean if a field has been set.
+
+### GetAntivirusScanUsecPerReadOp
+
+`func (o *DirectoryPerformance) GetAntivirusScanUsecPerReadOp() int64`
+
+GetAntivirusScanUsecPerReadOp returns the AntivirusScanUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusScanUsecPerReadOpOk
+
+`func (o *DirectoryPerformance) GetAntivirusScanUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusScanUsecPerReadOpOk returns a tuple with the AntivirusScanUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusScanUsecPerReadOp
+
+`func (o *DirectoryPerformance) SetAntivirusScanUsecPerReadOp(v int64)`
+
+SetAntivirusScanUsecPerReadOp sets AntivirusScanUsecPerReadOp field to given value.
+
+### HasAntivirusScanUsecPerReadOp
+
+`func (o *DirectoryPerformance) HasAntivirusScanUsecPerReadOp() bool`
+
+HasAntivirusScanUsecPerReadOp returns a boolean if a field has been set.
+
+### GetAntivirusUsecPerReadOp
+
+`func (o *DirectoryPerformance) GetAntivirusUsecPerReadOp() int64`
+
+GetAntivirusUsecPerReadOp returns the AntivirusUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusUsecPerReadOpOk
+
+`func (o *DirectoryPerformance) GetAntivirusUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusUsecPerReadOpOk returns a tuple with the AntivirusUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusUsecPerReadOp
+
+`func (o *DirectoryPerformance) SetAntivirusUsecPerReadOp(v int64)`
+
+SetAntivirusUsecPerReadOp sets AntivirusUsecPerReadOp field to given value.
+
+### HasAntivirusUsecPerReadOp
+
+`func (o *DirectoryPerformance) HasAntivirusUsecPerReadOp() bool`
+
+HasAntivirusUsecPerReadOp returns a boolean if a field has been set.
 
 ### GetBytesPerMirroredWrite
 

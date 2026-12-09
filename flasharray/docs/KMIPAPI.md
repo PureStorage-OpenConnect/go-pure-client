@@ -4,11 +4,11 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**KmipDelete**](KMIPAPI.md#KmipDelete) | **Delete** /api/2.59/kmip | Delete KMIP server object
-[**KmipGet**](KMIPAPI.md#KmipGet) | **Get** /api/2.59/kmip | List KMIP server objects
-[**KmipPatch**](KMIPAPI.md#KmipPatch) | **Patch** /api/2.59/kmip | Modify KMIP attributes
-[**KmipPost**](KMIPAPI.md#KmipPost) | **Post** /api/2.59/kmip | Create KMIP server object
-[**KmipTestGet**](KMIPAPI.md#KmipTestGet) | **Get** /api/2.59/kmip/test | Lists KMIP connection tests
+[**KmipDelete**](KMIPAPI.md#KmipDelete) | **Delete** /api/2.60/kmip | Delete KMIP server object
+[**KmipGet**](KMIPAPI.md#KmipGet) | **Get** /api/2.60/kmip | List KMIP server objects
+[**KmipPatch**](KMIPAPI.md#KmipPatch) | **Patch** /api/2.60/kmip | Modify KMIP attributes
+[**KmipPost**](KMIPAPI.md#KmipPost) | **Post** /api/2.60/kmip | Create KMIP server object
+[**KmipTestGet**](KMIPAPI.md#KmipTestGet) | **Get** /api/2.60/kmip/test | Lists KMIP connection tests
 
 
 
@@ -29,7 +29,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -105,7 +105,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -190,7 +190,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -269,7 +269,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -348,7 +348,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {

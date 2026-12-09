@@ -4,7 +4,7 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**AuditsGet**](AuditsAPI.md#AuditsGet) | **Get** /api/2.59/audits | List audits
+[**AuditsGet**](AuditsAPI.md#AuditsGet) | **Get** /api/2.60/audits | List audits
 
 
 
@@ -25,7 +25,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {

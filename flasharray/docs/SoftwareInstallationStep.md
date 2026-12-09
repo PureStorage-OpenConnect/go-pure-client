@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **Name** | Pointer to **string** | Name of the resource. The name cannot be modified.  | [optional] [readonly] 
 **EndTime** | Pointer to **int64** | End time in milliseconds since the UNIX epoch. | [optional] 
 **StartTime** | Pointer to **int64** | Start time in milliseconds since the UNIX epoch. | [optional] 
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **Checks** | Pointer to [**[]SoftwareInstallationStepsChecks**](SoftwareInstallationStepsChecks.md) | A list of checks in this upgrade step.  | [optional] 
 **Description** | Pointer to **string** | Detailed description of the step.  | [optional] 
 **Details** | Pointer to **string** | Detailed result of the step used to diagnose step failures.  | [optional] 
@@ -133,6 +134,31 @@ SetStartTime sets StartTime field to given value.
 `func (o *SoftwareInstallationStep) HasStartTime() bool`
 
 HasStartTime returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *SoftwareInstallationStep) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *SoftwareInstallationStep) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *SoftwareInstallationStep) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *SoftwareInstallationStep) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetChecks
 

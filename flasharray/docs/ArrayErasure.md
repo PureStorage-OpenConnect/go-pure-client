@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified and cannot refer to another resource.  | [optional] [readonly] 
 **Name** | Pointer to **string** | A user-specified name. The name must be locally unique and can be changed.  | [optional] 
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **Details** | Pointer to **string** | The detailed reason of the &#x60;status&#x60;.  | [optional] 
 **ImageDownloadProgress** | Pointer to **float32** | The progress of the ISO image download, displayed in decimal format.  | [optional] 
 **ImageSource** | Pointer to **string** | Source of the ISO image to download. Valid values include &#x60;auto&#x60; and URLs. &#x60;auto&#x60; means download the image from Pure1 cloud, and a URL means download the image from the specified URL.  | [optional] 
@@ -81,6 +82,31 @@ SetName sets Name field to given value.
 `func (o *ArrayErasure) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *ArrayErasure) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *ArrayErasure) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *ArrayErasure) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *ArrayErasure) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetDetails
 

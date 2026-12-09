@@ -4,11 +4,11 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**VirtualMachineSnapshotsGet**](VirtualMachinesAPI.md#VirtualMachineSnapshotsGet) | **Get** /api/2.59/virtual-machine-snapshots | List Virtual Machine Snapshots
-[**VirtualMachineVolumeSnapshotsGet**](VirtualMachinesAPI.md#VirtualMachineVolumeSnapshotsGet) | **Get** /api/2.59/virtual-machine-volume-snapshots | List Virtual Machine Volume Snapshots
-[**VirtualMachinesGet**](VirtualMachinesAPI.md#VirtualMachinesGet) | **Get** /api/2.59/virtual-machines | List Virtual Machines
-[**VirtualMachinesPatch**](VirtualMachinesAPI.md#VirtualMachinesPatch) | **Patch** /api/2.59/virtual-machines | Update a virtual machine
-[**VirtualMachinesPost**](VirtualMachinesAPI.md#VirtualMachinesPost) | **Post** /api/2.59/virtual-machines | Create a virtual machine
+[**VirtualMachineSnapshotsGet**](VirtualMachinesAPI.md#VirtualMachineSnapshotsGet) | **Get** /api/2.60/virtual-machine-snapshots | List Virtual Machine Snapshots
+[**VirtualMachineVolumeSnapshotsGet**](VirtualMachinesAPI.md#VirtualMachineVolumeSnapshotsGet) | **Get** /api/2.60/virtual-machine-volume-snapshots | List Virtual Machine Volume Snapshots
+[**VirtualMachinesGet**](VirtualMachinesAPI.md#VirtualMachinesGet) | **Get** /api/2.60/virtual-machines | List Virtual Machines
+[**VirtualMachinesPatch**](VirtualMachinesAPI.md#VirtualMachinesPatch) | **Patch** /api/2.60/virtual-machines | Update a virtual machine
+[**VirtualMachinesPost**](VirtualMachinesAPI.md#VirtualMachinesPost) | **Post** /api/2.60/virtual-machines | Create a virtual machine
 
 
 
@@ -29,7 +29,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -116,7 +116,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -203,7 +203,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -290,7 +290,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -368,7 +368,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {

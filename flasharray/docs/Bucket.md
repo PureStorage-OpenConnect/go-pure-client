@@ -14,6 +14,8 @@ Name | Type | Description | Notes
 **TimeRemaining** | Pointer to **int64** | The time in milliseconds before the bucket is eradicated. Returns &#x60;null&#x60; if the bucket is not destroyed.  | [optional] [readonly] 
 **Versioning** | Pointer to **string** | The versioning state for objects within the bucket. Valid values are &#x60;none&#x60;, &#x60;enabled&#x60;, and &#x60;suspended&#x60;.  | [optional] 
 **Workload** | Pointer to [**WorkloadConfigurationReference**](WorkloadConfigurationReference.md) |  | [optional] 
+**EradicationConfig** | Pointer to [**BucketEradicationConfigSharedBase**](BucketEradicationConfigSharedBase.md) |  | [optional] 
+**ObjectLockConfig** | Pointer to [**ObjectLockConfigResponse**](ObjectLockConfigResponse.md) |  | [optional] 
 **Space** | Pointer to [**Space**](Space.md) | The size and space consumption details. | [optional] 
 
 ## Methods
@@ -284,6 +286,56 @@ SetWorkload sets Workload field to given value.
 `func (o *Bucket) HasWorkload() bool`
 
 HasWorkload returns a boolean if a field has been set.
+
+### GetEradicationConfig
+
+`func (o *Bucket) GetEradicationConfig() BucketEradicationConfigSharedBase`
+
+GetEradicationConfig returns the EradicationConfig field if non-nil, zero value otherwise.
+
+### GetEradicationConfigOk
+
+`func (o *Bucket) GetEradicationConfigOk() (*BucketEradicationConfigSharedBase, bool)`
+
+GetEradicationConfigOk returns a tuple with the EradicationConfig field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEradicationConfig
+
+`func (o *Bucket) SetEradicationConfig(v BucketEradicationConfigSharedBase)`
+
+SetEradicationConfig sets EradicationConfig field to given value.
+
+### HasEradicationConfig
+
+`func (o *Bucket) HasEradicationConfig() bool`
+
+HasEradicationConfig returns a boolean if a field has been set.
+
+### GetObjectLockConfig
+
+`func (o *Bucket) GetObjectLockConfig() ObjectLockConfigResponse`
+
+GetObjectLockConfig returns the ObjectLockConfig field if non-nil, zero value otherwise.
+
+### GetObjectLockConfigOk
+
+`func (o *Bucket) GetObjectLockConfigOk() (*ObjectLockConfigResponse, bool)`
+
+GetObjectLockConfigOk returns a tuple with the ObjectLockConfig field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetObjectLockConfig
+
+`func (o *Bucket) SetObjectLockConfig(v ObjectLockConfigResponse)`
+
+SetObjectLockConfig sets ObjectLockConfig field to given value.
+
+### HasObjectLockConfig
+
+`func (o *Bucket) HasObjectLockConfig() bool`
+
+HasObjectLockConfig returns a boolean if a field has been set.
 
 ### GetSpace
 
