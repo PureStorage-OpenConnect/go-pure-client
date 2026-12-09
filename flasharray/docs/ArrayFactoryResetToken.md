@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified and cannot refer to another resource.  | [optional] [readonly] 
 **Name** | Pointer to **string** | A user-specified name. The name must be locally unique and can be changed.  | [optional] 
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **Token** | Pointer to **int64** | A random number required as input to perform a factory reset of the array.  | [optional] [readonly] 
 
 ## Methods
@@ -76,6 +77,31 @@ SetName sets Name field to given value.
 `func (o *ArrayFactoryResetToken) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *ArrayFactoryResetToken) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *ArrayFactoryResetToken) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *ArrayFactoryResetToken) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *ArrayFactoryResetToken) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetToken
 

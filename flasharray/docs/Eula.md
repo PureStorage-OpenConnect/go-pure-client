@@ -4,7 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Agreement** | Pointer to **string** | The End User Agreement text. | [optional] [readonly] 
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
+**Agreement** | Pointer to **string** | The End User License Agreement text. | [optional] [readonly] 
 **Signature** | Pointer to [**EulaSignature**](EulaSignature.md) |  | [optional] 
 
 ## Methods
@@ -25,6 +26,31 @@ will change when the set of required properties is changed
 NewEulaWithDefaults instantiates a new Eula object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetContext
+
+`func (o *Eula) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *Eula) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *Eula) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *Eula) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetAgreement
 

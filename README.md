@@ -225,6 +225,7 @@ func main() {
 * [FA2.57](flasharray/FA_2_57/README.md)
 * [FA2.58](flasharray/FA_2_58/README.md)
 * [FA2.59](flasharray/FA_2_59/README.md)
+* [FA2.60](flasharray/FA_2_60/README.md)
 
 ### Flash Blade - ⚠️ preview
 * [FB2.0](flashblade/FB_2_0/README.md)

@@ -8,11 +8,12 @@ Name | Type | Description | Notes
 **AddIqns** | Pointer to **[]string** | Adds the specified iSCSI Qualified Names (IQNs) to those already associated with the specified host.  | [optional] 
 **AddNqns** | Pointer to **[]string** | Adds the specified NVMe Qualified Names (NQNs) to those already associated with the specified host.  | [optional] 
 **AddWwns** | Pointer to **[]string** | Adds the specified Fibre Channel World Wide Names (WWNs) to those already associated with the specified host.  | [optional] 
+**AllowDisconnect** | Pointer to **bool** | If set to &#x60;true&#x60;, allows the &#x60;nvme_stretch&#x60; mode change to proceed even if active NVMe connections exist on the host. Any remaining NVMe connections will be forcibly disconnected and the host will be prevented from reconnecting for 60 seconds.  | [optional] 
 **Chap** | Pointer to [**Chap**](Chap.md) |  | [optional] 
 **HostGroup** | Pointer to [**ReferenceNoId**](ReferenceNoId.md) | The host group to which the host should be associated. | [optional] 
 **Iqns** | Pointer to **[]string** | The iSCSI qualified name (IQN) associated with the host.  | [optional] 
 **Nqns** | Pointer to **[]string** | The NVMe Qualified Name (NQN) associated with the host. | [optional] 
-**NvmeStretch** | Pointer to **string** | The configuration that determines host behavior with stretched volumes, applicable only to &#x60;NVMe&#x60; hosts. Valid values include &#x60;disallow&#x60;, &#x60;allow&#x60;, and &#x60;allow-only-with-fleet&#x60;. Host operating systems supporting &#x60;NVMe&#x60; &#x60;dispersed namespaces&#x60; typically use &#x60;allow&#x60;, while those without such support use &#x60;allow-only-with-fleet&#x60; within a fleet or &#x60;disallow&#x60; otherwise. Changing to or from the &#x60;allow-only-with-fleet&#x60; mode triggers a disconnect of all &#x60;NVMe&#x60; connections for the host. The default value is &#x60;disallow&#x60;.  | [optional] 
+**NvmeStretch** | Pointer to **string** | Determines how the host behaves with stretched volumes. Valid values are &#x60;disallow&#x60;, &#x60;allow&#x60;, and &#x60;allow-only-with-fleet&#x60;. This option is only valid for NVMe hosts. If active NVMe volume connections are detected on the host, a warning is printed. Set &#x60;allow_disconnect&#x60; to &#x60;true&#x60; to forcibly disconnect them and proceed. Host operating systems that support NVMe dispersed namespaces should use the &#x60;allow&#x60; mode. Host operating systems that do not support NVMe dispersed namespaces should use the &#x60;allow-only-with-fleet&#x60; mode if the array is part of a fleet, or &#x60;disallow&#x60; otherwise. By default, &#x60;nvme_stretch&#x60; is set to &#x60;disallow&#x60;.  | [optional] 
 **Personality** | Pointer to **string** | Determines how the system tunes the array to ensure that it works optimally with the host. Set &#x60;personality&#x60; to the name of the host operating system or virtual memory system. Valid values are &#x60;aix&#x60;, &#x60;esxi&#x60;, &#x60;hitachi-vsp&#x60;, &#x60;hpux&#x60;, &#x60;oracle-vm-server&#x60;, &#x60;solaris&#x60;, &#x60;vms&#x60;, &#x60;nutanix-mgmt&#x60; and &#x60;nutanix-cluster&#x60;. If your system is not listed as one of the valid host personalities, do not set the option. By default, the personality is not set.  | [optional] 
 **PreferredArrays** | Pointer to [**[]Reference**](Reference.md) | For synchronous replication configurations, sets a host&#39;s preferred array to specify which array exposes active/optimized paths to that host. Enter multiple preferred arrays in comma-separated format. If a preferred array is set for a host, then the other arrays in the same pod will expose active/non-optimized paths to that host. If the host is in a host group, &#x60;preferred_arrays&#x60; cannot be set because host groups have their own preferred arrays. On a preferred array of a certain host, all the paths on all the ports (for both the primary and secondary controllers) are set up as A/O (active/optimized) paths, while on a non-preferred array, all the paths are A/N (Active/Non-optimized) paths.  | [optional] 
 **PriorityAdjustment** | Pointer to [**PriorityAdjustmentValuePatch**](PriorityAdjustmentValuePatch.md) | Adjusts host priority. | [optional] 
@@ -141,6 +142,31 @@ SetAddWwns sets AddWwns field to given value.
 `func (o *HostPatch) HasAddWwns() bool`
 
 HasAddWwns returns a boolean if a field has been set.
+
+### GetAllowDisconnect
+
+`func (o *HostPatch) GetAllowDisconnect() bool`
+
+GetAllowDisconnect returns the AllowDisconnect field if non-nil, zero value otherwise.
+
+### GetAllowDisconnectOk
+
+`func (o *HostPatch) GetAllowDisconnectOk() (*bool, bool)`
+
+GetAllowDisconnectOk returns a tuple with the AllowDisconnect field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAllowDisconnect
+
+`func (o *HostPatch) SetAllowDisconnect(v bool)`
+
+SetAllowDisconnect sets AllowDisconnect field to given value.
+
+### HasAllowDisconnect
+
+`func (o *HostPatch) HasAllowDisconnect() bool`
+
+HasAllowDisconnect returns a boolean if a field has been set.
 
 ### GetChap
 

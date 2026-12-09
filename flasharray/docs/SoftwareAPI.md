@@ -4,28 +4,28 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**SoftwareBundleGet**](SoftwareAPI.md#SoftwareBundleGet) | **Get** /api/2.59/software-bundle | List software-bundle
-[**SoftwareBundlePost**](SoftwareAPI.md#SoftwareBundlePost) | **Post** /api/2.59/software-bundle | Create software-bundle
-[**SoftwareCheckDelete**](SoftwareAPI.md#SoftwareCheckDelete) | **Delete** /api/2.59/software-check | Delete a software check task
-[**SoftwareCheckGet**](SoftwareAPI.md#SoftwareCheckGet) | **Get** /api/2.59/software-check | List software check tasks
-[**SoftwareCheckPost**](SoftwareAPI.md#SoftwareCheckPost) | **Post** /api/2.59/software-check | Create a software check task
-[**SoftwareDelete**](SoftwareAPI.md#SoftwareDelete) | **Delete** /api/2.59/software | Delete a software package
-[**SoftwareGet**](SoftwareAPI.md#SoftwareGet) | **Get** /api/2.59/software | List software packages
-[**SoftwareInstallationStepsGet**](SoftwareAPI.md#SoftwareInstallationStepsGet) | **Get** /api/2.59/software-installation-steps | List software upgrade steps
-[**SoftwareInstallationsGet**](SoftwareAPI.md#SoftwareInstallationsGet) | **Get** /api/2.59/software-installations | List software upgrades
-[**SoftwareInstallationsPatch**](SoftwareAPI.md#SoftwareInstallationsPatch) | **Patch** /api/2.59/software-installations | Modify software upgrade
-[**SoftwareInstallationsPost**](SoftwareAPI.md#SoftwareInstallationsPost) | **Post** /api/2.59/software-installations | Create a software upgrade
-[**SoftwarePatchesCatalogGet**](SoftwareAPI.md#SoftwarePatchesCatalogGet) | **Get** /api/2.59/software-patches/catalog | List available software patches
-[**SoftwarePatchesGet**](SoftwareAPI.md#SoftwarePatchesGet) | **Get** /api/2.59/software-patches | List software patches
-[**SoftwarePatchesPost**](SoftwareAPI.md#SoftwarePatchesPost) | **Post** /api/2.59/software-patches | Create a software patch
-[**SoftwarePost**](SoftwareAPI.md#SoftwarePost) | **Post** /api/2.59/software | Create a software package
-[**SoftwareVersionsGet**](SoftwareAPI.md#SoftwareVersionsGet) | **Get** /api/2.59/software-versions | List software versions
+[**SoftwareBundleGet**](SoftwareAPI.md#SoftwareBundleGet) | **Get** /api/2.60/software-bundle | List software-bundle
+[**SoftwareBundlePost**](SoftwareAPI.md#SoftwareBundlePost) | **Post** /api/2.60/software-bundle | Create software-bundle
+[**SoftwareCheckDelete**](SoftwareAPI.md#SoftwareCheckDelete) | **Delete** /api/2.60/software-check | Delete a software check task
+[**SoftwareCheckGet**](SoftwareAPI.md#SoftwareCheckGet) | **Get** /api/2.60/software-check | List software check tasks
+[**SoftwareCheckPost**](SoftwareAPI.md#SoftwareCheckPost) | **Post** /api/2.60/software-check | Create a software check task
+[**SoftwareDelete**](SoftwareAPI.md#SoftwareDelete) | **Delete** /api/2.60/software | Delete a software package
+[**SoftwareGet**](SoftwareAPI.md#SoftwareGet) | **Get** /api/2.60/software | List software packages
+[**SoftwareInstallationStepsGet**](SoftwareAPI.md#SoftwareInstallationStepsGet) | **Get** /api/2.60/software-installation-steps | List software upgrade steps
+[**SoftwareInstallationsGet**](SoftwareAPI.md#SoftwareInstallationsGet) | **Get** /api/2.60/software-installations | List software upgrades
+[**SoftwareInstallationsPatch**](SoftwareAPI.md#SoftwareInstallationsPatch) | **Patch** /api/2.60/software-installations | Modify software upgrade
+[**SoftwareInstallationsPost**](SoftwareAPI.md#SoftwareInstallationsPost) | **Post** /api/2.60/software-installations | Create a software upgrade
+[**SoftwarePatchesCatalogGet**](SoftwareAPI.md#SoftwarePatchesCatalogGet) | **Get** /api/2.60/software-patches/catalog | List available software patches
+[**SoftwarePatchesGet**](SoftwareAPI.md#SoftwarePatchesGet) | **Get** /api/2.60/software-patches | List software patches
+[**SoftwarePatchesPost**](SoftwareAPI.md#SoftwarePatchesPost) | **Post** /api/2.60/software-patches | Create a software patch
+[**SoftwarePost**](SoftwareAPI.md#SoftwarePost) | **Post** /api/2.60/software | Create a software package
+[**SoftwareVersionsGet**](SoftwareAPI.md#SoftwareVersionsGet) | **Get** /api/2.60/software-versions | List software versions
 
 
 
 ## SoftwareBundleGet
 
-> SoftwareBundleGetResponse SoftwareBundleGet(ctx).Authorization(authorization).XRequestID(xRequestID).Filter(filter).Ids(ids).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> SoftwareBundleGetResponse SoftwareBundleGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List software-bundle
 
@@ -40,7 +40,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -80,6 +80,9 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of unique resource IDs. At least one resource must match  each specified ID, otherwise an error is returned. This parameter is required   if ids or names is not provided, but it cannot be used together with name or names.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
@@ -107,7 +110,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareBundlePost
 
-> SoftwareBundleResponse SoftwareBundlePost(ctx).Source(source).Authorization(authorization).XRequestID(xRequestID).Execute()
+> SoftwareBundleResponse SoftwareBundlePost(ctx).Source(source).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).Execute()
 
 Create software-bundle
 
@@ -122,7 +125,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -163,6 +166,7 @@ Name | Type | Description  | Notes
  **source** | [**SoftwareBundlePost**](SoftwareBundlePost.md) |  | 
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -184,7 +188,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareCheckDelete
 
-> SoftwareCheckDelete(ctx).Authorization(authorization).XRequestID(xRequestID).SoftwareNames(softwareNames).SoftwareVersions(softwareVersions).Execute()
+> SoftwareCheckDelete(ctx).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).SoftwareNames(softwareNames).SoftwareVersions(softwareVersions).Execute()
 
 Delete a software check task
 
@@ -199,7 +203,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -237,6 +241,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **softwareNames** | **[]string** | A comma-separated list of software names.  | 
  **softwareVersions** | **[]string** | A comma-separated list of target software versions.  | 
 
@@ -260,7 +265,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareCheckGet
 
-> SoftwareChecksGetResponse SoftwareCheckGet(ctx).Authorization(authorization).XRequestID(xRequestID).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).SoftwareNames(softwareNames).SoftwareVersions(softwareVersions).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> SoftwareChecksGetResponse SoftwareCheckGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).SoftwareNames(softwareNames).SoftwareVersions(softwareVersions).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List software check tasks
 
@@ -275,7 +280,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -315,6 +320,9 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of unique resource IDs. At least one resource must match  each specified ID, otherwise an error is returned. This parameter is required   if ids or names is not provided, but it cannot be used together with name or names.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
@@ -345,7 +353,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareCheckPost
 
-> SoftwareChecksResponse SoftwareCheckPost(ctx).Authorization(authorization).XRequestID(xRequestID).SoftwareNames(softwareNames).SoftwareVersions(softwareVersions).Execute()
+> SoftwareChecksResponse SoftwareCheckPost(ctx).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).SoftwareNames(softwareNames).SoftwareVersions(softwareVersions).Execute()
 
 Create a software check task
 
@@ -360,7 +368,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -400,6 +408,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **softwareNames** | **[]string** | A comma-separated list of software names.  | 
  **softwareVersions** | **[]string** | A comma-separated list of target software versions.  | 
 
@@ -423,7 +432,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareDelete
 
-> SoftwareDelete(ctx).Authorization(authorization).XRequestID(xRequestID).Names(names).SoftwareVersions(softwareVersions).Execute()
+> SoftwareDelete(ctx).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).Names(names).SoftwareVersions(softwareVersions).Execute()
 
 Delete a software package
 
@@ -438,7 +447,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -476,6 +485,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **names** | **[]string** | Performs the operation on the unique names specified. Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  If there is not at least one resource that matches each of the elements of &#x60;names&#x60;, then an error is returned, except when creating new resources.  | 
  **softwareVersions** | **[]string** | A comma-separated list of target software versions.  | 
 
@@ -499,7 +509,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareGet
 
-> SoftwareGetResponse SoftwareGet(ctx).Authorization(authorization).XRequestID(xRequestID).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Versions(versions).Execute()
+> SoftwareGetResponse SoftwareGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Versions(versions).Execute()
 
 List software packages
 
@@ -514,7 +524,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -554,6 +564,9 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of unique resource IDs. At least one resource must match  each specified ID, otherwise an error is returned. This parameter is required   if ids or names is not provided, but it cannot be used together with name or names.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
@@ -583,7 +596,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareInstallationStepsGet
 
-> SoftwareInstallationStepsGetResponse SoftwareInstallationStepsGet(ctx).Authorization(authorization).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).SoftwareInstallationIds(softwareInstallationIds).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> SoftwareInstallationStepsGetResponse SoftwareInstallationStepsGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).SoftwareInstallationIds(softwareInstallationIds).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List software upgrade steps
 
@@ -598,7 +611,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -638,6 +651,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of unique resource IDs. At least one resource must match  each specified ID, otherwise an error is returned. This parameter is required   if ids or names is not provided, but it cannot be used together with name or names.  | 
@@ -668,7 +683,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareInstallationsGet
 
-> SoftwareInstallationsGetResponse SoftwareInstallationsGet(ctx).Authorization(authorization).XRequestID(xRequestID).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).SoftwareIds(softwareIds).SoftwareNames(softwareNames).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> SoftwareInstallationsGetResponse SoftwareInstallationsGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).SoftwareIds(softwareIds).SoftwareNames(softwareNames).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List software upgrades
 
@@ -683,7 +698,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -723,6 +738,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
  **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of unique resource IDs. At least one resource must match  each specified ID, otherwise an error is returned. This parameter is required   if ids or names is not provided, but it cannot be used together with name or names.  | 
@@ -754,7 +771,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareInstallationsPatch
 
-> SoftwareInstallationsResponse SoftwareInstallationsPatch(ctx).Command(command).CurrentStepId(currentStepId).Authorization(authorization).XRequestID(xRequestID).SoftwareInstallations(softwareInstallations).Execute()
+> SoftwareInstallationsResponse SoftwareInstallationsPatch(ctx).Command(command).CurrentStepId(currentStepId).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).SoftwareInstallations(softwareInstallations).Execute()
 
 Modify software upgrade
 
@@ -769,7 +786,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -811,6 +828,7 @@ Name | Type | Description  | Notes
  **currentStepId** | **string** | The current step &#x60;id&#x60; of the installation.  | 
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
  **softwareInstallations** | [**SoftwareInstallationPatch**](SoftwareInstallationPatch.md) |  | 
 
 ### Return type
@@ -833,7 +851,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareInstallationsPost
 
-> SoftwareInstallationsResponse SoftwareInstallationsPost(ctx).SoftwareIds(softwareIds).SoftwareInstallations(softwareInstallations).Authorization(authorization).XRequestID(xRequestID).Execute()
+> SoftwareInstallationsResponse SoftwareInstallationsPost(ctx).SoftwareIds(softwareIds).SoftwareInstallations(softwareInstallations).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).Execute()
 
 Create a software upgrade
 
@@ -848,7 +866,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -890,6 +908,7 @@ Name | Type | Description  | Notes
  **softwareInstallations** | [**SoftwareInstallationPost**](SoftwareInstallationPost.md) |  | 
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -911,7 +930,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwarePatchesCatalogGet
 
-> SoftwarePatchesGetResponse SoftwarePatchesCatalogGet(ctx).Authorization(authorization).XRequestID(xRequestID).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> SoftwarePatchesGetResponse SoftwarePatchesCatalogGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List available software patches
 
@@ -926,7 +945,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -966,6 +985,9 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
  **offset** | **int32** | The starting position based on the results of the query in relation to the full set of response objects returned.  | 
@@ -992,7 +1014,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwarePatchesGet
 
-> SoftwarePatchesGetResponse SoftwarePatchesGet(ctx).Authorization(authorization).XRequestID(xRequestID).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> SoftwarePatchesGetResponse SoftwarePatchesGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Ids(ids).Limit(limit).Names(names).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List software patches
 
@@ -1007,7 +1029,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1047,6 +1069,9 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **ids** | **[]string** | A comma-separated list of unique resource IDs. At least one resource must match  each specified ID, otherwise an error is returned. This parameter is required   if ids or names is not provided, but it cannot be used together with name or names.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
@@ -1075,7 +1100,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwarePatchesPost
 
-> SoftwarePatchesResponse SoftwarePatchesPost(ctx).Name(name).Authorization(authorization).XRequestID(xRequestID).AllowHaReduction(allowHaReduction).Execute()
+> SoftwarePatchesResponse SoftwarePatchesPost(ctx).Name(name).Authorization(authorization).XRequestID(xRequestID).AllowHaReduction(allowHaReduction).ContextNames(contextNames).Execute()
 
 Create a software patch
 
@@ -1090,7 +1115,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1128,10 +1153,11 @@ Other parameters are passed through a pointer to a apiSoftwarePatchesPostRequest
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **name** | **string** | Name of software patch to install | 
+ **name** | **string** | The name of software patch to install. | 
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
  **allowHaReduction** | **bool** | If Software Patch has ha_reduction_required set to true, &#x60;allow_ha_reduction&#x60; must be set to &#x60;true&#x60; for Software Patch installation.   | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -1153,7 +1179,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwarePost
 
-> SoftwareResponse SoftwarePost(ctx).Software(software).Authorization(authorization).XRequestID(xRequestID).Execute()
+> SoftwareResponse SoftwarePost(ctx).Software(software).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).Execute()
 
 Create a software package
 
@@ -1168,7 +1194,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1209,6 +1235,7 @@ Name | Type | Description  | Notes
  **software** | [**SoftwarePost**](SoftwarePost.md) |  | 
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 
@@ -1230,7 +1257,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## SoftwareVersionsGet
 
-> SoftwareVersionsGetResponse SoftwareVersionsGet(ctx).Authorization(authorization).XRequestID(xRequestID).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> SoftwareVersionsGetResponse SoftwareVersionsGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List software versions
 
@@ -1245,7 +1272,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1285,6 +1312,9 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
  **offset** | **int32** | The starting position based on the results of the query in relation to the full set of response objects returned.  | 

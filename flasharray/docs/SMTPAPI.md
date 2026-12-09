@@ -4,8 +4,8 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**SmtpServersGet**](SMTPAPI.md#SmtpServersGet) | **Get** /api/2.59/smtp-servers | List SMTP server attributes
-[**SmtpServersPatch**](SMTPAPI.md#SmtpServersPatch) | **Patch** /api/2.59/smtp-servers | Modify SMTP server attributes
+[**SmtpServersGet**](SMTPAPI.md#SmtpServersGet) | **Get** /api/2.60/smtp-servers | List SMTP server attributes
+[**SmtpServersPatch**](SMTPAPI.md#SmtpServersPatch) | **Patch** /api/2.60/smtp-servers | Modify SMTP server attributes
 
 
 
@@ -26,7 +26,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -107,7 +107,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {

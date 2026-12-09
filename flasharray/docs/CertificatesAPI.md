@@ -4,15 +4,15 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**CertificatesCertificateGroupsDelete**](CertificatesAPI.md#CertificatesCertificateGroupsDelete) | **Delete** /api/2.59/certificates/certificate-groups | Deletes certificates/certificate-groups
-[**CertificatesCertificateGroupsGet**](CertificatesAPI.md#CertificatesCertificateGroupsGet) | **Get** /api/2.59/certificates/certificate-groups | List certificates and certificate-groups
-[**CertificatesCertificateGroupsPost**](CertificatesAPI.md#CertificatesCertificateGroupsPost) | **Post** /api/2.59/certificates/certificate-groups | Create certificates orcertificate-groups
-[**CertificatesCertificateSigningRequestsPost**](CertificatesAPI.md#CertificatesCertificateSigningRequestsPost) | **Post** /api/2.59/certificates/certificate-signing-requests | Create certificate-signing-requests
-[**CertificatesDelete**](CertificatesAPI.md#CertificatesDelete) | **Delete** /api/2.59/certificates | Delete certificate
-[**CertificatesGet**](CertificatesAPI.md#CertificatesGet) | **Get** /api/2.59/certificates | List certificate attributes
-[**CertificatesPatch**](CertificatesAPI.md#CertificatesPatch) | **Patch** /api/2.59/certificates | Modify certificates
-[**CertificatesPost**](CertificatesAPI.md#CertificatesPost) | **Post** /api/2.59/certificates | Create certificate
-[**CertificatesUsesGet**](CertificatesAPI.md#CertificatesUsesGet) | **Get** /api/2.59/certificates/uses | List certificates uses
+[**CertificatesCertificateGroupsDelete**](CertificatesAPI.md#CertificatesCertificateGroupsDelete) | **Delete** /api/2.60/certificates/certificate-groups | Deletes certificates/certificate-groups
+[**CertificatesCertificateGroupsGet**](CertificatesAPI.md#CertificatesCertificateGroupsGet) | **Get** /api/2.60/certificates/certificate-groups | List certificates and certificate-groups
+[**CertificatesCertificateGroupsPost**](CertificatesAPI.md#CertificatesCertificateGroupsPost) | **Post** /api/2.60/certificates/certificate-groups | Create certificates orcertificate-groups
+[**CertificatesCertificateSigningRequestsPost**](CertificatesAPI.md#CertificatesCertificateSigningRequestsPost) | **Post** /api/2.60/certificates/certificate-signing-requests | Create certificate-signing-requests
+[**CertificatesDelete**](CertificatesAPI.md#CertificatesDelete) | **Delete** /api/2.60/certificates | Delete certificate
+[**CertificatesGet**](CertificatesAPI.md#CertificatesGet) | **Get** /api/2.60/certificates | List certificate attributes
+[**CertificatesPatch**](CertificatesAPI.md#CertificatesPatch) | **Patch** /api/2.60/certificates | Modify certificates
+[**CertificatesPost**](CertificatesAPI.md#CertificatesPost) | **Post** /api/2.60/certificates | Create certificate
+[**CertificatesUsesGet**](CertificatesAPI.md#CertificatesUsesGet) | **Get** /api/2.60/certificates/uses | List certificates uses
 
 
 
@@ -33,7 +33,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -112,7 +112,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -200,7 +200,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -281,7 +281,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -359,7 +359,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -436,7 +436,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -522,7 +522,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -603,7 +603,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -682,7 +682,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {

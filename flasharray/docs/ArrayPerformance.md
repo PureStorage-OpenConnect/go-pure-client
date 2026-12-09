@@ -47,6 +47,11 @@ Name | Type | Description | Notes
 **UsecPerOtherOp** | Pointer to **int64** | The average time it takes the array to process an I/O other request, measured in microseconds.  | [optional] [readonly] 
 **Id** | Pointer to **string** | A globally unique, system-generated ID. The ID cannot be modified and cannot refer to another resource.  | [optional] [readonly] 
 **Name** | Pointer to **string** | A locally unique, system-generated name. The name cannot be modified.  | [optional] [readonly] 
+**AntivirusPolicyEvaluationUsecPerReadOp** | Pointer to **int64** | The average time it takes to evaluate the antivirus policy for an I/O read request, measured in microseconds.  | [optional] [readonly] 
+**AntivirusQueueUsecPerReadOp** | Pointer to **int64** | The average time an I/O read request waits in the antivirus scan queue, measured in microseconds.  | [optional] [readonly] 
+**AntivirusScanUsecPerReadOp** | Pointer to **int64** | The average time it takes the array to scan a file for viruses during an I/O read request, measured in microseconds.  | [optional] [readonly] 
+**AntivirusUsecPerReadOp** | Pointer to **int64** | The average time it takes to complete antivirus processing for an I/O read request, measured in microseconds. This is the total antivirus read-path latency, which includes policy evaluation, scan queuing, and scanning.  | [optional] [readonly] 
+**Context** | Pointer to [**FixedReferenceWithType**](FixedReferenceWithType.md) | The context in which the operation was performed.  Valid values include a reference to any array which is a member of the same fleet or to the fleet itself.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | [optional] [readonly] 
 **LocalQueueUsecPerOp** | Pointer to **int64** | Deprecated. The number displayed here may not be accurate and in later versions of the product this field will always display &#x60;null&#x60;. Instead, use &#x60;queue_usec_per_mirrored_write_op&#x60;, &#x60;queue_usec_per_read_op&#x60;, and &#x60;queue_usec_per_write_op&#x60; fields to measure IO queuing.  | [optional] [readonly] 
 **QueueDepth** | Pointer to **int64** | Deprecated. The number displayed here may not be accurate and in later versions of the product this field will always display &#x60;null&#x60;. Instead, use &#x60;queue_usec_per_mirrored_write_op&#x60;, &#x60;queue_usec_per_read_op&#x60;, and &#x60;queue_usec_per_write_op&#x60; fields to measure IO queuing.  | [optional] [readonly] 
 
@@ -1143,6 +1148,131 @@ SetName sets Name field to given value.
 `func (o *ArrayPerformance) HasName() bool`
 
 HasName returns a boolean if a field has been set.
+
+### GetAntivirusPolicyEvaluationUsecPerReadOp
+
+`func (o *ArrayPerformance) GetAntivirusPolicyEvaluationUsecPerReadOp() int64`
+
+GetAntivirusPolicyEvaluationUsecPerReadOp returns the AntivirusPolicyEvaluationUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusPolicyEvaluationUsecPerReadOpOk
+
+`func (o *ArrayPerformance) GetAntivirusPolicyEvaluationUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusPolicyEvaluationUsecPerReadOpOk returns a tuple with the AntivirusPolicyEvaluationUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusPolicyEvaluationUsecPerReadOp
+
+`func (o *ArrayPerformance) SetAntivirusPolicyEvaluationUsecPerReadOp(v int64)`
+
+SetAntivirusPolicyEvaluationUsecPerReadOp sets AntivirusPolicyEvaluationUsecPerReadOp field to given value.
+
+### HasAntivirusPolicyEvaluationUsecPerReadOp
+
+`func (o *ArrayPerformance) HasAntivirusPolicyEvaluationUsecPerReadOp() bool`
+
+HasAntivirusPolicyEvaluationUsecPerReadOp returns a boolean if a field has been set.
+
+### GetAntivirusQueueUsecPerReadOp
+
+`func (o *ArrayPerformance) GetAntivirusQueueUsecPerReadOp() int64`
+
+GetAntivirusQueueUsecPerReadOp returns the AntivirusQueueUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusQueueUsecPerReadOpOk
+
+`func (o *ArrayPerformance) GetAntivirusQueueUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusQueueUsecPerReadOpOk returns a tuple with the AntivirusQueueUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusQueueUsecPerReadOp
+
+`func (o *ArrayPerformance) SetAntivirusQueueUsecPerReadOp(v int64)`
+
+SetAntivirusQueueUsecPerReadOp sets AntivirusQueueUsecPerReadOp field to given value.
+
+### HasAntivirusQueueUsecPerReadOp
+
+`func (o *ArrayPerformance) HasAntivirusQueueUsecPerReadOp() bool`
+
+HasAntivirusQueueUsecPerReadOp returns a boolean if a field has been set.
+
+### GetAntivirusScanUsecPerReadOp
+
+`func (o *ArrayPerformance) GetAntivirusScanUsecPerReadOp() int64`
+
+GetAntivirusScanUsecPerReadOp returns the AntivirusScanUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusScanUsecPerReadOpOk
+
+`func (o *ArrayPerformance) GetAntivirusScanUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusScanUsecPerReadOpOk returns a tuple with the AntivirusScanUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusScanUsecPerReadOp
+
+`func (o *ArrayPerformance) SetAntivirusScanUsecPerReadOp(v int64)`
+
+SetAntivirusScanUsecPerReadOp sets AntivirusScanUsecPerReadOp field to given value.
+
+### HasAntivirusScanUsecPerReadOp
+
+`func (o *ArrayPerformance) HasAntivirusScanUsecPerReadOp() bool`
+
+HasAntivirusScanUsecPerReadOp returns a boolean if a field has been set.
+
+### GetAntivirusUsecPerReadOp
+
+`func (o *ArrayPerformance) GetAntivirusUsecPerReadOp() int64`
+
+GetAntivirusUsecPerReadOp returns the AntivirusUsecPerReadOp field if non-nil, zero value otherwise.
+
+### GetAntivirusUsecPerReadOpOk
+
+`func (o *ArrayPerformance) GetAntivirusUsecPerReadOpOk() (*int64, bool)`
+
+GetAntivirusUsecPerReadOpOk returns a tuple with the AntivirusUsecPerReadOp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAntivirusUsecPerReadOp
+
+`func (o *ArrayPerformance) SetAntivirusUsecPerReadOp(v int64)`
+
+SetAntivirusUsecPerReadOp sets AntivirusUsecPerReadOp field to given value.
+
+### HasAntivirusUsecPerReadOp
+
+`func (o *ArrayPerformance) HasAntivirusUsecPerReadOp() bool`
+
+HasAntivirusUsecPerReadOp returns a boolean if a field has been set.
+
+### GetContext
+
+`func (o *ArrayPerformance) GetContext() FixedReferenceWithType`
+
+GetContext returns the Context field if non-nil, zero value otherwise.
+
+### GetContextOk
+
+`func (o *ArrayPerformance) GetContextOk() (*FixedReferenceWithType, bool)`
+
+GetContextOk returns a tuple with the Context field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContext
+
+`func (o *ArrayPerformance) SetContext(v FixedReferenceWithType)`
+
+SetContext sets Context field to given value.
+
+### HasContext
+
+`func (o *ArrayPerformance) HasContext() bool`
+
+HasContext returns a boolean if a field has been set.
 
 ### GetLocalQueueUsecPerOp
 

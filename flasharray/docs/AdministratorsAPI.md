@@ -4,21 +4,21 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**AdminsAPITokensDelete**](AdministratorsAPI.md#AdminsAPITokensDelete) | **Delete** /api/2.59/admins/api-tokens | Delete API tokens
-[**AdminsAPITokensGet**](AdministratorsAPI.md#AdminsAPITokensGet) | **Get** /api/2.59/admins/api-tokens | List API tokens
-[**AdminsAPITokensPost**](AdministratorsAPI.md#AdminsAPITokensPost) | **Post** /api/2.59/admins/api-tokens | Create API tokens
-[**AdminsCacheDelete**](AdministratorsAPI.md#AdminsCacheDelete) | **Delete** /api/2.59/admins/cache | Delete cache entries
-[**AdminsCacheGet**](AdministratorsAPI.md#AdminsCacheGet) | **Get** /api/2.59/admins/cache | List administrator cache entries
-[**AdminsCachePut**](AdministratorsAPI.md#AdminsCachePut) | **Put** /api/2.59/admins/cache | Update or refresh entries in the administrator cache
-[**AdminsDelete**](AdministratorsAPI.md#AdminsDelete) | **Delete** /api/2.59/admins | Delete an administrator
-[**AdminsGet**](AdministratorsAPI.md#AdminsGet) | **Get** /api/2.59/admins | List administrators
-[**AdminsPatch**](AdministratorsAPI.md#AdminsPatch) | **Patch** /api/2.59/admins | Modify an administrator
-[**AdminsPoliciesManagementAccessDelete**](AdministratorsAPI.md#AdminsPoliciesManagementAccessDelete) | **Delete** /api/2.59/admins/policies/management-access | Delete a membership between an administrator and one or more management access policies
-[**AdminsPoliciesManagementAccessGet**](AdministratorsAPI.md#AdminsPoliciesManagementAccessGet) | **Get** /api/2.59/admins/policies/management-access | List management access policies attached to administrators
-[**AdminsPoliciesManagementAccessPost**](AdministratorsAPI.md#AdminsPoliciesManagementAccessPost) | **Post** /api/2.59/admins/policies/management-access | Create a membership between an administrator with one or more management access policies.
-[**AdminsPost**](AdministratorsAPI.md#AdminsPost) | **Post** /api/2.59/admins | Create an administrator
-[**AdminsSettingsGet**](AdministratorsAPI.md#AdminsSettingsGet) | **Get** /api/2.59/admins/settings | List administrator settings
-[**AdminsSettingsPatch**](AdministratorsAPI.md#AdminsSettingsPatch) | **Patch** /api/2.59/admins/settings | Modify administrator settings
+[**AdminsAPITokensDelete**](AdministratorsAPI.md#AdminsAPITokensDelete) | **Delete** /api/2.60/admins/api-tokens | Delete API tokens
+[**AdminsAPITokensGet**](AdministratorsAPI.md#AdminsAPITokensGet) | **Get** /api/2.60/admins/api-tokens | List API tokens
+[**AdminsAPITokensPost**](AdministratorsAPI.md#AdminsAPITokensPost) | **Post** /api/2.60/admins/api-tokens | Create API tokens
+[**AdminsCacheDelete**](AdministratorsAPI.md#AdminsCacheDelete) | **Delete** /api/2.60/admins/cache | Delete cache entries
+[**AdminsCacheGet**](AdministratorsAPI.md#AdminsCacheGet) | **Get** /api/2.60/admins/cache | List administrator cache entries
+[**AdminsCachePut**](AdministratorsAPI.md#AdminsCachePut) | **Put** /api/2.60/admins/cache | Update or refresh entries in the administrator cache
+[**AdminsDelete**](AdministratorsAPI.md#AdminsDelete) | **Delete** /api/2.60/admins | Delete an administrator
+[**AdminsGet**](AdministratorsAPI.md#AdminsGet) | **Get** /api/2.60/admins | List administrators
+[**AdminsPatch**](AdministratorsAPI.md#AdminsPatch) | **Patch** /api/2.60/admins | Modify an administrator
+[**AdminsPoliciesManagementAccessDelete**](AdministratorsAPI.md#AdminsPoliciesManagementAccessDelete) | **Delete** /api/2.60/admins/policies/management-access | Delete a membership between an administrator and one or more management access policies
+[**AdminsPoliciesManagementAccessGet**](AdministratorsAPI.md#AdminsPoliciesManagementAccessGet) | **Get** /api/2.60/admins/policies/management-access | List management access policies attached to administrators
+[**AdminsPoliciesManagementAccessPost**](AdministratorsAPI.md#AdminsPoliciesManagementAccessPost) | **Post** /api/2.60/admins/policies/management-access | Create a membership between an administrator with one or more management access policies.
+[**AdminsPost**](AdministratorsAPI.md#AdminsPost) | **Post** /api/2.60/admins | Create an administrator
+[**AdminsSettingsGet**](AdministratorsAPI.md#AdminsSettingsGet) | **Get** /api/2.60/admins/settings | List administrator settings
+[**AdminsSettingsPatch**](AdministratorsAPI.md#AdminsSettingsPatch) | **Patch** /api/2.60/admins/settings | Modify administrator settings
 
 
 
@@ -39,7 +39,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -115,7 +115,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -201,7 +201,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -280,7 +280,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -356,7 +356,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -441,7 +441,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -519,7 +519,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -595,7 +595,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -682,7 +682,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -761,7 +761,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -840,7 +840,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -928,7 +928,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1008,7 +1008,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1072,7 +1072,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## AdminsSettingsGet
 
-> AdminSettingsGetResponse AdminsSettingsGet(ctx).Authorization(authorization).XRequestID(xRequestID).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
+> AdminSettingsGetResponse AdminsSettingsGet(ctx).Authorization(authorization).XRequestID(xRequestID).AllowErrors(allowErrors).ContextNames(contextNames).ContinuationToken(continuationToken).Filter(filter).Limit(limit).Offset(offset).Sort(sort).TotalItemCount(totalItemCount).Execute()
 
 List administrator settings
 
@@ -1087,7 +1087,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1127,6 +1127,9 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **allowErrors** | **bool** | If set to &#x60;true&#x60;, the API will allow the operation to continue even if there are errors. Any errors will be returned in the &#x60;errors&#x60; field of the response. If set to &#x60;false&#x60;, the operation will fail if there are any errors.  | [default to false]
+ **contextNames** | **[]string** | Performs the operation on the unique contexts specified.  If specified, each context name must be the name of an array in the same fleet or the name of the fleet itself.  If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  Enter multiple names in comma-separated format. For example, &#x60;name01,name02&#x60;.  | 
+ **continuationToken** | **string** | A token used to retrieve the next page of data with some consistency guaranteed. The token is a Base64 encoded value. Set &#x60;continuation_token&#x60; to the system-generated token taken from the &#x60;x-next-token&#x60; header field of the response. A query has reached its last page when the response does not include a token. Pagination requires the &#x60;limit&#x60; and &#x60;continuation_token&#x60; query parameters.  | 
  **filter** | **string** | Narrows down the results to only the response objects that satisfy the filter criteria.  | 
  **limit** | **int32** | Limits the size of the response to the specified number of objects on each page. To return the total number of resources, set &#x60;limit&#x3D;0&#x60;. The total number of resources is returned as a &#x60;total_item_count&#x60; value. If the page size requested is larger than the system maximum limit, the server returns the maximum limit, disregarding the requested page size.  | 
  **offset** | **int32** | The starting position based on the results of the query in relation to the full set of response objects returned.  | 
@@ -1153,7 +1156,7 @@ Authorization is handled by the Authenticator specified in the configuration and
 
 ## AdminsSettingsPatch
 
-> AdminSettingsResponse AdminsSettingsPatch(ctx).AdminSettings(adminSettings).Authorization(authorization).XRequestID(xRequestID).Execute()
+> AdminSettingsResponse AdminsSettingsPatch(ctx).AdminSettings(adminSettings).Authorization(authorization).XRequestID(xRequestID).ContextNames(contextNames).Execute()
 
 Modify administrator settings
 
@@ -1168,7 +1171,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -1209,6 +1212,7 @@ Name | Type | Description  | Notes
  **adminSettings** | [**AdminSettings**](AdminSettings.md) |  | 
  **authorization** | **string** | Access token (in JWT format) required to use any API endpoint (except &#x60;/oauth2&#x60;, &#x60;/login&#x60;, and &#x60;/logout&#x60;)  | 
  **xRequestID** | **string** | Supplied by client during request or generated by server.  | 
+ **contextNames** | **[]string** | Performs the operation on the context specified.  If specified, the context names must be an array of size 1, and the single element must be the name of an array in the same fleet or the name of the fleet itself. If not specified, the context will default to the array that received this request.  Other parameters provided with the request, such as names of volumes or snapshots, are resolved relative to the provided &#x60;context&#x60;.  | 
 
 ### Return type
 

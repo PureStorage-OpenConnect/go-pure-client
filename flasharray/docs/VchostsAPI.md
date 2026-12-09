@@ -4,18 +4,18 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**VchostsCertificatesDelete**](VchostsAPI.md#VchostsCertificatesDelete) | **Delete** /api/2.59/vchosts/certificates | Delete a vchost certificate
-[**VchostsCertificatesGet**](VchostsAPI.md#VchostsCertificatesGet) | **Get** /api/2.59/vchosts/certificates | List vchost certificates
-[**VchostsCertificatesPatch**](VchostsAPI.md#VchostsCertificatesPatch) | **Patch** /api/2.59/vchosts/certificates | Modify a vchost certificate
-[**VchostsCertificatesPost**](VchostsAPI.md#VchostsCertificatesPost) | **Post** /api/2.59/vchosts/certificates | Create a vchost certificate
-[**VchostsDelete**](VchostsAPI.md#VchostsDelete) | **Delete** /api/2.59/vchosts | Delete a vchost
-[**VchostsEndpointsDelete**](VchostsAPI.md#VchostsEndpointsDelete) | **Delete** /api/2.59/vchosts/endpoints | Delete a vchost endpoint
-[**VchostsEndpointsGet**](VchostsAPI.md#VchostsEndpointsGet) | **Get** /api/2.59/vchosts/endpoints | List vchost endpoints
-[**VchostsEndpointsPatch**](VchostsAPI.md#VchostsEndpointsPatch) | **Patch** /api/2.59/vchosts/endpoints | Modify a vchost endpoint
-[**VchostsEndpointsPost**](VchostsAPI.md#VchostsEndpointsPost) | **Post** /api/2.59/vchosts/endpoints | Create a vchost endpoint
-[**VchostsGet**](VchostsAPI.md#VchostsGet) | **Get** /api/2.59/vchosts | List vchosts
-[**VchostsPatch**](VchostsAPI.md#VchostsPatch) | **Patch** /api/2.59/vchosts | Modify a vchost
-[**VchostsPost**](VchostsAPI.md#VchostsPost) | **Post** /api/2.59/vchosts | Create a vchost
+[**VchostsCertificatesDelete**](VchostsAPI.md#VchostsCertificatesDelete) | **Delete** /api/2.60/vchosts/certificates | Delete a vchost certificate
+[**VchostsCertificatesGet**](VchostsAPI.md#VchostsCertificatesGet) | **Get** /api/2.60/vchosts/certificates | List vchost certificates
+[**VchostsCertificatesPatch**](VchostsAPI.md#VchostsCertificatesPatch) | **Patch** /api/2.60/vchosts/certificates | Modify a vchost certificate
+[**VchostsCertificatesPost**](VchostsAPI.md#VchostsCertificatesPost) | **Post** /api/2.60/vchosts/certificates | Create a vchost certificate
+[**VchostsDelete**](VchostsAPI.md#VchostsDelete) | **Delete** /api/2.60/vchosts | Delete a vchost
+[**VchostsEndpointsDelete**](VchostsAPI.md#VchostsEndpointsDelete) | **Delete** /api/2.60/vchosts/endpoints | Delete a vchost endpoint
+[**VchostsEndpointsGet**](VchostsAPI.md#VchostsEndpointsGet) | **Get** /api/2.60/vchosts/endpoints | List vchost endpoints
+[**VchostsEndpointsPatch**](VchostsAPI.md#VchostsEndpointsPatch) | **Patch** /api/2.60/vchosts/endpoints | Modify a vchost endpoint
+[**VchostsEndpointsPost**](VchostsAPI.md#VchostsEndpointsPost) | **Post** /api/2.60/vchosts/endpoints | Create a vchost endpoint
+[**VchostsGet**](VchostsAPI.md#VchostsGet) | **Get** /api/2.60/vchosts | List vchosts
+[**VchostsPatch**](VchostsAPI.md#VchostsPatch) | **Patch** /api/2.60/vchosts | Modify a vchost
+[**VchostsPost**](VchostsAPI.md#VchostsPost) | **Post** /api/2.60/vchosts | Create a vchost
 
 
 
@@ -36,7 +36,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -115,7 +115,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -203,7 +203,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -285,7 +285,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -365,7 +365,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -442,7 +442,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -521,7 +521,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -609,7 +609,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -691,7 +691,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -771,7 +771,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -857,7 +857,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
@@ -937,7 +937,7 @@ import (
     "context"
     "fmt"
     "os"
-    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_59"
+    openapiclient "github.com/PureStorage-OpenConnect/go-pure-client/flasharray/FA_2_60"
 )
 
 func main() {
